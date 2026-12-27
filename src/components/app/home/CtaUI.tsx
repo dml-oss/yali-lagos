@@ -26,6 +26,7 @@ const YALINetworkSection = (data: IGetInvolvedSection) => {
                         loop
                         playsInline
                         preload="auto"
+                        poster="/blocks/hero-image.jpeg"
                         aria-hidden="true"
                     >
                         <source src="/blocks/hero.mp4" type="video/mp4" />
