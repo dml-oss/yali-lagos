@@ -66,7 +66,7 @@ const HeroSection = (data: IHeroSection) => {
                 <div className="mt-8 flex flex-wrap items-center gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-4 lg:mt-12">
                     <a
                         href={cityHref}
-                        className="inline-flex items-center gap-3 rounded-lg bg-[#16ABDF] px-5 py-3 text-[16px] font-semibold text-[#171817] transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fff21f] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
+                        className="inline-flex items-center gap-3 rounded-sm bg-[#16ABDF] px-5 py-3 text-[16px] font-semibold text-[#171817] transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fff21f] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
                     >
                         Join upcoming events
                         <ArrowRight
@@ -78,7 +78,7 @@ const HeroSection = (data: IHeroSection) => {
 
                     <a
                         href={whoWeAreHref}
-                        className="inline-flex items-center gap-3 rounded-lg border border-white/45 px-5 py-3 text-[16px] font-medium text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
+                        className="inline-flex items-center gap-3 rounded-sm border border-white/45 px-5 py-3 text-[16px] font-medium text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
                     >
                         Who we are
                         <ArrowRight
