@@ -39,24 +39,24 @@ const FeaturedStories = () => {
                         </a>
                     </header> */}
 
-                    <header className="mb-10 flex flex-col gap-4 max-sm:mb-8">
+                    <header className="mb-10 flex flex-col items-start gap-4 max-sm:mb-8 md:flex-row md:items-end md:justify-between md:gap-8">
                         <div>
                             <span className="mb-6 inline-flex items-center gap-2 rounded-md bg-[#e8e3dc] px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.12em]">
                                 <Newspaper size={15} />
-                                Upcoming
+                                Stories
                             </span>
                             <h1
-                                id="upcoming-events-title"
+                                id="featured-resources-title"
                                 className="m-0 text-[clamp(44px,6vw,78px)] font-normal leading-[0.98] tracking-[-0.07em]"
                             >
-                                What&apos;s happening
+                                Stories of impact
                             </h1>
                         </div>
                         <a
                             href={'/stories'}
                             className="inline-flex items-center gap-3 rounded-lg bg-[#15150d] px-5 py-3 text-[16px] font-medium text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
                         >
-                            All events
+                            All stories
                             <ArrowRight
                                 aria-hidden="true"
                                 className="size-5 sm:size-6"
