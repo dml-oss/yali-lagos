@@ -8,10 +8,6 @@ const stats = [
         label: 'IBILE divisions across Lagos',
     },
     {
-        value: '6',
-        label: 'Skills Lab editions in 2026',
-    },
-    {
         value: '200+',
         label: 'Students reached through Digital Bridge',
     },
