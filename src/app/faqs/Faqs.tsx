@@ -20,9 +20,15 @@ const Faqs = () => {
                                             Common questions, straight answers
                                         </h2>
                                         <p className="text-[1rem] sm:text-[1.125rem] font-inter text-black/70 leading-relaxed max-w-md">
-                                            Have a question that's not covered
-                                            here? Reach out and we'll get back
-                                            to you within one business day.
+                                            Have a question that&apos;s not
+                                            covered here? Email us at{' '}
+                                            <a
+                                                href="mailto:yalinetworklagos@gmail.com"
+                                                className="text-black underline underline-offset-2"
+                                            >
+                                                yalinetworklagos@gmail.com
+                                            </a>
+                                            .
                                         </p>
                                     </div>
                                 </div>
