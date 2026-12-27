@@ -1,10 +1,9 @@
-import { ArrowRight } from 'lucide-react';
 import InvolvementCard from './GetInvolveItem';
 
 export type IGetInvolved = {
-    meetupHref?: string;
-    createHref?: string;
-    cityHref?: string;
+    eventsHref?: string;
+    joinHref?: string;
+    coursesHref?: string;
     partnerHref?: string;
 };
 
@@ -12,10 +11,10 @@ export type IGetInvolved = {
 const  GetInvolved = (data: IGetInvolved) => {
     
     const {
-        meetupHref = '#find-your-city',
-        createHref = '#create-team',
-        cityHref = '#start-a-city',
-        partnerHref = '#partner',
+        eventsHref = '/events',
+        joinHref = 'https://yali.state.gov/network/',
+        coursesHref = 'https://yali.state.gov/courses/',
+        partnerHref = 'mailto:yalinetworklagos@gmail.com?subject=Partnership',
     } = data;
 
     return (
@@ -35,13 +34,13 @@ const  GetInvolved = (data: IGetInvolved) => {
                         >
                             Get involved with
                             <br />
-                            FaithTech Africa.
+                            YALI Network Lagos.
                         </h1>
                     </div>
                     <p className="m-0 max-w-[760px] pb-1 text-[clamp(20px,1.45vw,27px)] leading-[1.35] tracking-[-0.025em] text-[#5d5a57]">
                         There are lots of ways to get involved, from attending
-                        meetups to volunteering on a Create project to launching
-                        a community in your own city.
+                        monthly meetings and Skills Lab to leading community
+                        projects in your division.
                     </p>
                 </div>
 
@@ -50,31 +49,31 @@ const  GetInvolved = (data: IGetInvolved) => {
                     className="grid grid-cols-1 gap-[18px] sm:grid-cols-2 "
                 >
                     <InvolvementCard
-                        title="Attend a meetup"
-                        description="Find a city near you and come to the next gathering."
-                        action="Find a city"
-                        href={meetupHref}
+                        title="Attend a meeting"
+                        description="Join a Face2Face or virtual monthly meeting and meet members across Lagos."
+                        action="See events"
+                        href={eventsHref}
                         className="bg-[#fff21f]"
                     />
                     <InvolvementCard
-                        title="Join a Create team"
-                        description="Give a few hours a week to build something redemptive."
-                        action="See events"
-                        href={createHref}
+                        title="Become a member"
+                        description="Sign up for the YALI Network, then join our next intending member cohort."
+                        action="Join the network"
+                        href={joinHref}
                         className="bg-white"
                     />
                     <InvolvementCard
-                        title="Start a city"
-                        description="No community near you? We'll help you launch one."
-                        action="Get in touch"
-                        href={cityHref}
+                        title="Take free courses"
+                        description="Build your skills with free YALI Network online courses and earn certificates."
+                        action="Start learning"
+                        href={coursesHref}
                         className="bg-[#15150d]"
                         dark
                     />
                     <InvolvementCard
                         title="Partner with us"
-                        description="Churches, companies and foundations can sponsor the work."
-                        action="Partner"
+                        description="Organisations can host, sponsor or support our programmes."
+                        action="Get in touch"
                         href={partnerHref}
                         className="bg-[#2695bd]"
                         dark
