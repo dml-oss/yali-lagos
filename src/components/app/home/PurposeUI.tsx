@@ -26,14 +26,14 @@ const PurposeSection = (data: IPurposeSection) => {
                             id="purpose-title"
                             className="m-0 max-w-[700px] text-[clamp(34px,8vw,78px)] font-normal leading-[0.98] tracking-[-0.07em]"
                         >
-                            We exist to see a young leaders in Lagos drive
+                            We exist to see young leaders in Lagos drive
                             change.
                         </h1>
                     </div>
                     <div className="max-w-[780px] pt-8 text-[clamp(17px,3.4vw,29px)] leading-[1.4] tracking-[-0.025em] text-[#5d5a57] max-lg:pt-0">
                         <p className="m-0">
                             <strong className="font-semibold text-[#171817]">
-                                YALI Network Lagos is a practising community.
+                                YALI Network Lagos is a community of action.
                             </strong>{' '}
                             We bring together emerging leaders from different
                             backgrounds and sectors to develop their leadership
