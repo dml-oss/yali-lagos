@@ -1,5 +1,6 @@
 'use client';
 
+import { pastEvents, upcomingEvents } from '@/_data/seed';
 import PageBanner from '@/components/common/PageBanner';
 import UpcomingEventList from './UpcomingEventList';
 import PastEventList from './PastEventList';
@@ -16,9 +17,9 @@ const page = () => {
                     desc="Face2Face and virtual monthly meetings, Skills Lab sessions and community projects across Lagos. Come as you are and bring a friend."
                 />
 
-                <UpcomingEventList />
+                <UpcomingEventList events={upcomingEvents} />
 
-                <PastEventList />
+                <PastEventList events={pastEvents} />
 
                 <GetInvolvedSection />
             </div>
