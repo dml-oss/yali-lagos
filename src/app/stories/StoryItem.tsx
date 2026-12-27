@@ -47,7 +47,7 @@ const StoryItem: FC<IStoryItem> = ({
                     {/* Story information */}
                     <div className="order-2 flex flex-col justify-between rounded-lg bg-[#fff21f] p-5 sm:p-8 lg:order-1 lg:p-10">
                         {tags.length > 0 && (
-                            <div className="mb-6 flex flex-wrap gap-2">
+                            <div className="mb-10 flex flex-wrap gap-3 sm:mb-6 sm:gap-2">
                                 {tags.map((tag) => (
                                     <span
                                         key={tag}
