@@ -20,7 +20,7 @@ const Partners = () => {
                         <p className="font-inter text-lg font-medium text-black tracking-wider text-left">
                             Organisations and partners 
                             <br />
-                            supporting with YALI Network Lagos
+                            supporting YALI Network Lagos
                         </p>
                     </div>
 
