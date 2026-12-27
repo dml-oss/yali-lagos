@@ -22,7 +22,8 @@ const HeroSection = (data: IHeroSection) => {
                 muted
                 loop
                 playsInline
-                preload="none"
+                preload="metadata"
+                poster="/blocks/hero-image.jpeg"
                 aria-hidden="true"
             >
                 <source src={backgroundImage} type="video/mp4" />
@@ -59,7 +60,7 @@ const HeroSection = (data: IHeroSection) => {
 
                 <p className="mt-6 max-w-[850px] text-[clamp(16px,3.4vw,31px)] leading-[1.3] tracking-[-0.025em] text-white/75">
                     Part of the global YALI Network building the next generation
-                    of African leaders and change makers in the city of Lagos.
+                    of African leaders and changemakers in the city of Lagos.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-4 lg:mt-12">
