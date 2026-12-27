@@ -59,7 +59,7 @@ const Testimonials = () => {
                 sm:px-10
                 lg:px-[6vw]
             "
-            aria-label="Customer testimonials"
+            aria-label="Voices from our leadership team"
         >
             <div className="mx-auto w-full max-w-[1500px]">
 
