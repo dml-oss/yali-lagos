@@ -16,14 +16,14 @@ const MarqueLogos = () => {
                 }}
             >
                 <div className="flex w-max items-center gap-2 animate-[marquee_80s_linear_infinite]">
-                    {marqueeLogos.map((src, index) => (
+                    {marqueeLogos.map((logo, index) => (
                         <div
-                            key={`${src}-${index}`}
+                            key={`${logo.src}-${index}`}
                             className="flex min-w-[100px] h-20 items-center justify-center bg-stone-100 sm:min-w-[140px] sm:h-24"
                         >
                             <img
-                                src={src}
-                                alt="Company logo"
+                                src={logo.src}
+                                alt={logo.alt}
                                 className="h-8 w-auto object-contain sm:h-14"
                             />
                         </div>
