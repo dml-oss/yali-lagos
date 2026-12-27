@@ -592,6 +592,18 @@ export type IPurposeCard = {
     dark?: boolean;
 };
 
+export type IEventHighlight = { value: string; label: string };
+export type IEventFeature = { title: string; description: string };
+export type IEventSession = {
+    time?: string;
+    title: string;
+    description?: string;
+    who?: string;
+};
+export type IEventPerson = { name: string; role: string; image?: string };
+export type IEventResult = { place: string; name: string; note?: string };
+export type IEventFaq = { question: string; answer: string };
+
 export type IEvent = {
     day: string;
     month: string;
@@ -609,6 +621,30 @@ export type IEvent = {
     tags?: string[];
     isFeatured?: boolean;
     slug: string;
+    status?: 'upcoming' | 'past';
+    dateLabel?: string;
+    time?: string;
+    format?: string;
+    cost?: string;
+    organiser?: string;
+    registerUrl?: string;
+    registerLabel?: string;
+    highlights?: IEventHighlight[];
+    expectTitle?: string;
+    expect?: IEventFeature[];
+    topicsTitle?: string;
+    topics?: string[];
+    agendaTitle?: string;
+    agenda?: IEventSession[];
+    speakersTitle?: string;
+    speakers?: IEventPerson[];
+    team?: IEventPerson[];
+    teamTitle?: string;
+    results?: IEventResult[];
+    finalists?: string[];
+    partners?: string[];
+    faqs?: IEventFaq[];
+    storySlug?: string;
 };
 
 export interface ITestimonial {
