@@ -28,7 +28,7 @@ const Logo = (props: ILogo) => {
             <Link href={href}>
                 <img
                     className={ className ? className : '' }
-                    src={src} alt="logo"
+                    src={src} alt="YALI Network Lagos"
                     style={{
                         width: `${width}px`,
                         height: `${height}px`
