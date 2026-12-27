@@ -1,4 +1,4 @@
-import React, { FC } from 'react';
+import React, { FC, ReactNode } from 'react';
 import Wrapper from '../ui/Wrapper';
 import TitleText from '../animations/TitleText';
 import Divider from '../ui/Divider';
@@ -10,12 +10,20 @@ interface IPageBanner {
     titleSub?: string;
     desc: string;
     bgImage?: string;
+    icon?: ReactNode;
 }
 
 const PageBanner: FC<IPageBanner> = (data) => {
 
 
-    const { title, desc, bgImage, titleSub, tag } = data;
+    const {
+        title,
+        desc,
+        bgImage,
+        titleSub,
+        tag,
+        icon = <CalendarDaysIcon size={15} />,
+    } = data;
 
     return (
         <>
@@ -34,7 +42,7 @@ const PageBanner: FC<IPageBanner> = (data) => {
                         />
                         <div className="relative z-10 mx-auto flex w-full max-w-[1720px] flex-col justify-center px-5 py-16 sm:px-8 sm:py-20 lg:px-[15.5vw] lg:py-24">
                             <span className="mb-6 inline-flex w-fit gap-2 rounded-md bg-[#fff21f] px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.1em] text-[#171817]">
-                                <CalendarDaysIcon size={15} />
+                                {icon}
                                 {tag}
                             </span>
                             <h1
