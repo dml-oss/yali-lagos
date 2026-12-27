@@ -32,9 +32,9 @@ const  GetInvolved = (data: IGetInvolved) => {
                             id="get-involved-title"
                             className="m-0 max-w-[490px] text-[clamp(52px,4vw,76px)] font-normal leading-[0.98] tracking-[-0.07em]"
                         >
-                            Get involved with
+                            Find your place
                             <br />
-                            YALI Network Lagos.
+                            in the network.
                         </h1>
                     </div>
                     <p className="m-0 max-w-[760px] pb-1 text-[clamp(20px,1.45vw,27px)] leading-[1.35] tracking-[-0.025em] text-[#5d5a57]">
