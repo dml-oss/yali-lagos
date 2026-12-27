@@ -29,7 +29,7 @@ const PageBanner: FC<IPageBanner> = (data) => {
         <>
             <div
                 className="flex min-h-[50vh] min-h-[360px] items-center justify-center bg-center bg-cover bg-no-repeat sm:min-h-[60vh] lg:min-h-[500px]"
-                style={{ backgroundImage: `url(${bgImage})` }}
+                style={bgImage ? { backgroundImage: `url(${bgImage})` } : undefined}
             >
                 <Wrapper both>
                     <section
