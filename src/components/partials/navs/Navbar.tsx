@@ -96,11 +96,11 @@ const Navbar = (data: INavBar) => {
 
         const triggerClassName = cx(
             'bg-white text-[#171817] text-lg',
-            'hover:bg-stone-100 hover:text-[#171817]',
-            'focus:bg-stone-100 focus:text-[#171817]',
-            'data-[state=open]:bg-stone-100 data-[state=open]:text-[#171817]',
+            'hover:bg-white hover:text-[#2aaae0]',
+            'focus:bg-white focus:text-[#2aaae0]',
+            'data-[state=open]:bg-white data-[state=open]:text-[#2aaae0]',
             isDropdownActive
-                ? 'bg-stone-100 text-[#171817]'
+                ? 'bg-white text-[#2aaae0]'
                 : 'bg-white text-[#171817]',
         );
 
@@ -235,9 +235,9 @@ const Navbar = (data: INavBar) => {
                         href={link.href}
                         className={cx(
                             'relative inline-flex h-9 items-center rounded-sm px-2 text-sm font-normal text-[#171817] transition-colors md:px-2.5 md:text-base',
-                            'bg-white hover:bg-stone-100 hover:text-[#171817]',
+                            'bg-white hover:bg-white hover:text-[#2aaae0]',
                             isActive &&
-                                'bg-stone-100 text-[#171817] hover:bg-stone-100 hover:text-[#171817]',
+                                'bg-white text-[#2aaae0] hover:bg-white hover:text-[#2aaae0]',
                         )}
                     >
                         {link.label}
@@ -252,7 +252,7 @@ const Navbar = (data: INavBar) => {
     return (
         <header
             className={cx(
-                'sticky top-0 z-50 w-full bg-white font-normal backdrop-blur-md',
+                'sticky top-0 z-50 w-full bg-[#ffffff] font-normal',
                 className,
             )}
         >
@@ -325,7 +325,7 @@ const Navbar = (data: INavBar) => {
                         {isMenuOpen ? (
                             <X className="size-6 text-white" />
                         ) : (
-                            <div className="flex size-9 items-center justify-center rounded-md bg-stone-100">
+                            <div className="flex size-9 items-center justify-center rounded-md bg-white">
                                 <svg
                                     xmlns="http://www.w3.org/2000/svg"
                                     width="24"
