@@ -22,7 +22,7 @@ import { cx } from '@/lib/utils';
 import Logo from '@/components/ui/Logo';
 import Button from '../buttons/Button';
 import { siteConfig } from '@/_data/site-config';
-import { events, NavigationItems, upcomingEvents } from '@/_data/seed';
+import { NavigationItems, upcomingEvents } from '@/_data/seed';
 
 interface INavBar {
     className?: string;
@@ -38,14 +38,6 @@ const Navbar = (data: INavBar) => {
     const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
     const navItems = links ?? NavigationItems;
-
-    const eventImages: Record<string, string> = {
-        'ai-work-kingdom': '/images/blocks/yali-impact.jpeg',
-        'create-weekend-agtech': '/images/blocks/yali-masterclass.jpeg',
-        'story-night': '/images/blocks/Join-yali.jpeg',
-        'pan-african-builders-call': '/images/blocks/yali-work.jpeg',
-        'pan-african-builders-call-2': '/images/blocks/yali-inclusive.jpeg',
-    };
 
     const closeMobileMenu = () => {
         setIsMenuOpen(false);
@@ -157,9 +149,8 @@ const Navbar = (data: INavBar) => {
                                             <div className="relative size-16 shrink-0 overflow-hidden rounded-md bg-stone-200">
                                                 <Image
                                                     src={
-                                                        eventImages[
-                                                            event.slug
-                                                        ] ?? ''
+                                                        event.image ??
+                                                        '/images/blocks/yali-impact.jpeg'
                                                     }
                                                     alt={event.title}
                                                     fill
@@ -295,13 +286,6 @@ const Navbar = (data: INavBar) => {
 
                 <div className="flex shrink-0 items-center gap-2">
                     <div className="hidden items-center gap-2 lg:flex">
-                        <Link
-                            href="/login"
-                            className="inline-flex h-10 items-center justify-center rounded-sm px-3 text-sm font-normal text-[#171817] transition-colors hover:bg-stone-100 md:text-base"
-                        >
-                            Login
-                        </Link>
-
                         <Button
                             type="link"
                             semantic="normal"
@@ -314,17 +298,18 @@ const Navbar = (data: INavBar) => {
                                 size: 14,
                                 weight: 'regular',
                             }}
-                            onClick={() => {
-                                window.location.href = '/join';
-                            }}
+                            url="https://yali.state.gov/network/"
+                            onClick={() => {}}
                         />
                     </div>
 
                     <Link
-                        href="/join"
+                        href="https://yali.state.gov/network/"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-flex h-9 items-center justify-center rounded-sm bg-[#2aaae0] px-3 text-sm font-normal text-white lg:hidden"
                     >
-                        Join the Network
+                        Join the network
                     </Link>
 
                     <button
@@ -421,7 +406,7 @@ const Navbar = (data: INavBar) => {
 
                         <div className="flex gap-3">
                             <Link
-                                href="https://x.com/thetroott"
+                                href="https://x.com/yalinetworklag"
                                 aria-label="Follow on X"
                                 className="flex size-9 items-center justify-center rounded-sm bg-white/10 text-white transition-colors hover:bg-white/20"
                                 onClick={closeMobileMenu}
@@ -430,7 +415,7 @@ const Navbar = (data: INavBar) => {
                             </Link>
 
                             <Link
-                                href="https://www.linkedin.com/company/troott"
+                                href="https://www.linkedin.com/company/yali-network-lagos"
                                 aria-label="Follow on LinkedIn"
                                 className="flex size-9 items-center justify-center rounded-sm bg-white/10 text-white transition-colors hover:bg-white/20"
                                 onClick={closeMobileMenu}
