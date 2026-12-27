@@ -34,7 +34,7 @@ const Button = (props: IButton) => {
     const cc = () => {
 
         // basic style
-        let result = `inline-flex items-center justify-center rounded-[5px] transition-all duration-[0.25s] px-[1rem]`;
+        let result = `inline-flex items-center justify-center rounded-sm transition-all duration-[0.25s] px-[1rem]`;
         result = result + ` ${ch.h}` // add height styles
 
         // block style
