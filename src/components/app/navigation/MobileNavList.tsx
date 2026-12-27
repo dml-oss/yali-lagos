@@ -65,13 +65,8 @@ function MobileAccordionPanel({
                                 <div className="relative size-16 shrink-0 overflow-hidden rounded-md bg-stone-200">
                                     <Image
                                         src={
-                                            {
-                                                'ai-work-kingdom': '/images/blocks/yali-impact.jpeg',
-                                                'create-weekend-agtech': '/images/blocks/yali-masterclass.jpeg',
-                                                'story-night': '/images/blocks/Join-yali.jpeg',
-                                                'pan-african-builders-call': '/images/blocks/yali-work.jpeg',
-                                                'pan-african-builders-call-2': '/images/blocks/yali-inclusive.jpeg',
-                                            }[event.slug] ?? ''
+                                            event.image ??
+                                            '/images/blocks/yali-impact.jpeg'
                                         }
                                         alt={event.title}
                                         fill
