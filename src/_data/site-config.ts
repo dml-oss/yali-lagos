@@ -37,20 +37,20 @@ function getCanonicalSiteUrl(): string {
 const siteUrl = getCanonicalSiteUrl();
 
 export const siteConfig = {
-  name: "YALI Network Lagos ",
+  name: "YALI Network Lagos",
   author: "Built by Pacepard | Damola Oladipo",
   url: siteUrl,
   description:
-    "YALI Lagos Hub strengthens youth leadership and community impact across Lagos as part of Nigeria. With over 1,000 members, the hub delivers impactful programs promoting civic engagement and youth development.",
-  ogImage: "/blocks/og.png",
+    "YALI Network Lagos is the Lagos State hub of the Young African Leaders Initiative (YALI) Network, a community of young leaders driving civic engagement, entrepreneurship and community impact across Lagos.",
+  ogImage: "/blocks/og.jpg",
   baseLinks: {
     home: "/",
-    activities: "activities",
+    activities: "/activities",
     programs: "/programs",
     events: "/events",
     stories: "/stories",
     whoweare: "/who-we-are",
-    ourhistory: "/our-history",
+    ourhistory: "/who-we-are/our-history",
     faqs: "/faqs",
     join: "/join",
     login: "login",
@@ -66,18 +66,18 @@ export const siteConfig = {
 };
 
 export const metadataKeywords = [
-  'Essay',
-  'React',
-  'Damola Essays',
-  'Damola Essays Template',
-  'Damola Essays Next.js',
-  'Damola Essays Tailwind',
-  'Next.js Essays',
-  'React Essays',
-  'Web Development',
-  'Tutorials',
-  'MDX Essays',
-  'Design Engineering',
+  'YALI Network Lagos',
+  'YALI Lagos',
+  'Young African Leaders Initiative',
+  'YALI Network',
+  'YALI Network Nigeria',
+  'Mandela Washington Fellowship',
+  'youth leadership Lagos',
+  'young leaders Nigeria',
+  'civic engagement',
+  'community development Lagos',
+  'Skills Lab',
+  'Business Clinic',
 ];
 
 export type siteConfig = typeof siteConfig;
