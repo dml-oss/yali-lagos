@@ -31,12 +31,12 @@ const Footer = () => {
                 <div className="flex flex-col gap-10 lg:flex-row lg:items-start">
                     <Link
                         href="/"
-                        aria-label="Ordnia home"
+                        aria-label="YALI Network Lagos home"
                         className="w-fit shrink-0 -pl-40"
                     >
                         <Image
                             src="/blocks/yali-sIte.svg"
-                            alt="Ordnia logo"
+                            alt="YALI Network Lagos logo"
                             width={140}
                             height={40}
                             priority
@@ -47,7 +47,7 @@ const Footer = () => {
                     <div className="flex min-w-0 flex-1 flex-col gap-10 sm:flex-row sm:justify-between sm:gap-8 lg:gap-12">
                         {/* Navigation links */}
                         <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-3 lg:gap-x-8">
-                            <nav aria-label="Company">
+                            <nav aria-label="Network">
                                 <p className="mb-[22px] text-[14px] font-medium leading-none tracking-[0.2px] text-[#9AA3AF]">
                                     Network
                                 </p>
@@ -66,9 +66,9 @@ const Footer = () => {
                                 </ul>
                             </nav>
 
-                            <nav aria-label="Community">
+                            <nav aria-label="Get involved">
                                 <p className="mb-[22px] text-[14px] font-medium leading-none tracking-[0.2px] text-[#9AA3AF]">
-                                    Legal
+                                    Get involved
                                 </p>
 
                                 <ul className="space-y-[18px]">
@@ -183,7 +183,7 @@ const Footer = () => {
                     </h2>
 
                     <Link
-                        href="/contact"
+                        href="mailto:yalinetworklagos@gmail.com?subject=Membership"
                         className="inline-flex h-11 w-full shrink-0 items-center justify-center rounded-[4px] bg-[#2aaae0] px-[22px] text-[14px] font-medium text-white transition-opacity hover:opacity-90 sm:w-fit"
                     >
                         Become a member
@@ -195,7 +195,7 @@ const Footer = () => {
                 {/* Copyright + Social */}
                 <div className="mt-6 flex flex-col gap-5 sm:mt-8 sm:flex-row sm:items-center sm:justify-between">
                     <p className="text-[11px] leading-relaxed text-[#7A8A96] sm:text-[12px]">
-                        © 2026 YALI Network Lagos - All Rights Reserved
+                        © {new Date().getFullYear()} YALI Network Lagos - All Rights Reserved
                     </p>
 
                     <div className="flex items-center gap-[22px] text-[#111111]">
