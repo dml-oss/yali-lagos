@@ -28,7 +28,7 @@ const FeaturedStories = () => {
                         </div>
                         <a
                             href={'#featured-stores'}
-                            className="inline-flex items-center gap-4 rounded-lg bg-[#171817] px-5 py-3.5 text-[16px] font-medium text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817]"
+                            className="inline-flex items-center gap-4 rounded-sm bg-[#171817] px-5 py-3.5 text-[16px] font-medium text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817]"
                         >
                             View all{' '}
                             <ArrowRight
@@ -54,7 +54,7 @@ const FeaturedStories = () => {
                         </div>
                         <a
                             href={'/stories'}
-                            className="inline-flex items-center gap-3 rounded-lg bg-[#15150d] px-5 py-3 text-[16px] font-medium text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
+                            className="inline-flex items-center gap-3 rounded-sm bg-[#15150d] px-5 py-3 text-[16px] font-medium text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
                         >
                             All stories
                             <ArrowRight
