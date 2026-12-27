@@ -9,7 +9,7 @@ const FeaturedEvents = () => {
             aria-labelledby="upcoming-events-title"
         >
             <div className="mx-auto w-full max-w-[1300px]">
-                <header className="mb-10 flex flex-col gap-4 max-sm:mb-8">
+                <header className="mb-10 flex flex-col items-start gap-4 max-sm:mb-8 md:flex-row md:items-end md:justify-between md:gap-8">
                     <div>
                         <span className="mb-6 inline-flex items-center gap-2 rounded-md bg-[#e8e3dc] px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.12em]">
                             <CalendarDays size={15} />
