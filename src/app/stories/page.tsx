@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { NewspaperIcon } from 'lucide-react';
 
 import PageBanner from '@/components/common/PageBanner';
 import { stories } from '@/_data/seed';
@@ -14,9 +15,10 @@ const page = () => {
         <div className="bg-white">
             <PageBanner
                 tag="Our Stories"
-                title=" Gather, build,"
-                titleSub="Belong."
-                desc="Meetups, Create weekends and Story Nights across the continent. Come as you are and bring a friend."
+                title="Stories of"
+                titleSub="impact."
+                icon={<NewspaperIcon size={15} />}
+                desc="News, recaps and stories from YALI Network Lagos members turning ideas into action across Lagos."
             />
 
             <StoryList data={stories} />
