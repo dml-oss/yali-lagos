@@ -69,7 +69,7 @@ const YALINetworkSection = (data: IGetInvolvedSection) => {
                             href={cityHref}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-[9px] bg-stone-800 px-4 text-[15px] font-semibold text-white transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
+                            className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-sm bg-stone-800 px-4 text-[15px] font-semibold text-white transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
                         >
                             Go to yali.state.gov
                             <ArrowRight
@@ -82,7 +82,7 @@ const YALINetworkSection = (data: IGetInvolvedSection) => {
                             href={donateHref}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-[9px] bg-stone-200 px-4 text-[15px] font-semibold text-[#171817] transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
+                            className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-sm bg-stone-200 px-4 text-[15px] font-semibold text-[#171817] transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
                         >
                             Take Courses
                             <ArrowRight
