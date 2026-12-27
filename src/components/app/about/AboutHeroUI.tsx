@@ -1,19 +1,19 @@
 const stats = [
     {
-        value: '5,000,000+',
-        label: 'Young leaders engaged',
+        value: '600,000+',
+        label: 'YALI Network members across Africa',
+    },
+    {
+        value: '5',
+        label: 'IBILE divisions across Lagos',
+    },
+    {
+        value: '6',
+        label: 'Skills Lab editions in 2026',
     },
     {
         value: '200+',
-        label: 'Community initiatives',
-    },
-    {
-        value: '100+',
-        label: 'Leadership and civic programs',
-    },
-    {
-        value: '1',
-        label: 'Global network of changemakers',
+        label: 'Students reached through Digital Bridge',
     },
 ];
 export function AboutHero() {
@@ -39,12 +39,12 @@ export function AboutHero() {
                         skills, networks, and confidence to make a difference.
                         <br />
                         <br />
-                        YALI Network Lagos connects young Nigerians with
-                        opportunities to develop their leadership skills, build
-                        meaningful relationships, and turn ideas into action.
-                        Through community engagement, professional development,
-                        and civic participation, we help young people contribute
-                        to a better future for Lagos, Nigeria, and Africa.
+                        We are the Lagos State hub of the YALI Network, the
+                        free online community of the Young African Leaders
+                        Initiative, launched by the United States government in
+                        2010. Our members meet in person and online, and lead
+                        projects across the five IBILE divisions of Lagos:
+                        Ikorodu, Badagry, Ikeja, Lagos Island and Epe.
                     </p>
                 </div>
 
