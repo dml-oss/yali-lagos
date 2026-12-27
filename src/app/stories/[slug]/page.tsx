@@ -11,6 +11,7 @@ interface IPageProps {
 }
 
 const StoryPage = async ({ params }: IPageProps) => {
+   
     const { slug } = await params;
 
     const story = stories.find(

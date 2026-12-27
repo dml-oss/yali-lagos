@@ -1,4 +1,3 @@
-
 import React, { FC } from 'react';
 import Link from 'next/link';
 
@@ -13,15 +12,18 @@ interface IStories {
     isFeatured?: boolean;
 }
 
-const StoryCard: FC<IStories> = ({
-    slug,
-    title,
-    desc,
-    image,
-    alt = '',
-    tags = [],
-    isFeatured = false,
-}) => {
+const StoryCard = (data: IStories) => {
+    
+    const {
+        slug,
+        title,
+        desc,
+        image,
+        alt = '',
+        tags = [],
+        isFeatured = false,
+    } = data;
+
     return (
         <article
             className={`group rounded-sm bg-stone-100 px-3 pt-3 pb-9 ${
