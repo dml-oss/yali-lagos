@@ -43,7 +43,7 @@ const PurposeSection = (data: IPurposeSection) => {
                         </p>
                         <a
                             href={discoverHref}
-                            className="mt-6 inline-flex items-center gap-3 rounded-lg bg-[#15150d] px-5 py-3 text-[16px] font-medium text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
+                            className="mt-6 inline-flex items-center gap-3 rounded-sm bg-[#15150d] px-5 py-3 text-[16px] font-medium text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
                         >
                             Discover more{' '}
                             <ArrowRight
