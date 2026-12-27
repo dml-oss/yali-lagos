@@ -2,7 +2,7 @@ import { ArrowDownRight, ArrowRight } from 'lucide-react';
 
 export type IGetInvolvedSection = {
     cityHref?: string;
-    donateHref?: string;
+    partnerHref?: string;
     exploreHref?: string;
 };
 
@@ -10,7 +10,7 @@ const GetInvolvedSection = (data: IGetInvolvedSection) => {
    
     const {
         cityHref = '/events',
-        donateHref = '#donate',
+        partnerHref = 'mailto:yalinetworklagos@gmail.com?subject=Partnership',
         exploreHref = '#ways-to-help',
     } = data;
 
@@ -54,8 +54,9 @@ const GetInvolvedSection = (data: IGetInvolvedSection) => {
                 >
                     <p className="m-0 max-w-[500px] text-[clamp(18px,3vw,28px)] leading-[1.43] tracking-[-0.025em] text-[#555452]">
                         There are lots of ways to get involved with YALI Network
-                        Lagos, from attending meetups to volunteering on a
-                        project to donating and beyond!
+                        Lagos, from attending monthly meetings and Skills Lab
+                        to volunteering on community projects and partnering
+                        with us.
                     </p>
 
                     <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-[17px]">
@@ -71,10 +72,10 @@ const GetInvolvedSection = (data: IGetInvolvedSection) => {
                             />
                         </a>
                         <a
-                            href={donateHref}
+                            href={partnerHref}
                             className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-[9px] bg-[#e8e4de] px-4 text-[16px] font-semibold text-[#171817] transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
                         >
-                            Donate
+                            Partner with us
                             <ArrowRight
                                 aria-hidden="true"
                                 className="size-5 sm:size-6"
