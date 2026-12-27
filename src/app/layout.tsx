@@ -41,8 +41,6 @@ export default function RootLayout({children }: Readonly<{ children: React.React
                 <meta name="mobile-web-app-capable" content="yes" />
                 <meta name="HandheldFriendly" content="True" />
                 <meta name="MobileOptimized" content="320" />
-                <meta name="description" content="inosuft" />
-                <meta name="Keywords" content="inosuft"></meta>
 
                 {/* Fav icons */}
                 <link rel="apple-touch-icon" sizes="180x180" href="/images/fav/apple-touch-icon.png" />
