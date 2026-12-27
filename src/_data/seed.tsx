@@ -16,7 +16,7 @@ export const NavigationItems: NavItem[] = [
         dropdownItems: [
             {
                 title: 'About the Network',
-                description: 'Learn about our mission, vision.',
+                description: 'Learn about our mission and vision.',
                 href: siteConfig.baseLinks.whoweare,
                 image: '/images/blocks/yali-impact.jpeg',
             },
@@ -29,7 +29,7 @@ export const NavigationItems: NavItem[] = [
             },
             {
                 title: 'The Leadership Team',
-                description: 'Meet the 2026 young leaders team',
+                description: 'Meet the 2026 executive team',
                 href: '/who-we-are/leadership',
                 image: '/images/blocks/yali-masterclass.jpeg',
                 iconVariant: 'neutral',
@@ -44,7 +44,7 @@ export const NavigationItems: NavItem[] = [
             },
             {
                 title: 'Constitution and Governance',
-                description: 'Understand the YALI LAGOS consitution.',
+                description: 'Understand the YALI Network Lagos constitution.',
                 href: '/who-we-are/governance',
                 external: true,
                 image: '/images/blocks/yali-capacity.jpeg',
@@ -86,32 +86,31 @@ export const NavigationItems: NavItem[] = [
                 label: 'UPCOMING EVENTS',
                 items: [
                     {
-                        title: 'Personal devotion',
-                        description: 'Build a daily listening habit',
-                        href: '/events/personal-devotion',
-                        image: '/images/blocks/child.png',
+                        title: 'Virtual Monthly Meeting',
+                        description: 'Learn and connect with members online',
+                        href: '/events/virtual-monthly-meeting-jan-2027',
+                        image: '/images/blocks/ynl-img1.jpeg',
                         iconVariant: 'neutral',
                     },
                     {
-                        title: 'Small groups',
-                        description: 'Share teachings with your group',
-                        href: '/events/small-groups',
+                        title: 'Face2Face Meeting',
+                        description: 'Meet members in person in Lagos',
+                        href: '/events/face2face-2027',
                         image: '/images/blocks/Join-yali.jpeg',
                         iconVariant: 'neutral',
                     },
                     {
-                        title: 'Church library',
-                        description:
-                            'One place for your congregation’s sermons',
-                        href: '/events/church-library',
-                        image: '/images/blocks/yali-inclusive.jpeg',
+                        title: 'Skills Lab 2027',
+                        description: 'Practical skills for young leaders',
+                        href: '/events/skills-lab-2027',
+                        image: '/images/blocks/yali-masterclass.jpeg',
                         iconVariant: 'brand',
                     },
                     {
-                        title: 'Share with family',
-                        description: 'Send messages to friends and family',
-                        href: '/events/share-with-family',
-                        image: '/images/blocks/what we do.jpeg',
+                        title: 'Adopt a School 2027',
+                        description: 'Support schools across the divisions',
+                        href: '/events/adopt-a-school-2027',
+                        image: '/images/blocks/ynl-img4.jpeg',
                         iconVariant: 'neutral',
                     },
                 ],
@@ -130,10 +129,10 @@ export const NavigationItems: NavItem[] = [
 ];
 
 export const COMPANY_LINKS = [
-    { href: '/about', label: 'About YALI' },
-    { href: '/our-histiry', label: 'Our History' },
-    { href: '/leadership', label: 'Leadership' },
-    { href: '/contact', label: 'Contact' },
+    { href: '/who-we-are', label: 'About YALI Lagos' },
+    { href: '/who-we-are/our-history', label: 'Our History' },
+    { href: '/who-we-are/leadership', label: 'Leadership' },
+    { href: 'mailto:yalinetworklagos@gmail.com', label: 'Contact' },
 ];
 
 // const LEGAL_LINKS = [
@@ -143,14 +142,20 @@ export const COMPANY_LINKS = [
 // ];
 
 export const COMMUNITY = [
-    { href: '/terms-of-service', label: 'Join the Network' },
-    { href: '/privacy-policy', label: 'Partner with us' },
-    { href: '/accessibility', label: 'Sponsor a program' },
+    { href: 'https://yali.state.gov/network/', label: 'Join the Network' },
+    {
+        href: 'mailto:yalinetworklagos@gmail.com?subject=Partnership',
+        label: 'Partner with us',
+    },
+    {
+        href: 'mailto:yalinetworklagos@gmail.com?subject=Programme%20sponsorship',
+        label: 'Sponsor a programme',
+    },
 ];
 
 export const SOCIAL_LINKS = [
     {
-        href: 'https://x.com',
+        href: 'https://x.com/yalinetworklag',
         label: 'X',
         icon: (
             <svg
@@ -165,7 +170,7 @@ export const SOCIAL_LINKS = [
         ),
     },
     {
-        href: 'https://linkedin.com',
+        href: 'https://www.linkedin.com/company/yali-network-lagos',
         label: 'LinkedIn',
         icon: (
             <svg
@@ -180,7 +185,7 @@ export const SOCIAL_LINKS = [
         ),
     },
     {
-        href: 'https://instagram.com',
+        href: 'https://www.instagram.com/yalinetworklag',
         label: 'Instagram',
         icon: (
             <svg
@@ -195,7 +200,7 @@ export const SOCIAL_LINKS = [
         ),
     },
     {
-        href: 'https://facebook.com',
+        href: 'https://www.facebook.com/yalinetworklag',
         label: 'Facebook',
         icon: (
             <svg
@@ -214,110 +219,63 @@ export const SOCIAL_LINKS = [
 export const purposeCards: IPurposeCard[] = [
     {
         number: '01',
-        label: 'Face2face',
+        label: 'Connect',
         title: 'Community of leaders',
         description:
-            'Monthly meetups where young leaders connect, share ideas, learn and build friendships in the city of Lagos.',
+            'Face2Face and virtual monthly meetings where young leaders connect, share ideas, learn and build friendships across Lagos.',
         className: 'bg-[#fff21f]',
     },
     {
         number: '02',
-        label: 'Create',
-        title: 'Social Impact projects',
+        label: 'Serve',
+        title: 'Social impact projects',
         description:
-            'Volunteer teams work with local communities to organise outreach, support social causes and respond to real needs across Lagos.',
+            'Members in our five IBILE divisions lead projects like Adopt a School and Digital Bridge, responding to real needs in their communities.',
         className: 'bg-[#15150d]',
         dark: true,
     },
     {
         number: '03',
-        label: 'Send',
+        label: 'Lead',
         title: 'Leaders for the city',
         description:
-            'We equip young leaders to take their skills into business, government, civil society and their communities to make a difference.',
+            'Through Skills Lab, the Business Clinic and YALI Network online courses, we equip young people to lead in business, government and civil society.',
         className: 'bg-[#f85c27]',
     },
 ];
 
 export const testimonials: ITestimonial[] = [
     {
-        quote: 'Ordina gave our team a clearer rhythm for planning, sharing feedback, and moving work forward together.',
-        name: 'Maya Chen',
-        role: 'Operations Lead',
-        brand: 'Journey',
+        quote: 'Leadership is not just about belonging to a network. It is about taking action, solving problems and creating lasting impact.',
+        name: 'Rahbihat Rabiu',
+        role: 'State Coordinator',
+        brand: 'Impact',
+        image: '/blocks/rahbihat.svg',
+        alt: 'Rahbihat Rabiu, State Coordinator',
+    },
+    {
+        quote: 'Entrepreneurship needs more than competitions. It needs access, visibility, knowledge and opportunities, and that is what the Business Clinic is built to give.',
+        name: 'Adeyemi Oluwabunmi',
+        role: 'Deputy Coordinator',
+        brand: 'Business Clinic',
         image: '/blocks/adeyemi.svg',
-        alt: 'Journey testimonial profile',
+        alt: 'Adeyemi Oluwabunmi, Deputy Coordinator',
     },
     {
-        quote: 'Ordina stood out from the first moment. After a week, our entire team felt more structured, aligned, and clear on what to prioritize.',
-        name: 'Liam Hart',
-        role: 'Product Lead',
-        brand: 'AIVA',
-        image: '/blocks/ugomma.svg',
-        alt: 'Liam Hart portrait',
-    },
-    {
-        quote: 'The level of clarity Ordina provides is incredible. Our projects stay organized, and collaboration finally feels effortless.',
-        name: 'Sofia Alvarez',
-        role: 'Team Lead, Product Strategy',
-        brand: 'Alexun',
-        image: '/blocks/emmanuel.svg',
-        alt: 'Sofia Alvarez portrait',
+        quote: 'Skills Lab gave young people space to learn, exchange ideas, unlearn, relearn and build the capacity to lead with purpose.',
+        name: 'Excellent Isaac',
+        role: 'Programmes Coordinator',
+        brand: 'Skills Lab',
+        image: '/blocks/excellent.svg',
+        alt: 'Excellent Isaac, Programmes Coordinator',
     },
 ];
 
 export const Images = [
-    { src: '/images/blocks/yali-work.jpeg', alt: 'yali work' },
-    { src: '/images/blocks/yali-impact.jpeg', alt: 'yali impact' },
-    { src: '/images/blocks/yali-capacity.jpeg', alt: 'yali capacity' },
-    { src: '/images/blocks/yali-inclusive.jpeg', alt: 'yali inclusive' },
-];
-
-export const events: IEvent[] = [
-    {
-        day: '20',
-        month: 'NOV',
-        type: 'MEETUP',
-        location: 'Lekki, Lagos',
-        title: 'AI, Work & the Career',
-        description:
-            'An evening of talks and prayer on building AI responsibly in African markets.',
-        accent: 'bg-[#e8e3dc]',
-        slug: 'ai-work-career',
-    },
-    {
-        day: '05',
-        month: 'DEC',
-        type: 'CREATE',
-        location: 'Yaba, lagos',
-        title: 'Create Weekend: AgTech',
-        description:
-            'Small teams prototype tools with smallholder farmers over two days.',
-        accent: 'bg-[#2695bd] text-white',
-        slug: 'create-weekend-agtech',
-    },
-    {
-        day: '11',
-        month: 'DEC',
-        type: 'STORY NIGHT',
-        location: 'Lagos',
-        title: 'Story Night',
-        description:
-            'Founders and engineers share how faith shapes what they build.',
-        accent: 'bg-[#fff21f]',
-        slug: 'story-night',
-    },
-    {
-        day: '15',
-        month: 'JAN',
-        type: 'ONLINE',
-        location: 'Online',
-        title: 'Pan-African Builders Call',
-        description:
-            'A monthly call for city leaders and Create teams across the continent.',
-        accent: 'bg-[#15150d] text-white',
-        slug: 'pan-african-builders-call',
-    },
+    { src: '/images/blocks/yali-work.jpeg', alt: 'A member speaking at a community event' },
+    { src: '/images/blocks/yali-impact.jpeg', alt: 'Members at a community outreach' },
+    { src: '/images/blocks/yali-capacity.jpeg', alt: 'Members at a capacity-building session' },
+    { src: '/images/blocks/yali-inclusive.jpeg', alt: 'A mental health awareness campaign in Lagos' },
 ];
 
 export const blogCategories = [
@@ -333,465 +291,105 @@ export const blogCategories = [
 
 export const stories: IStory[] = [
     {
-        author: 'Damola Oladipo',
-        image: '/images/blocks/yali-work.jpeg',
-        alt: 'Two people having an interview in a blue studio',
-        tags: ['AI', 'ARTICLE'],
-        title: 'Why this AI Age Needs More Than Human Leadership',
-        desc: 'Everyone says AI increases the value of distinctly human leadership. But something substantial is missing from that thesis.',
-        slug: 'ai-leadership',
+        author: 'YALI Network Lagos',
+        image: '/images/blocks/ynl-img2.jpeg',
+        alt: 'A Business Clinic winner receiving an award plaque',
+        tags: ['ENTREPRENEURSHIP', 'NEWS'],
+        title: 'Business Clinic 2026: 150+ businesses, 10 finalists, 3 winners',
+        desc: 'Our maiden Business Clinic and Mini Accelerator ended with a pitch competition, award plaques and five business school scholarships.',
+        slug: 'business-clinic-2026',
         content: [
-            `I've been overwhelmed by the amount of leadership books, articles, and podcasts on how to lead in the AI era.`,
+            `On Thursday, 19 November 2026, YALI Network Lagos hosted the pitch competition that closed its maiden Business Clinic and Mini Accelerator Programme. Ten finalists, shortlisted from more than 150 registrations, pitched their businesses to a panel of judges.`,
 
-            `And they all seem to be saying the same thing: AI increases the value of distinctly human leadership. McKinsey argued that AI can write, design, code, and complete tasks at breakneck speed, but it still can't do the hard work of leadership itself. Harvard Business Review says that heavy use of AI is undermining the original judgment leaders need. The World Economic Forum says that the real value of the future is in identifying problems, done most uniquely by humans.`,
+            `The programme was designed to equip young entrepreneurs with practical business knowledge, mentorship and business development skills. More than 90 participants took part in the four-week Mini Accelerator, learning how to build sustainable business models, improve their competitiveness and present their businesses to partners and investors.`,
 
-            `I am overall pleased to see this emerging consistent thesis. But I keep feeling like we're missing something substantial.`,
+            `Scholar Tutor Online (STOT), founded by Abdulrasheed Sifawu, took first place. Ummisnature came second and Balcreatives came third. The finalists represented EdTech, the creative industries, manufacturing, healthcare, climate technology and other sectors.`,
 
-            `I've had the immense privilege over the last ten years of learning from world-class leaders while helping build YALI Network Lagosinto a global community of hundreds of leaders. The ones I keep coming back to for advice are rarely just impressive. Yes, they are deeply human. They listen well. They care about people. They know how to be present.`,
+            `Trophies were only part of the reward. The top five businesses (STOT, Ummisnature, Balcreatives, Ndà Wears and Climate Alpha) each received a scholarship to take one of five professional courses at Youniverse Business School free of charge, and the top six were offered newspaper features.`,
 
-            `But the best of them seem to be operating from something deeper than human skill alone.`,
+            `The Business Clinic was organised with our headline partners, American Corner Ikeja and Youniverse Business School, alongside The Mirror Newspaper, The Excellent Isaac Foundation, SEP Concept Media Agency, Ashabi Sauce and El Stanza. Mrs Susanne Ogunleye, National Vice President, Mandela Washington Fellowship, gave the keynote address.`,
 
-            `Their leadership is shaped by dependence on God, conviction, discernment, restraint, and wisdom. In other words, I keep noticing something deeper than human leadership. What I see in them is godly leadership.`,
+            `The planning committee was led by Adeyemi Oluwabunmi, Programme Chair and Convener, with Morenike Ajidagba (Programme Director), Chosen Chigozie Onyegbula (Programme Secretary), Ifunaya Ernest (Public Relations Officer) and Edward Oko (Operations Lead).`,
 
-            `This AI age needs more than human leadership. It needs godly leadership.`,
-
-            `That could sound like a loaded statement, so let me explain what I mean.`,
-
-            `I do agree that being more human is essential and so important. Prioritize being in person, have compassion and empathy, and care deeply about people. Yet, truly transformational leaders have something else about them. The leaders who most compel me are not simply charismatic, strategic, or gifted. There is often a depth beneath their leadership: a spiritual weight, a clarity, a steadiness, a way of being before God that is hard to quantify but easy to recognize.`,
-
-            `Godliness is a life ordered toward God. Think of the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control from Galatians 5:22–23. Or the eldership qualifications in 1 Timothy 3 and Titus 1. Or lastly, 2 Peter 1:5–7 lays out a compelling vision for godliness: Make every effort to supplement your faith with virtue, and virtue with knowledge, and knowledge with self-control, and self-control with steadfastness, and steadfastness with godliness, and godliness with brotherly affection, and brotherly affection with love.`,
-
-            `In this AI moment in particular, I feel like AI itself exerts a formation pressure on us. AI tends to push us towards something. A way of doing things. Now, I believe that way can be useful, such as asking better questions and improving efficiencies. But godly leadership resists these formative pressures by operating from a different posture.`,
-
-            `Therefore, here are five traits I believe are uniquely helpful right now.`,
-
-            `1. Lead With a Deep Dependence.`,
-
-            `AI tends to push us towards control. It gives us this odd feeling that with enough information, analysis or knowledge, we can manage the uncertainty we are living in. As if we can engineer the right outcomes.`,
-
-            `But godly leaders practice a rich and deep dependence on God. I've been learning to pray before I prompt. My friend Cameron Doolittle helped write a great book titled Lead with Prayer. It is a fundamental trust in the Lord and belief that apart from Jesus we can do nothing. Jesus himself would withdraw to pray and constantly talked about doing the will of Him who sent him. It is a deep well of trust in God above all.`,
-
-            `2. Lead With a Courageous Conviction.`,
-
-            `AI tends to push us toward what is probable. AI is incredible at recognizing patterns and generating likely outputs but it can subtly train us to trust what is most plausible rather than to trust what may be most faithful or countercultural.`,
-
-            `Godly leaders are willing to act on faithful conviction. It comes from a deep conviction from the Lord. Jesus repeatedly acted in ways that confounded conventional expectations. He touched people others avoided, withdrew when crowds wanted more, and rejected shortcuts to power. It reminds me of 2 Timothy 1:7: God gave us a spirit not of fear but of power and love and self-control. I remind our staff team often that the most important thing we can do in leading YALI Network Lagosis act in faithful obedience to the Lord. The fruit of that is always the right fruit.`,
-
-            `3. Lead With a Patient Discernment.`,
-
-            `AI tends to push us towards speed. An important gap used to exist between a question and an answer. That gap allowed for our minds to be open to new possibilities. AI is eliminating that gap and immediacy now feels normal and patience feels inefficient.`,
-
-            `But godly leaders are slow and thoughtful. That doesn't mean they don't want to see meaningful impact at scale. It's just that they do not succumb to the illusion that speed equals success. AI collapses the distance between question and answer. Wisdom often requires restoring some distance. It reminds me of the time Paul prayed that believers would grow in knowledge and all discernment, so that they may approve what is excellent (Philippians 1:9–10). Great leaders pursue excellence. They build a culture of excellence. But it comes from patient discernment, making many small great decisions over a period of time that leads to greatest impact.`,
-
-            `4. Lead With Disciplined Limits.`,
-
-            `AI tends to push us towards more. It is so easy to draft a strategy, create ideas, and make things. The intoxication of this AI moment is rooted in the unlimited possibilities and potential. Yet this increased capacity can quietly become an increased hunger for productivity, doing, and carrying more. It's one of the reasons I feel the utopian vision of a nearly workless future underestimates our seemingly limitless human appetite for more.`,
-
-            `Godly leaders, however, know what they are called to and, equally importantly, what they are not called to. They say no. Just because AI enables me to do more does not mean God has called me to do more. The best leaders I know constantly ask me, what are you saying no to right now? It is the self-control we see in Galatians 5 and 1 Timothy 3. Key things like sleep, sabbath, rest. And the best leaders I know have learned how they truly rest and double down on doing that in the right rhythms.`,
-
-            `5. Lead With a Relentless Curiosity.`,
-
-            `AI tends to push us towards answers. It can respond to anything and anytime. We are slowly being trained to move to conclusions too quickly out of uncertainty, rather than sitting in ambiguity long enough to understand what is really going on.`,
-
-            `Godly leaders are non-stop asking thoughtful and timely questions. They want to know more. They are quick to listen and slow to assume they understand. They also resist the urge to demonstrate how quickly they understand. They keep listening long enough to discover what they do not yet understand. It reminds me of James 1:19: quick to hear, slow to speak. Godly leaders are slow to assume and quick to understand.`,
-
-            `None of this means leaders should resist AI. I use it constantly. It can make us better informed, more productive, and more capable. The danger is not using AI; the danger is allowing the logic of the tool to become the logic of our leadership. AI may shape what we can do as leaders. But Jesus must still shape who we become as leaders. Godly leaders.`,
+            `Building better businesses: learn, grow, pitch. Follow YALI Network Lagos as we keep spotlighting the entrepreneurs who emerged from the Business Clinic.`,
         ],
     },
     {
-        author: 'Damola Oladipo',
-        image: '/images/blocks/yali-impact.jpeg',
-        alt: 'A filmmaker speaking in a studio',
-        tags: ['GOSPEL', 'ARTICLE'],
-        title: 'The Gospel of Silicon Valley',
-        desc: 'Technology shapes our lives, our work and our future. God desires to move powerfully in and through this space.',
-        slug: 'gospel-silicon-valley',
+        author: 'YALI Network Lagos',
+        image: '/images/blocks/yali-capacity.jpeg',
+        alt: 'Members attending a Skills Lab session',
+        tags: ['LEADERSHIP', 'RECAP'],
+        title: 'Six Skills Labs, one mission: building purposeful leaders',
+        desc: 'Our 2026 Skills Lab series covered AI, financial management, storytelling and leadership, ending at the U.S. Consulate General, Lagos.',
+        slug: 'skills-lab-2026',
         content: [
-            `I've been overwhelmed by the amount of leadership books, articles, and podcasts on how to lead in the AI era.`,
+            `In 2026, YALI Network Lagos delivered six editions of Skills Lab, our professional development series for young people who want to grow as leaders.`,
 
-            `And they all seem to be saying the same thing: AI increases the value of distinctly human leadership. McKinsey argued that AI can write, design, code, and complete tasks at breakneck speed, but it still can't do the hard work of leadership itself. Harvard Business Review says that heavy use of AI is undermining the original judgment leaders need. The World Economic Forum says that the real value of the future is in identifying problems, done most uniquely by humans.`,
+            `Across the series, sessions covered artificial intelligence, financial management, storytelling, leadership and other essential professional skills, giving members room to learn, exchange ideas, challenge existing perspectives, unlearn and relearn.`,
 
-            `I am overall pleased to see this emerging consistent thesis. But I keep feeling like we're missing something substantial.`,
+            `The sixth and final edition, Skills Lab 6.0: Leadership in Action – Essential Skills for Leading Yourself and Others, took place on Tuesday, 24 November 2026 at the U.S. Consulate General, Lagos. It featured sessions from Dr Wale Olasoji, Ayisat Agbaje and Yusuf Temilola Nurudeen.`,
 
-            `I've had the immense privilege over the last ten years of learning from world-class leaders while helping build YALI Network Lagosinto a global community of hundreds of leaders. The ones I keep coming back to for advice are rarely just impressive. Yes, they are deeply human. They listen well. They care about people. They know how to be present.`,
+            `The showcase day was delivered with our partners, MWFAAN Nigeria, the Mandela Washington Fellowship alumni association, and planned by a committee of Adeyemi Oluwabunmi, Susanne Ogunleye, Julius Ilori, Emonena A. Akwara and Rahbihat Rabiu.`,
 
-            `But the best of them seem to be operating from something deeper than human skill alone.`,
-
-            `Their leadership is shaped by dependence on God, conviction, discernment, restraint, and wisdom. In other words, I keep noticing something deeper than human leadership. What I see in them is godly leadership.`,
-
-            `This AI age needs more than human leadership. It needs godly leadership.`,
-
-            `That could sound like a loaded statement, so let me explain what I mean.`,
-
-            `I do agree that being more human is essential and so important. Prioritize being in person, have compassion and empathy, and care deeply about people. Yet, truly transformational leaders have something else about them. The leaders who most compel me are not simply charismatic, strategic, or gifted. There is often a depth beneath their leadership: a spiritual weight, a clarity, a steadiness, a way of being before God that is hard to quantify but easy to recognize.`,
-
-            `Godliness is a life ordered toward God. Think of the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control from Galatians 5:22–23. Or the eldership qualifications in 1 Timothy 3 and Titus 1. Or lastly, 2 Peter 1:5–7 lays out a compelling vision for godliness: Make every effort to supplement your faith with virtue, and virtue with knowledge, and knowledge with self-control, and self-control with steadfastness, and steadfastness with godliness, and godliness with brotherly affection, and brotherly affection with love.`,
-
-            `In this AI moment in particular, I feel like AI itself exerts a formation pressure on us. AI tends to push us towards something. A way of doing things. Now, I believe that way can be useful, such as asking better questions and improving efficiencies. But godly leadership resists these formative pressures by operating from a different posture.`,
-
-            `Therefore, here are five traits I believe are uniquely helpful right now.`,
-
-            `1. Lead With a Deep Dependence.`,
-
-            `AI tends to push us towards control. It gives us this odd feeling that with enough information, analysis or knowledge, we can manage the uncertainty we are living in. As if we can engineer the right outcomes.`,
-
-            `But godly leaders practice a rich and deep dependence on God. I've been learning to pray before I prompt. My friend Cameron Doolittle helped write a great book titled Lead with Prayer. It is a fundamental trust in the Lord and belief that apart from Jesus we can do nothing. Jesus himself would withdraw to pray and constantly talked about doing the will of Him who sent him. It is a deep well of trust in God above all.`,
-
-            `2. Lead With a Courageous Conviction.`,
-
-            `AI tends to push us toward what is probable. AI is incredible at recognizing patterns and generating likely outputs but it can subtly train us to trust what is most plausible rather than to trust what may be most faithful or countercultural.`,
-
-            `Godly leaders are willing to act on faithful conviction. It comes from a deep conviction from the Lord. Jesus repeatedly acted in ways that confounded conventional expectations. He touched people others avoided, withdrew when crowds wanted more, and rejected shortcuts to power. It reminds me of 2 Timothy 1:7: God gave us a spirit not of fear but of power and love and self-control. I remind our staff team often that the most important thing we can do in leading YALI Network Lagosis act in faithful obedience to the Lord. The fruit of that is always the right fruit.`,
-
-            `3. Lead With a Patient Discernment.`,
-
-            `AI tends to push us towards speed. An important gap used to exist between a question and an answer. That gap allowed for our minds to be open to new possibilities. AI is eliminating that gap and immediacy now feels normal and patience feels inefficient.`,
-
-            `But godly leaders are slow and thoughtful. That doesn't mean they don't want to see meaningful impact at scale. It's just that they do not succumb to the illusion that speed equals success. AI collapses the distance between question and answer. Wisdom often requires restoring some distance. It reminds me of the time Paul prayed that believers would grow in knowledge and all discernment, so that they may approve what is excellent (Philippians 1:9–10). Great leaders pursue excellence. They build a culture of excellence. But it comes from patient discernment, making many small great decisions over a period of time that leads to greatest impact.`,
-
-            `4. Lead With Disciplined Limits.`,
-
-            `AI tends to push us towards more. It is so easy to draft a strategy, create ideas, and make things. The intoxication of this AI moment is rooted in the unlimited possibilities and potential. Yet this increased capacity can quietly become an increased hunger for productivity, doing, and carrying more. It's one of the reasons I feel the utopian vision of a nearly workless future underestimates our seemingly limitless human appetite for more.`,
-
-            `Godly leaders, however, know what they are called to and, equally importantly, what they are not called to. They say no. Just because AI enables me to do more does not mean God has called me to do more. The best leaders I know constantly ask me, what are you saying no to right now? It is the self-control we see in Galatians 5 and 1 Timothy 3. Key things like sleep, sabbath, rest. And the best leaders I know have learned how they truly rest and double down on doing that in the right rhythms.`,
-
-            `5. Lead With a Relentless Curiosity.`,
-
-            `AI tends to push us towards answers. It can respond to anything and anytime. We are slowly being trained to move to conclusions too quickly out of uncertainty, rather than sitting in ambiguity long enough to understand what is really going on.`,
-
-            `Godly leaders are non-stop asking thoughtful and timely questions. They want to know more. They are quick to listen and slow to assume they understand. They also resist the urge to demonstrate how quickly they understand. They keep listening long enough to discover what they do not yet understand. It reminds me of James 1:19: quick to hear, slow to speak. Godly leaders are slow to assume and quick to understand.`,
-
-            `None of this means leaders should resist AI. I use it constantly. It can make us better informed, more productive, and more capable. The danger is not using AI; the danger is allowing the logic of the tool to become the logic of our leadership. AI may shape what we can do as leaders. But Jesus must still shape who we become as leaders. Godly leaders.`,
+            `Six series down, countless lessons gained and many more possibilities ahead. Follow us to hear when the 2027 series opens.`,
         ],
     },
     {
-        author: 'Damola Oladipo',
-        image: '/images/blocks/yali-inclusive.jpeg',
-        alt: 'Illustration of diverse people beside a world map',
-        tags: ['AI', 'SPOTLIGHT'],
-        title: 'This AI Moment is a Leadership Moment',
-        desc: 'An opportunity and a challenge for believers: engaging with technology while staying rooted in timeless biblical truth.',
-        slug: 'ai-gospel',
+        author: 'YALI Network Lagos',
+        image: '/images/blocks/ynl-img3.jpeg',
+        alt: 'Members with secondary school students in Lagos',
+        tags: ['EDUCATION', 'IMPACT'],
+        title: 'Digital Bridge: 200+ Ajegunle students trained in digital skills',
+        desc: 'Our September 2026 intending member cohort taught digital literacy and responsible AI use in three secondary schools.',
+        slug: 'digital-bridge-ajegunle',
         content: [
-            `I've been overwhelmed by the amount of leadership books, articles, and podcasts on how to lead in the AI era.`,
+            `On Friday, 20 November 2026, the September 2026 Intending Member Cohort of YALI Network Lagos delivered Digital Bridge in Ajegunle, Lagos.`,
 
-            `And they all seem to be saying the same thing: AI increases the value of distinctly human leadership. McKinsey argued that AI can write, design, code, and complete tasks at breakneck speed, but it still can't do the hard work of leadership itself. Harvard Business Review says that heavy use of AI is undermining the original judgment leaders need. The World Economic Forum says that the real value of the future is in identifying problems, done most uniquely by humans.`,
+            `More than 200 secondary school students across three schools received training in digital literacy and the responsible use of artificial intelligence, helping prepare them for opportunities in an increasingly digital world.`,
 
-            `I am overall pleased to see this emerging consistent thesis. But I keep feeling like we're missing something substantial.`,
+            `The project was led by intending members as part of their journey into the network. It showed that leadership is not just about belonging to a network. It is about taking action, solving problems and creating lasting impact.`,
 
-            `I've had the immense privilege over the last ten years of learning from world-class leaders while helping build YALI Network Lagosinto a global community of hundreds of leaders. The ones I keep coming back to for advice are rarely just impressive. Yes, they are deeply human. They listen well. They care about people. They know how to be present.`,
-
-            `But the best of them seem to be operating from something deeper than human skill alone.`,
-
-            `Their leadership is shaped by dependence on God, conviction, discernment, restraint, and wisdom. In other words, I keep noticing something deeper than human leadership. What I see in them is godly leadership.`,
-
-            `This AI age needs more than human leadership. It needs godly leadership.`,
-
-            `That could sound like a loaded statement, so let me explain what I mean.`,
-
-            `I do agree that being more human is essential and so important. Prioritize being in person, have compassion and empathy, and care deeply about people. Yet, truly transformational leaders have something else about them. The leaders who most compel me are not simply charismatic, strategic, or gifted. There is often a depth beneath their leadership: a spiritual weight, a clarity, a steadiness, a way of being before God that is hard to quantify but easy to recognize.`,
-
-            `Godliness is a life ordered toward God. Think of the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control from Galatians 5:22–23. Or the eldership qualifications in 1 Timothy 3 and Titus 1. Or lastly, 2 Peter 1:5–7 lays out a compelling vision for godliness: Make every effort to supplement your faith with virtue, and virtue with knowledge, and knowledge with self-control, and self-control with steadfastness, and steadfastness with godliness, and godliness with brotherly affection, and brotherly affection with love.`,
-
-            `In this AI moment in particular, I feel like AI itself exerts a formation pressure on us. AI tends to push us towards something. A way of doing things. Now, I believe that way can be useful, such as asking better questions and improving efficiencies. But godly leadership resists these formative pressures by operating from a different posture.`,
-
-            `Therefore, here are five traits I believe are uniquely helpful right now.`,
-
-            `1. Lead With a Deep Dependence.`,
-
-            `AI tends to push us towards control. It gives us this odd feeling that with enough information, analysis or knowledge, we can manage the uncertainty we are living in. As if we can engineer the right outcomes.`,
-
-            `But godly leaders practice a rich and deep dependence on God. I've been learning to pray before I prompt. My friend Cameron Doolittle helped write a great book titled Lead with Prayer. It is a fundamental trust in the Lord and belief that apart from Jesus we can do nothing. Jesus himself would withdraw to pray and constantly talked about doing the will of Him who sent him. It is a deep well of trust in God above all.`,
-
-            `2. Lead With a Courageous Conviction.`,
-
-            `AI tends to push us toward what is probable. AI is incredible at recognizing patterns and generating likely outputs but it can subtly train us to trust what is most plausible rather than to trust what may be most faithful or countercultural.`,
-
-            `Godly leaders are willing to act on faithful conviction. It comes from a deep conviction from the Lord. Jesus repeatedly acted in ways that confounded conventional expectations. He touched people others avoided, withdrew when crowds wanted more, and rejected shortcuts to power. It reminds me of 2 Timothy 1:7: God gave us a spirit not of fear but of power and love and self-control. I remind our staff team often that the most important thing we can do in leading YALI Network Lagosis act in faithful obedience to the Lord. The fruit of that is always the right fruit.`,
-
-            `3. Lead With a Patient Discernment.`,
-
-            `AI tends to push us towards speed. An important gap used to exist between a question and an answer. That gap allowed for our minds to be open to new possibilities. AI is eliminating that gap and immediacy now feels normal and patience feels inefficient.`,
-
-            `But godly leaders are slow and thoughtful. That doesn't mean they don't want to see meaningful impact at scale. It's just that they do not succumb to the illusion that speed equals success. AI collapses the distance between question and answer. Wisdom often requires restoring some distance. It reminds me of the time Paul prayed that believers would grow in knowledge and all discernment, so that they may approve what is excellent (Philippians 1:9–10). Great leaders pursue excellence. They build a culture of excellence. But it comes from patient discernment, making many small great decisions over a period of time that leads to greatest impact.`,
-
-            `4. Lead With Disciplined Limits.`,
-
-            `AI tends to push us towards more. It is so easy to draft a strategy, create ideas, and make things. The intoxication of this AI moment is rooted in the unlimited possibilities and potential. Yet this increased capacity can quietly become an increased hunger for productivity, doing, and carrying more. It's one of the reasons I feel the utopian vision of a nearly workless future underestimates our seemingly limitless human appetite for more.`,
-
-            `Godly leaders, however, know what they are called to and, equally importantly, what they are not called to. They say no. Just because AI enables me to do more does not mean God has called me to do more. The best leaders I know constantly ask me, what are you saying no to right now? It is the self-control we see in Galatians 5 and 1 Timothy 3. Key things like sleep, sabbath, rest. And the best leaders I know have learned how they truly rest and double down on doing that in the right rhythms.`,
-
-            `5. Lead With a Relentless Curiosity.`,
-
-            `AI tends to push us towards answers. It can respond to anything and anytime. We are slowly being trained to move to conclusions too quickly out of uncertainty, rather than sitting in ambiguity long enough to understand what is really going on.`,
-
-            `Godly leaders are non-stop asking thoughtful and timely questions. They want to know more. They are quick to listen and slow to assume they understand. They also resist the urge to demonstrate how quickly they understand. They keep listening long enough to discover what they do not yet understand. It reminds me of James 1:19: quick to hear, slow to speak. Godly leaders are slow to assume and quick to understand.`,
-
-            `None of this means leaders should resist AI. I use it constantly. It can make us better informed, more productive, and more capable. The danger is not using AI; the danger is allowing the logic of the tool to become the logic of our leadership. AI may shape what we can do as leaders. But Jesus must still shape who we become as leaders. Godly leaders.`,
+            `We thank Olumide D. Fakorede for his mentorship, guidance and support throughout the project, and JAG Media for their partnership in telling its story.`,
         ],
     },
     {
-        author: 'Damola Oladipo',
-        image: '/images/blocks/bg-mage.png',
-        alt: 'Two people having an interview in a blue studio',
-        tags: ['AI', 'ARTICLE'],
-        title: 'Why this AI Age Needs More Than Human Leadership',
-        desc: 'Everyone says AI increases the value of distinctly human leadership. But something substantial is missing from that thesis.',
-        slug: 'ai-leadership',
+        author: 'YALI Network Lagos',
+        image: '/images/blocks/ynl-img4.jpeg',
+        alt: 'Members and students outside a school in Lagos',
+        tags: ['EDUCATION', 'PROJECT'],
+        title: 'Adopt a School: supporting schools across the five IBILE divisions',
+        desc: 'Our first major project of 2026 brought members together to support underserved schools in Ikorodu, Badagry, Ikeja, Lagos Island and Epe.',
+        slug: 'adopt-a-school-2026',
         content: [
-            `I've been overwhelmed by the amount of leadership books, articles, and podcasts on how to lead in the AI era.`,
+            `In March 2026, YALI Network Lagos launched Adopt a School, a state-wide initiative to promote sustainable educational development in communities across Lagos State.`,
 
-            `And they all seem to be saying the same thing: AI increases the value of distinctly human leadership. McKinsey argued that AI can write, design, code, and complete tasks at breakneck speed, but it still can't do the hard work of leadership itself. Harvard Business Review says that heavy use of AI is undermining the original judgment leaders need. The World Economic Forum says that the real value of the future is in identifying problems, done most uniquely by humans.`,
+            `The project runs across the five IBILE divisions: Ikorodu, Badagry, Ikeja, Lagos Island and Epe. In each division, members lead interventions in a selected school, from educational support and mentorship to infrastructure support, health awareness and digital learning.`,
 
-            `I am overall pleased to see this emerging consistent thesis. But I keep feeling like we're missing something substantial.`,
+            `Each division meets to select a Division Lead, then develops a project plan naming the school, the proposed intervention and the implementation date. Plans are approved by the hub leadership, and the division secures consent from the school management before work begins.`,
 
-            `I've had the immense privilege over the last ten years of learning from world-class leaders while helping build YALI Network Lagosinto a global community of hundreds of leaders. The ones I keep coming back to for advice are rarely just impressive. Yes, they are deeply human. They listen well. They care about people. They know how to be present.`,
+            `Members document their work with photos, share it on social media and submit a short report at the end, so the network can capture the outcomes and impact of every intervention.`,
 
-            `But the best of them seem to be operating from something deeper than human skill alone.`,
-
-            `Their leadership is shaped by dependence on God, conviction, discernment, restraint, and wisdom. In other words, I keep noticing something deeper than human leadership. What I see in them is godly leadership.`,
-
-            `This AI age needs more than human leadership. It needs godly leadership.`,
-
-            `That could sound like a loaded statement, so let me explain what I mean.`,
-
-            `I do agree that being more human is essential and so important. Prioritize being in person, have compassion and empathy, and care deeply about people. Yet, truly transformational leaders have something else about them. The leaders who most compel me are not simply charismatic, strategic, or gifted. There is often a depth beneath their leadership: a spiritual weight, a clarity, a steadiness, a way of being before God that is hard to quantify but easy to recognize.`,
-
-            `Godliness is a life ordered toward God. Think of the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control from Galatians 5:22–23. Or the eldership qualifications in 1 Timothy 3 and Titus 1. Or lastly, 2 Peter 1:5–7 lays out a compelling vision for godliness: Make every effort to supplement your faith with virtue, and virtue with knowledge, and knowledge with self-control, and self-control with steadfastness, and steadfastness with godliness, and godliness with brotherly affection, and brotherly affection with love.`,
-
-            `In this AI moment in particular, I feel like AI itself exerts a formation pressure on us. AI tends to push us towards something. A way of doing things. Now, I believe that way can be useful, such as asking better questions and improving efficiencies. But godly leadership resists these formative pressures by operating from a different posture.`,
-
-            `Therefore, here are five traits I believe are uniquely helpful right now.`,
-
-            `1. Lead With a Deep Dependence.`,
-
-            `AI tends to push us towards control. It gives us this odd feeling that with enough information, analysis or knowledge, we can manage the uncertainty we are living in. As if we can engineer the right outcomes.`,
-
-            `But godly leaders practice a rich and deep dependence on God. I've been learning to pray before I prompt. My friend Cameron Doolittle helped write a great book titled Lead with Prayer. It is a fundamental trust in the Lord and belief that apart from Jesus we can do nothing. Jesus himself would withdraw to pray and constantly talked about doing the will of Him who sent him. It is a deep well of trust in God above all.`,
-
-            `2. Lead With a Courageous Conviction.`,
-
-            `AI tends to push us toward what is probable. AI is incredible at recognizing patterns and generating likely outputs but it can subtly train us to trust what is most plausible rather than to trust what may be most faithful or countercultural.`,
-
-            `Godly leaders are willing to act on faithful conviction. It comes from a deep conviction from the Lord. Jesus repeatedly acted in ways that confounded conventional expectations. He touched people others avoided, withdrew when crowds wanted more, and rejected shortcuts to power. It reminds me of 2 Timothy 1:7: God gave us a spirit not of fear but of power and love and self-control. I remind our staff team often that the most important thing we can do in leading YALI Network Lagosis act in faithful obedience to the Lord. The fruit of that is always the right fruit.`,
-
-            `3. Lead With a Patient Discernment.`,
-
-            `AI tends to push us towards speed. An important gap used to exist between a question and an answer. That gap allowed for our minds to be open to new possibilities. AI is eliminating that gap and immediacy now feels normal and patience feels inefficient.`,
-
-            `But godly leaders are slow and thoughtful. That doesn't mean they don't want to see meaningful impact at scale. It's just that they do not succumb to the illusion that speed equals success. AI collapses the distance between question and answer. Wisdom often requires restoring some distance. It reminds me of the time Paul prayed that believers would grow in knowledge and all discernment, so that they may approve what is excellent (Philippians 1:9–10). Great leaders pursue excellence. They build a culture of excellence. But it comes from patient discernment, making many small great decisions over a period of time that leads to greatest impact.`,
-
-            `4. Lead With Disciplined Limits.`,
-
-            `AI tends to push us towards more. It is so easy to draft a strategy, create ideas, and make things. The intoxication of this AI moment is rooted in the unlimited possibilities and potential. Yet this increased capacity can quietly become an increased hunger for productivity, doing, and carrying more. It's one of the reasons I feel the utopian vision of a nearly workless future underestimates our seemingly limitless human appetite for more.`,
-
-            `Godly leaders, however, know what they are called to and, equally importantly, what they are not called to. They say no. Just because AI enables me to do more does not mean God has called me to do more. The best leaders I know constantly ask me, what are you saying no to right now? It is the self-control we see in Galatians 5 and 1 Timothy 3. Key things like sleep, sabbath, rest. And the best leaders I know have learned how they truly rest and double down on doing that in the right rhythms.`,
-
-            `5. Lead With a Relentless Curiosity.`,
-
-            `AI tends to push us towards answers. It can respond to anything and anytime. We are slowly being trained to move to conclusions too quickly out of uncertainty, rather than sitting in ambiguity long enough to understand what is really going on.`,
-
-            `Godly leaders are non-stop asking thoughtful and timely questions. They want to know more. They are quick to listen and slow to assume they understand. They also resist the urge to demonstrate how quickly they understand. They keep listening long enough to discover what they do not yet understand. It reminds me of James 1:19: quick to hear, slow to speak. Godly leaders are slow to assume and quick to understand.`,
-
-            `None of this means leaders should resist AI. I use it constantly. It can make us better informed, more productive, and more capable. The danger is not using AI; the danger is allowing the logic of the tool to become the logic of our leadership. AI may shape what we can do as leaders. But Jesus must still shape who we become as leaders. Godly leaders.`,
+            `Adopt a School is an official hub initiative coordinated by the YALI Network Lagos leadership. It reflects what we believe: young leaders can deliver meaningful, measurable impact in their own communities.`,
         ],
     },
     {
-        author: 'Damola Oladipo',
-        image: '/images/blocks/bg-mage.png',
-        alt: 'A filmmaker speaking in a studio',
-        tags: ['GOSPEL', 'ARTICLE'],
-        title: 'The Gospel of Silicon Valley',
-        desc: 'Technology shapes our lives, our work and our future. God desires to move powerfully in and through this space.',
-        slug: 'gospel-silicon-valley',
+        author: 'YALI Network Lagos',
+        image: '/images/blocks/Yali-medical outreach.jpeg',
+        alt: 'Members running a community medical outreach',
+        tags: ['HISTORY', 'SPOTLIGHT'],
+        title: 'From Face2Face meetups to a state-wide network',
+        desc: 'How YALI Network Lagos grew from volunteer workshops in 2016 into a hub with divisions across the state.',
+        slug: 'our-story',
         content: [
-            `I've been overwhelmed by the amount of leadership books, articles, and podcasts on how to lead in the AI era.`,
+            `The YALI Network gives young Africans free tools, online courses and connections to become a positive force for change in their communities. In Lagos, members have long met in person to turn that learning into action.`,
 
-            `And they all seem to be saying the same thing: AI increases the value of distinctly human leadership. McKinsey argued that AI can write, design, code, and complete tasks at breakneck speed, but it still can't do the hard work of leadership itself. Harvard Business Review says that heavy use of AI is undermining the original judgment leaders need. The World Economic Forum says that the real value of the future is in identifying problems, done most uniquely by humans.`,
+            `In February 2016, the YALI Network Face2Face group in Lagos organised its maiden Productivity Enhancement Series workshop at the University of Lagos, a free session on purpose, careers, business and civic engagement.`,
 
-            `I am overall pleased to see this emerging consistent thesis. But I keep feeling like we're missing something substantial.`,
+            `In 2017, Ugochi Obidiegwu led the rebirth of YALI Network Lagos as Coordinator. Her executive team ran a Good Governance and Transparency campaign that trained young people in Ijora Badia, sensitised market women and trained members of the Lagos State Youth Parliament.`,
 
-            `I've had the immense privilege over the last ten years of learning from world-class leaders while helping build YALI Network Lagosinto a global community of hundreds of leaders. The ones I keep coming back to for advice are rarely just impressive. Yes, they are deeply human. They listen well. They care about people. They know how to be present.`,
+            `The team also ran a safe elections campaign, including a sensitisation walk in Alausa and a gubernatorial debate with governorship candidates, and marked Mandela Day with a free medical and dental check-up for a local community on Lagos Island.`,
 
-            `But the best of them seem to be operating from something deeper than human skill alone.`,
-
-            `Their leadership is shaped by dependence on God, conviction, discernment, restraint, and wisdom. In other words, I keep noticing something deeper than human leadership. What I see in them is godly leadership.`,
-
-            `This AI age needs more than human leadership. It needs godly leadership.`,
-
-            `That could sound like a loaded statement, so let me explain what I mean.`,
-
-            `I do agree that being more human is essential and so important. Prioritize being in person, have compassion and empathy, and care deeply about people. Yet, truly transformational leaders have something else about them. The leaders who most compel me are not simply charismatic, strategic, or gifted. There is often a depth beneath their leadership: a spiritual weight, a clarity, a steadiness, a way of being before God that is hard to quantify but easy to recognize.`,
-
-            `Godliness is a life ordered toward God. Think of the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control from Galatians 5:22–23. Or the eldership qualifications in 1 Timothy 3 and Titus 1. Or lastly, 2 Peter 1:5–7 lays out a compelling vision for godliness: Make every effort to supplement your faith with virtue, and virtue with knowledge, and knowledge with self-control, and self-control with steadfastness, and steadfastness with godliness, and godliness with brotherly affection, and brotherly affection with love.`,
-
-            `In this AI moment in particular, I feel like AI itself exerts a formation pressure on us. AI tends to push us towards something. A way of doing things. Now, I believe that way can be useful, such as asking better questions and improving efficiencies. But godly leadership resists these formative pressures by operating from a different posture.`,
-
-            `Therefore, here are five traits I believe are uniquely helpful right now.`,
-
-            `1. Lead With a Deep Dependence.`,
-
-            `AI tends to push us towards control. It gives us this odd feeling that with enough information, analysis or knowledge, we can manage the uncertainty we are living in. As if we can engineer the right outcomes.`,
-
-            `But godly leaders practice a rich and deep dependence on God. I've been learning to pray before I prompt. My friend Cameron Doolittle helped write a great book titled Lead with Prayer. It is a fundamental trust in the Lord and belief that apart from Jesus we can do nothing. Jesus himself would withdraw to pray and constantly talked about doing the will of Him who sent him. It is a deep well of trust in God above all.`,
-
-            `2. Lead With a Courageous Conviction.`,
-
-            `AI tends to push us toward what is probable. AI is incredible at recognizing patterns and generating likely outputs but it can subtly train us to trust what is most plausible rather than to trust what may be most faithful or countercultural.`,
-
-            `Godly leaders are willing to act on faithful conviction. It comes from a deep conviction from the Lord. Jesus repeatedly acted in ways that confounded conventional expectations. He touched people others avoided, withdrew when crowds wanted more, and rejected shortcuts to power. It reminds me of 2 Timothy 1:7: God gave us a spirit not of fear but of power and love and self-control. I remind our staff team often that the most important thing we can do in leading YALI Network Lagosis act in faithful obedience to the Lord. The fruit of that is always the right fruit.`,
-
-            `3. Lead With a Patient Discernment.`,
-
-            `AI tends to push us towards speed. An important gap used to exist between a question and an answer. That gap allowed for our minds to be open to new possibilities. AI is eliminating that gap and immediacy now feels normal and patience feels inefficient.`,
-
-            `But godly leaders are slow and thoughtful. That doesn't mean they don't want to see meaningful impact at scale. It's just that they do not succumb to the illusion that speed equals success. AI collapses the distance between question and answer. Wisdom often requires restoring some distance. It reminds me of the time Paul prayed that believers would grow in knowledge and all discernment, so that they may approve what is excellent (Philippians 1:9–10). Great leaders pursue excellence. They build a culture of excellence. But it comes from patient discernment, making many small great decisions over a period of time that leads to greatest impact.`,
-
-            `4. Lead With Disciplined Limits.`,
-
-            `AI tends to push us towards more. It is so easy to draft a strategy, create ideas, and make things. The intoxication of this AI moment is rooted in the unlimited possibilities and potential. Yet this increased capacity can quietly become an increased hunger for productivity, doing, and carrying more. It's one of the reasons I feel the utopian vision of a nearly workless future underestimates our seemingly limitless human appetite for more.`,
-
-            `Godly leaders, however, know what they are called to and, equally importantly, what they are not called to. They say no. Just because AI enables me to do more does not mean God has called me to do more. The best leaders I know constantly ask me, what are you saying no to right now? It is the self-control we see in Galatians 5 and 1 Timothy 3. Key things like sleep, sabbath, rest. And the best leaders I know have learned how they truly rest and double down on doing that in the right rhythms.`,
-
-            `5. Lead With a Relentless Curiosity.`,
-
-            `AI tends to push us towards answers. It can respond to anything and anytime. We are slowly being trained to move to conclusions too quickly out of uncertainty, rather than sitting in ambiguity long enough to understand what is really going on.`,
-
-            `Godly leaders are non-stop asking thoughtful and timely questions. They want to know more. They are quick to listen and slow to assume they understand. They also resist the urge to demonstrate how quickly they understand. They keep listening long enough to discover what they do not yet understand. It reminds me of James 1:19: quick to hear, slow to speak. Godly leaders are slow to assume and quick to understand.`,
-
-            `None of this means leaders should resist AI. I use it constantly. It can make us better informed, more productive, and more capable. The danger is not using AI; the danger is allowing the logic of the tool to become the logic of our leadership. AI may shape what we can do as leaders. But Jesus must still shape who we become as leaders. Godly leaders.`,
-        ],
-    },
-    {
-        author: 'Damola Oladipo',
-        image: '/images/blocks/bg-mage.png',
-        alt: 'Illustration of diverse people beside a world map',
-        tags: ['AI', 'ARTICLE'],
-        title: 'This AI Moment is a Gospel Moment',
-        desc: 'An opportunity and a challenge for believers: engaging with technology while staying rooted in timeless biblical truth.',
-        slug: 'ai-gospel',
-        content: [
-            `I've been overwhelmed by the amount of leadership books, articles, and podcasts on how to lead in the AI era.`,
-
-            `And they all seem to be saying the same thing: AI increases the value of distinctly human leadership. McKinsey argued that AI can write, design, code, and complete tasks at breakneck speed, but it still can't do the hard work of leadership itself. Harvard Business Review says that heavy use of AI is undermining the original judgment leaders need. The World Economic Forum says that the real value of the future is in identifying problems, done most uniquely by humans.`,
-
-            `I am overall pleased to see this emerging consistent thesis. But I keep feeling like we're missing something substantial.`,
-
-            `I've had the immense privilege over the last ten years of learning from world-class leaders while helping build YALI Network Lagosinto a global community of hundreds of leaders. The ones I keep coming back to for advice are rarely just impressive. Yes, they are deeply human. They listen well. They care about people. They know how to be present.`,
-
-            `But the best of them seem to be operating from something deeper than human skill alone.`,
-
-            `Their leadership is shaped by dependence on God, conviction, discernment, restraint, and wisdom. In other words, I keep noticing something deeper than human leadership. What I see in them is godly leadership.`,
-
-            `This AI age needs more than human leadership. It needs godly leadership.`,
-
-            `That could sound like a loaded statement, so let me explain what I mean.`,
-
-            `I do agree that being more human is essential and so important. Prioritize being in person, have compassion and empathy, and care deeply about people. Yet, truly transformational leaders have something else about them. The leaders who most compel me are not simply charismatic, strategic, or gifted. There is often a depth beneath their leadership: a spiritual weight, a clarity, a steadiness, a way of being before God that is hard to quantify but easy to recognize.`,
-
-            `Godliness is a life ordered toward God. Think of the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control from Galatians 5:22–23. Or the eldership qualifications in 1 Timothy 3 and Titus 1. Or lastly, 2 Peter 1:5–7 lays out a compelling vision for godliness: Make every effort to supplement your faith with virtue, and virtue with knowledge, and knowledge with self-control, and self-control with steadfastness, and steadfastness with godliness, and godliness with brotherly affection, and brotherly affection with love.`,
-
-            `In this AI moment in particular, I feel like AI itself exerts a formation pressure on us. AI tends to push us towards something. A way of doing things. Now, I believe that way can be useful, such as asking better questions and improving efficiencies. But godly leadership resists these formative pressures by operating from a different posture.`,
-
-            `Therefore, here are five traits I believe are uniquely helpful right now.`,
-
-            `1. Lead With a Deep Dependence.`,
-
-            `AI tends to push us towards control. It gives us this odd feeling that with enough information, analysis or knowledge, we can manage the uncertainty we are living in. As if we can engineer the right outcomes.`,
-
-            `But godly leaders practice a rich and deep dependence on God. I've been learning to pray before I prompt. My friend Cameron Doolittle helped write a great book titled Lead with Prayer. It is a fundamental trust in the Lord and belief that apart from Jesus we can do nothing. Jesus himself would withdraw to pray and constantly talked about doing the will of Him who sent him. It is a deep well of trust in God above all.`,
-
-            `2. Lead With a Courageous Conviction.`,
-
-            `AI tends to push us toward what is probable. AI is incredible at recognizing patterns and generating likely outputs but it can subtly train us to trust what is most plausible rather than to trust what may be most faithful or countercultural.`,
-
-            `Godly leaders are willing to act on faithful conviction. It comes from a deep conviction from the Lord. Jesus repeatedly acted in ways that confounded conventional expectations. He touched people others avoided, withdrew when crowds wanted more, and rejected shortcuts to power. It reminds me of 2 Timothy 1:7: God gave us a spirit not of fear but of power and love and self-control. I remind our staff team often that the most important thing we can do in leading YALI Network Lagosis act in faithful obedience to the Lord. The fruit of that is always the right fruit.`,
-
-            `3. Lead With a Patient Discernment.`,
-
-            `AI tends to push us towards speed. An important gap used to exist between a question and an answer. That gap allowed for our minds to be open to new possibilities. AI is eliminating that gap and immediacy now feels normal and patience feels inefficient.`,
-
-            `But godly leaders are slow and thoughtful. That doesn't mean they don't want to see meaningful impact at scale. It's just that they do not succumb to the illusion that speed equals success. AI collapses the distance between question and answer. Wisdom often requires restoring some distance. It reminds me of the time Paul prayed that believers would grow in knowledge and all discernment, so that they may approve what is excellent (Philippians 1:9–10). Great leaders pursue excellence. They build a culture of excellence. But it comes from patient discernment, making many small great decisions over a period of time that leads to greatest impact.`,
-
-            `4. Lead With Disciplined Limits.`,
-
-            `AI tends to push us towards more. It is so easy to draft a strategy, create ideas, and make things. The intoxication of this AI moment is rooted in the unlimited possibilities and potential. Yet this increased capacity can quietly become an increased hunger for productivity, doing, and carrying more. It's one of the reasons I feel the utopian vision of a nearly workless future underestimates our seemingly limitless human appetite for more.`,
-
-            `Godly leaders, however, know what they are called to and, equally importantly, what they are not called to. They say no. Just because AI enables me to do more does not mean God has called me to do more. The best leaders I know constantly ask me, what are you saying no to right now? It is the self-control we see in Galatians 5 and 1 Timothy 3. Key things like sleep, sabbath, rest. And the best leaders I know have learned how they truly rest and double down on doing that in the right rhythms.`,
-
-            `5. Lead With a Relentless Curiosity.`,
-
-            `AI tends to push us towards answers. It can respond to anything and anytime. We are slowly being trained to move to conclusions too quickly out of uncertainty, rather than sitting in ambiguity long enough to understand what is really going on.`,
-
-            `Godly leaders are non-stop asking thoughtful and timely questions. They want to know more. They are quick to listen and slow to assume they understand. They also resist the urge to demonstrate how quickly they understand. They keep listening long enough to discover what they do not yet understand. It reminds me of James 1:19: quick to hear, slow to speak. Godly leaders are slow to assume and quick to understand.`,
-
-            `None of this means leaders should resist AI. I use it constantly. It can make us better informed, more productive, and more capable. The danger is not using AI; the danger is allowing the logic of the tool to become the logic of our leadership. AI may shape what we can do as leaders. But Jesus must still shape who we become as leaders. Godly leaders.`,
-        ],
-    },
-    {
-        author: 'Damola Oladipo',
-        image: '/images/blocks/bg-mage.png',
-        alt: 'Illustration of diverse people beside a world map',
-        tags: ['AI', 'ARTICLE'],
-        title: 'This AI Moment is a Gospel Moment',
-        desc: 'An opportunity and a challenge for believers: engaging with technology while staying rooted in timeless biblical truth.',
-        slug: 'ai-gospel',
-        content: [
-            `I've been overwhelmed by the amount of leadership books, articles, and podcasts on how to lead in the AI era.`,
-
-            `And they all seem to be saying the same thing: AI increases the value of distinctly human leadership. McKinsey argued that AI can write, design, code, and complete tasks at breakneck speed, but it still can't do the hard work of leadership itself. Harvard Business Review says that heavy use of AI is undermining the original judgment leaders need. The World Economic Forum says that the real value of the future is in identifying problems, done most uniquely by humans.`,
-
-            `I am overall pleased to see this emerging consistent thesis. But I keep feeling like we're missing something substantial.`,
-
-            `I've had the immense privilege over the last ten years of learning from world-class leaders while helping build YALI Network Lagosinto a global community of hundreds of leaders. The ones I keep coming back to for advice are rarely just impressive. Yes, they are deeply human. They listen well. They care about people. They know how to be present.`,
-
-            `But the best of them seem to be operating from something deeper than human skill alone.`,
-
-            `Their leadership is shaped by dependence on God, conviction, discernment, restraint, and wisdom. In other words, I keep noticing something deeper than human leadership. What I see in them is godly leadership.`,
-
-            `This AI age needs more than human leadership. It needs godly leadership.`,
-
-            `That could sound like a loaded statement, so let me explain what I mean.`,
-
-            `I do agree that being more human is essential and so important. Prioritize being in person, have compassion and empathy, and care deeply about people. Yet, truly transformational leaders have something else about them. The leaders who most compel me are not simply charismatic, strategic, or gifted. There is often a depth beneath their leadership: a spiritual weight, a clarity, a steadiness, a way of being before God that is hard to quantify but easy to recognize.`,
-
-            `Godliness is a life ordered toward God. Think of the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control from Galatians 5:22–23. Or the eldership qualifications in 1 Timothy 3 and Titus 1. Or lastly, 2 Peter 1:5–7 lays out a compelling vision for godliness: Make every effort to supplement your faith with virtue, and virtue with knowledge, and knowledge with self-control, and self-control with steadfastness, and steadfastness with godliness, and godliness with brotherly affection, and brotherly affection with love.`,
-
-            `In this AI moment in particular, I feel like AI itself exerts a formation pressure on us. AI tends to push us towards something. A way of doing things. Now, I believe that way can be useful, such as asking better questions and improving efficiencies. But godly leadership resists these formative pressures by operating from a different posture.`,
-
-            `Therefore, here are five traits I believe are uniquely helpful right now.`,
-
-            `1. Lead With a Deep Dependence.`,
-
-            `AI tends to push us towards control. It gives us this odd feeling that with enough information, analysis or knowledge, we can manage the uncertainty we are living in. As if we can engineer the right outcomes.`,
-
-            `But godly leaders practice a rich and deep dependence on God. I've been learning to pray before I prompt. My friend Cameron Doolittle helped write a great book titled Lead with Prayer. It is a fundamental trust in the Lord and belief that apart from Jesus we can do nothing. Jesus himself would withdraw to pray and constantly talked about doing the will of Him who sent him. It is a deep well of trust in God above all.`,
-
-            `2. Lead With a Courageous Conviction.`,
-
-            `AI tends to push us toward what is probable. AI is incredible at recognizing patterns and generating likely outputs but it can subtly train us to trust what is most plausible rather than to trust what may be most faithful or countercultural.`,
-
-            `Godly leaders are willing to act on faithful conviction. It comes from a deep conviction from the Lord. Jesus repeatedly acted in ways that confounded conventional expectations. He touched people others avoided, withdrew when crowds wanted more, and rejected shortcuts to power. It reminds me of 2 Timothy 1:7: God gave us a spirit not of fear but of power and love and self-control. I remind our staff team often that the most important thing we can do in leading YALI Network Lagosis act in faithful obedience to the Lord. The fruit of that is always the right fruit.`,
-
-            `3. Lead With a Patient Discernment.`,
-
-            `AI tends to push us towards speed. An important gap used to exist between a question and an answer. That gap allowed for our minds to be open to new possibilities. AI is eliminating that gap and immediacy now feels normal and patience feels inefficient.`,
-
-            `But godly leaders are slow and thoughtful. That doesn't mean they don't want to see meaningful impact at scale. It's just that they do not succumb to the illusion that speed equals success. AI collapses the distance between question and answer. Wisdom often requires restoring some distance. It reminds me of the time Paul prayed that believers would grow in knowledge and all discernment, so that they may approve what is excellent (Philippians 1:9–10). Great leaders pursue excellence. They build a culture of excellence. But it comes from patient discernment, making many small great decisions over a period of time that leads to greatest impact.`,
-
-            `4. Lead With Disciplined Limits.`,
-
-            `AI tends to push us towards more. It is so easy to draft a strategy, create ideas, and make things. The intoxication of this AI moment is rooted in the unlimited possibilities and potential. Yet this increased capacity can quietly become an increased hunger for productivity, doing, and carrying more. It's one of the reasons I feel the utopian vision of a nearly workless future underestimates our seemingly limitless human appetite for more.`,
-
-            `Godly leaders, however, know what they are called to and, equally importantly, what they are not called to. They say no. Just because AI enables me to do more does not mean God has called me to do more. The best leaders I know constantly ask me, what are you saying no to right now? It is the self-control we see in Galatians 5 and 1 Timothy 3. Key things like sleep, sabbath, rest. And the best leaders I know have learned how they truly rest and double down on doing that in the right rhythms.`,
-
-            `5. Lead With a Relentless Curiosity.`,
-
-            `AI tends to push us towards answers. It can respond to anything and anytime. We are slowly being trained to move to conclusions too quickly out of uncertainty, rather than sitting in ambiguity long enough to understand what is really going on.`,
-
-            `Godly leaders are non-stop asking thoughtful and timely questions. They want to know more. They are quick to listen and slow to assume they understand. They also resist the urge to demonstrate how quickly they understand. They keep listening long enough to discover what they do not yet understand. It reminds me of James 1:19: quick to hear, slow to speak. Godly leaders are slow to assume and quick to understand.`,
-
-            `None of this means leaders should resist AI. I use it constantly. It can make us better informed, more productive, and more capable. The danger is not using AI; the danger is allowing the logic of the tool to become the logic of our leadership. AI may shape what we can do as leaders. But Jesus must still shape who we become as leaders. Godly leaders.`,
+            `Today the hub is organised into five IBILE divisions, meets at Face2Face and virtual monthly meetings, and runs programmes like Skills Lab, the Business Clinic and Adopt a School.`,
         ],
     },
 ];
@@ -808,7 +406,7 @@ export const profiles: ITeamMember[] = [
         name: 'Adeyemi Oluwabunmi',
         role: 'Deputy Coordinator',
         image: '/blocks/adeyemi.svg',
-        alt: 'Adeyemi Oluwabunmi, Automation Specialist',
+        alt: 'Adeyemi Oluwabunmi, Deputy Coordinator',
         position: 'center 35%',
     },
     {
@@ -829,7 +427,7 @@ export const profiles: ITeamMember[] = [
         name: 'Odeyemi Emmanuel',
         role: 'Social Media Manager',
         image: '/blocks/emmanuel.svg',
-        alt: 'Odeyemi Emmanuel, Social media and Communication Manager',
+        alt: 'Odeyemi Emmanuel, Social Media and Communications Manager',
         position: 'center 25%',
     },
     {
@@ -843,193 +441,198 @@ export const profiles: ITeamMember[] = [
 
 export const upcomingEvents: IEvent[] = [
     {
-        day: '20',
-        month: 'NOV',
-        type: 'MEETUP',
-        location: 'Lagos X Pacepard',
-        title: 'AI, Work & the Kingdom',
-        description:
-            'An evening of talks and prayer on building AI responsibly in African markets.',
-        accent: 'bg-[#e8e3dc]',
-        slug: 'ai-work-kingdom',
-    },
-    {
-        day: '05',
-        month: 'DEC',
-        type: 'CREATE',
-        location: 'Nairobi',
-        title: 'Create Weekend: AgTech',
-        description:
-            'Small teams prototype tools with smallholder farmers over two days.',
-        accent: 'bg-[#2695bd] text-white',
-        slug: 'create-weekend-agtech',
-    },
-    {
-        day: '11',
-        month: 'DEC',
-        type: 'STORY NIGHT',
-        location: 'Cape Town',
-        title: 'Story Night',
-        description:
-            'Founders and engineers share how faith shapes what they build.',
-        accent: 'bg-[#fff21f]',
-        slug: 'story-night',
-    },
-    {
-        day: '15',
-        month: 'SEPT',
-        type: 'ONLINE',
-        location: 'Online',
-        title: 'Pan-African Builders Call',
-        description:
-            'A monthly call for city leaders and Create teams across the continent.',
-        accent: 'bg-[#15150d] text-white',
-        slug: 'pan-african-builders-call',
-    },
-    {
-        day: '25',
+        day: 'TBA',
         month: 'JAN',
         type: 'ONLINE',
-        location: 'Online',
-        title: 'Pan-African Builders Call',
+        location: 'Google Meet',
+        title: 'Virtual Monthly Meeting',
         description:
-            'A monthly call for city leaders and Create teams across the continent.',
+            'Our first monthly meeting of 2027: a guest facilitator, open discussion and a chance to connect with members across Lagos.',
         accent: 'bg-[#15150d] text-white',
-        slug: 'pan-african-builders-call-2',
+        image: '/images/blocks/ynl-img1.jpeg',
+        tags: ['ONLINE', 'MONTHLY MEETING'],
+        content: [
+            `Every month, YALI Network Lagos members meet online to learn from a guest facilitator, discuss issues shaping Lagos and Africa, and stay connected between in-person events.`,
+            `Recent sessions have covered topics like the future of tourism in Africa. The date and theme for January 2027 will be shared on our social channels.`,
+        ],
+        slug: 'virtual-monthly-meeting-jan-2027',
+    },
+    {
+        day: 'TBA',
+        month: '2027',
+        type: 'FACE2FACE',
+        location: 'Lagos',
+        title: 'Face2Face Meeting',
+        description:
+            'Members meet in person to share ideas, hear from facilitators and plan action on issues affecting young people in Lagos.',
+        accent: 'bg-[#fff21f]',
+        image: '/images/blocks/Join-yali.jpeg',
+        tags: ['IN PERSON', 'COMMUNITY'],
+        content: [
+            `Face2Face meetings bring YALI Network Lagos members together in person for discussions, facilitated sessions and networking. Past meetings have been hosted at the American Corner, Ikeja.`,
+            `Dates and venues are announced on our social channels.`,
+        ],
+        slug: 'face2face-2027',
+    },
+    {
+        day: 'TBA',
+        month: '2027',
+        type: 'SKILLS LAB',
+        location: 'Lagos',
+        title: 'Skills Lab 2027',
+        description:
+            'A new series of practical sessions on leadership, technology, finance and storytelling for young leaders.',
+        accent: 'bg-[#2695bd] text-white',
+        image: '/images/blocks/yali-masterclass.jpeg',
+        tags: ['SKILLS LAB', 'PROFESSIONAL DEVELOPMENT'],
+        content: [
+            `Skills Lab is our professional development series. In 2026 we delivered six editions covering artificial intelligence, financial management, storytelling and leadership, closing at the U.S. Consulate General, Lagos.`,
+            `The 2027 series will be announced on our social channels.`,
+        ],
+        slug: 'skills-lab-2027',
+    },
+    {
+        day: 'TBA',
+        month: '2027',
+        type: 'PROJECT',
+        location: 'IBILE divisions',
+        title: 'Adopt a School 2027',
+        description:
+            'Members across Ikorodu, Badagry, Ikeja, Lagos Island and Epe support underserved schools in their divisions.',
+        accent: 'bg-[#e8e3dc]',
+        image: '/images/blocks/ynl-img4.jpeg',
+        tags: ['EDUCATION', 'COMMUNITY'],
+        content: [
+            `Adopt a School is a state-wide YALI Network Lagos initiative. Each IBILE division adopts a school and delivers educational support, mentorship, infrastructure support, health awareness or digital learning.`,
+            `Details for the 2027 edition will be shared with members through their divisions.`,
+        ],
+        slug: 'adopt-a-school-2027',
     },
 ];
 
 export const pastEvents: IEvent[] = [
     {
+        day: '28',
+        month: 'NOV',
+        type: 'ONLINE',
+        location: 'Google Meet',
+        title: 'The Future of Tourism in Africa',
+        description:
+            'Our November virtual monthly meeting, which also welcomed 2026 intending members into the network.',
+        accent: 'bg-[#15150d] text-white',
+        image: '/images/blocks/ynl-img1.jpeg',
+        tags: ['ONLINE', 'MONTHLY MEETING'],
+        content: [
+            `The November 2026 edition of the YALI Network Lagos Virtual Monthly Meeting explored how Africa can harness its cultural heritage, natural attractions, creativity and technology to grow its tourism industry, create jobs and strengthen its global relevance.`,
+            `The session was facilitated by Adeyemi Oluwabunmi, award-winning tourism researcher and founder of Trippers by Bidaymi AMA Ltd, and held on Saturday, 28 November 2026 at 10:00 AM WAT.`,
+            `It also marked a milestone for the network: our first virtual inauguration session for 2026 intending members, officially welcoming them into the YALI Network Lagos community.`,
+        ],
+        slug: 'future-of-tourism-in-africa',
+    },
+    {
+        day: '24',
+        month: 'NOV',
+        type: 'SKILLS LAB',
+        location: 'U.S. Consulate General, Lagos',
+        title: 'Skills Lab 6.0: Leadership in Action',
+        description:
+            'The final edition of our 2026 Skills Lab series: essential skills for leading yourself and others.',
+        accent: 'bg-[#e8e3dc]',
+        image: '/images/blocks/yali-capacity.jpeg',
+        tags: ['SKILLS LAB', 'LEADERSHIP'],
+        content: [
+            `Skills Lab 6.0: Leadership in Action – Essential Skills for Leading Yourself and Others was the sixth and final edition of the 2026 YALI Network Lagos Skills Lab series, held on Tuesday, 24 November 2026 at the U.S. Consulate General, Lagos.`,
+            `Facilitators Dr Wale Olasoji, Ayisat Agbaje and Yusuf Temilola Nurudeen led sessions for members and guests. The showcase day was delivered in partnership with MWFAAN Nigeria.`,
+        ],
+        slug: 'skills-lab-6',
+    },
+    {
         day: '20',
         month: 'NOV',
-        type: 'MEETUP',
-        location: 'Lagos',
-        title: 'AI, Work & the Kingdom',
+        type: 'OUTREACH',
+        location: 'Ajegunle, Lagos',
+        title: 'Digital Bridge',
         description:
-            'An evening of talks and prayer on building AI responsibly in African markets.',
-        accent: 'bg-[#e8e3dc]',
-        slug: 'ai-work-kingdom-past',
-    },
-    {
-        day: '05',
-        month: 'DEC',
-        type: 'CREATE',
-        location: 'Nairobi',
-        title: 'Create Weekend: AgTech',
-        description:
-            'Small teams prototype tools with smallholder farmers over two days.',
+            'Digital literacy and responsible AI training for 200+ students across three secondary schools.',
         accent: 'bg-[#2695bd] text-white',
-        slug: 'create-weekend-agtech-past',
+        image: '/images/blocks/ynl-img3.jpeg',
+        tags: ['EDUCATION', 'OUTREACH'],
+        content: [
+            `The September 2026 Intending Member Cohort of YALI Network Lagos delivered Digital Bridge in Ajegunle, reaching more than 200 secondary school students across three schools with training in digital literacy and the responsible use of artificial intelligence.`,
+            `The project was supported by the mentorship of Olumide D. Fakorede and documented in partnership with JAG Media.`,
+        ],
+        slug: 'digital-bridge-ajegunle',
     },
     {
-        day: '11',
-        month: 'DEC',
-        type: 'STORY NIGHT',
-        location: 'Cape Town',
-        title: 'Story Night',
+        day: '19',
+        month: 'NOV',
+        type: 'PITCH',
+        location: 'Lagos',
+        title: 'Business Clinic Pitch Competition',
         description:
-            'Founders and engineers share how faith shapes what they build.',
+            'Ten finalists, shortlisted from 150+ registrations, pitched after a four-week Mini Accelerator.',
         accent: 'bg-[#fff21f]',
-        slug: 'story-night-past',
-    },
-    {
-        day: '15',
-        month: 'JAN',
-        type: 'ONLINE',
-        location: 'Online',
-        title: 'Pan-African Builders Call',
-        description:
-            'A monthly call for city leaders and Create teams across the continent.',
-        accent: 'bg-[#15150d] text-white',
-        slug: 'pan-african-builders-call-past',
-    },
-    {
-        day: '15',
-        month: 'SEPT',
-        type: 'ONLINE',
-        location: 'Online',
-        title: 'Pan-African Builders Call',
-        description:
-            'A monthly call for city leaders and Create teams across the continent.',
-        accent: 'bg-[#15150d] text-white',
-        slug: 'pan-african-builders-call-sept',
-    },
-    {
-        day: '25',
-        month: 'JAN',
-        type: 'ONLINE',
-        location: 'Online',
-        title: 'Pan-African Builders Call',
-        description:
-            'A monthly call for city leaders and Create teams across the continent.',
-        accent: 'bg-[#15150d] text-white',
-        slug: 'pan-african-builders-call-jan25',
-    },
-    {
-        day: '26',
-        month: 'JAN',
-        type: 'ONLINE',
-        location: 'Online',
-        title: 'Pan-African Builders Call',
-        description:
-            'A monthly call for city leaders and Create teams across the continent.',
-        accent: 'bg-[#15150d] text-white',
-        slug: 'pan-african-builders-call-jan26',
+        image: '/images/blocks/ynl-img2.jpeg',
+        tags: ['ENTREPRENEURSHIP', 'BUSINESS CLINIC'],
+        content: [
+            `The YALI Network Lagos Business Clinic Pitch Competition closed our maiden Business Clinic and Mini Accelerator Programme. Ten finalists pitched to a panel of judges after weeks of business development training and mentorship.`,
+            `Scholar Tutor Online (STOT) won first place, Ummisnature came second and Balcreatives came third. The top five businesses received scholarships to Youniverse Business School.`,
+            `The programme was delivered with American Corner Ikeja, Youniverse Business School, The Mirror Newspaper, The Excellent Isaac Foundation, SEP Concept Media Agency, Ashabi Sauce and El Stanza.`,
+        ],
+        slug: 'business-clinic-pitch-2026',
     },
 ];
 
 export const faqs = [
     {
-        question: 'What does Inosuft do?',
-        answer: 'Inosuft helps businesses design, build, and scale reliable software systems and technology infrastructure. We work on solutions such as web platforms, mobile applications, cloud infrastructure, APIs, automation systems, dashboards, and enterprise-grade digital products.',
+        question: 'What is the Young African Leaders Initiative (YALI)?',
+        answer: 'YALI is the United States government’s signature effort to invest in the next generation of African leaders. It was launched in 2010 and includes the Mandela Washington Fellowship, the YALI Regional Leadership Centers and the YALI Network.',
     },
     {
-        question: 'Who is Inosuft built for?',
-        answer: 'Inosoft is built for startups, growing businesses, enterprises, and organizations that need dependable technology partners. Whether you are launching a new product, improving an existing system, or modernizing internal operations, we help turn your ideas into practical, scalable solutions.',
+        question: 'What is the YALI Network?',
+        answer: 'The YALI Network is a free online community of more than 600,000 current and future young leaders across sub-Saharan Africa. Members get access to over 25 free online courses and video series, can earn YALI Network certificates, and take part in initiatives like YALIServes, YALICares and YALIEntrepreneurs.',
     },
     {
-        question: 'Can Inosuft build a product from scratch?',
-        answer: 'Yes. We can take a product from idea to execution. This includes discovery, product planning, technical architecture, UI/UX design support, backend development, frontend development, deployment, testing, and post-launch support.',
+        question: 'What is YALI Network Lagos?',
+        answer: 'YALI Network Lagos is the Lagos State hub of the YALI Network. We bring members together in person and online to learn, connect and lead community projects across the five IBILE divisions of Lagos: Ikorodu, Badagry, Ikeja, Lagos Island and Epe.',
     },
     {
-        question: 'Do you only build websites and apps?',
-        answer: 'No. While we build websites and applications, Inosoft focuses more broadly on software and technology infrastructure. That means we also help with backend systems, cloud deployment, payment integrations, automation tools, APIs, internal business platforms, data systems, and scalable architecture.',
+        question: 'Who can join?',
+        answer: 'The YALI Network is open to young Africans aged 18 to 35. YALI Network Lagos welcomes students, young professionals and entrepreneurs in Lagos who are passionate about leadership and making a positive impact in their communities.',
     },
     {
-        question: 'Can Inosuft help improve an existing software product?',
-        answer: 'Yes. If you already have a product, we can help review the architecture, fix performance issues, improve security, rebuild weak modules, add new features, clean up technical debt, or prepare the system for growth.',
+        question: 'How do I join YALI Network Lagos?',
+        answer: 'First, sign up for the YALI Network for free at yali.state.gov/network. Then email yalinetworklagos@gmail.com or send a WhatsApp message to 0902 977 4385, and we will share the Lagos registration process. New members join as part of an intending member cohort before being inaugurated into the network.',
     },
     {
-        question: 'Does Inosuft work with non-technical founders?',
-        answer: 'Yes. You do not need to have a technical background before working with us. We help translate your business idea into clear product requirements, user flows, technical specifications, and an execution roadmap your team can understand.',
+        question: 'Does it cost anything to join the YALI Network?',
+        answer: 'No. Joining the YALI Network and taking its online courses is free.',
     },
     {
-        question: 'What industries does Inosuft support?',
-        answer: 'Inosuft can support businesses across several industries, including fintech, hospitality, education, logistics, e-commerce, SaaS, business automation, enterprise operations, and digital platforms. Our focus is on building technology that solves real operational and growth problems.',
+        question: 'What activities does YALI Network Lagos run?',
+        answer: 'We hold Face2Face and virtual monthly meetings, the Skills Lab professional development series, the Business Clinic and Mini Accelerator for entrepreneurs, and community projects like Adopt a School and Digital Bridge.',
     },
     {
-        question: 'How does Inosuft approach software development?',
-        answer: 'We use a structured, product-first approach. Before writing code, we try to understand the business goal, users, workflows, system requirements, risks, and long-term scalability needs. This helps us build software that is not just functional but maintainable and ready to grow.',
+        question: 'Is YALI Network Lagos the same as the Mandela Washington Fellowship?',
+        answer: 'No. The Mandela Washington Fellowship is YALI’s flagship exchange programme, bringing African civic, business and community leaders to U.S. colleges and universities for academic coursework and leadership training. YALI Network members can apply for the Fellowship, and Fellowship alumni through MWFAAN Nigeria partner with us on programmes like Skills Lab.',
     },
     {
-        question: 'Can Inosuft handle cloud deployment and infrastructure?',
-        answer: 'Yes. We help businesses deploy, manage, and scale their systems on cloud platforms. This can include server setup, databases, storage, CI/CD pipelines, monitoring, security configuration, API gateways, containerization, and production environment management.',
-    },
-    {
-        question: 'Why should a business choose Inosuft?',
-        answer: ' Businesses choose Inosoft because we combine software engineering, product thinking, and infrastructure planning. We do not just build what is requested; we help shape the right solution, avoid unnecessary complexity, and create systems that can support real business growth.',
+        question: 'How can my organisation partner with YALI Network Lagos?',
+        answer: 'Email yalinetworklagos@gmail.com. We work with partners to host, sponsor and support programmes. Past partners include American Corner Ikeja, Youniverse Business School, MWFAAN Nigeria, The Mirror Newspaper and The Excellent Isaac Foundation.',
     },
 ];
 
 export const LOGOS = [
-    '/images/blocks/usmission.svg',
-    '/images/blocks/learners.svg',
-    '/images/blocks/corner.svg',
-    '/images/blocks/consulate.svg',
-    '/images/blocks/mwf.svg',
-    '/images/blocks/rlc.svg',
-    '/images/blocks/pacepard.svg',
+    { src: '/images/blocks/usmission.svg', alt: 'U.S. Mission Nigeria' },
+    { src: '/images/blocks/learners.svg', alt: 'Learners Corners Hub' },
+    { src: '/images/blocks/corner.svg', alt: 'American Corner' },
+    {
+        src: '/images/blocks/consulate.svg',
+        alt: 'U.S. Consulate General, Lagos',
+    },
+    { src: '/images/blocks/mwf.svg', alt: 'Mandela Washington Fellowship' },
+    { src: '/images/blocks/rlc.svg', alt: 'YALI Regional Leadership Center' },
+    { src: '/images/blocks/pacepard.svg', alt: 'Pacepard' },
 ];
 
 export const pagination: IPagination = {
