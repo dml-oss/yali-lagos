@@ -119,7 +119,7 @@ const Footer = () => {
                                 <button
                                     type="submit"
                                     aria-label="Subscribe"
-                                    className="flex h-11 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#2aaae0] text-white transition-opacity hover:opacity-90"
+                                    className="flex h-11 w-12 shrink-0 items-center justify-center rounded-sm bg-[#2aaae0] text-white transition-opacity hover:opacity-90"
                                 >
                                     <svg
                                         width="16"
