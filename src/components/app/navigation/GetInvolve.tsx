@@ -62,7 +62,7 @@ const GetInvolvedSection = (data: IGetInvolvedSection) => {
                     <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-[17px]">
                         <a
                             href={cityHref}
-                            className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-[9px] bg-[#fff51f] px-4 text-[16px] font-semibold text-[#171817] transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
+                            className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-sm bg-[#fff51f] px-4 text-[16px] font-semibold text-[#171817] transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
                         >
                             Join an event
                             <ArrowRight
@@ -73,7 +73,7 @@ const GetInvolvedSection = (data: IGetInvolvedSection) => {
                         </a>
                         <a
                             href={partnerHref}
-                            className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-[9px] bg-[#e8e4de] px-4 text-[16px] font-semibold text-[#171817] transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
+                            className="inline-flex min-h-[48px] items-center justify-between gap-3 rounded-sm bg-[#e8e4de] px-4 text-[16px] font-semibold text-[#171817] transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:min-h-[57px] sm:gap-[22px] sm:px-[22px] sm:text-[19px]"
                         >
                             Partner with us
                             <ArrowRight
