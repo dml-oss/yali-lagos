@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { ArrowRight } from 'lucide-react';
 
 import { cx } from '@/lib/utils';
@@ -7,9 +7,9 @@ import Button from '@/components/partials/buttons/Button';
 
 const About = () => {
     return (
-        <section className="mt-8 text-black flex max-w-5xl flex-col-reverse gap-6 lg:mt-16 lg:flex-row lg:items-end lg:gap-16 ">
+        <section className="mx-auto mt-8 flex max-w-5xl flex-col-reverse gap-12 px-4 text-black sm:px-6 lg:mt-16 lg:flex-col lg:gap-24">
             {/* Images Left - Text Right */}
-            <div className="flex flex-col gap-6 text-black lg:gap-12">
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:items-center lg:gap-16">
                 <ImageSection
                     images={[
                         {
@@ -21,18 +21,17 @@ const About = () => {
                             alt: 'Team workspace',
                         },
                     ]}
-                    className="xl:-translate-x-10"
                 />
 
                 <TextSection
                     title="The Community"
                     paragraphs={[
-                        'YALI Network Lagos is part of the Young African Leaders Initiative, a pan-African effort to develop the next generation of African leaders. We bring together young people who want to learn, lead, and contribute to the growth of their communities.',
+                        'YALI Network Lagos is part of the YALI Network, the online community of the Young African Leaders Initiative, the United States government’s signature effort to invest in the next generation of African leaders. We bring together young people who want to learn, lead, and contribute to the growth of their communities.',
                         'Through our activities, we create opportunities for members to share ideas, develop practical skills, and work together on issues that matter to young Nigerians.',
                         'We are building a community where young people can grow together, exchange knowledge, develop solutions, and contribute to a better future for Lagos, Nigeria, and Africa.',
                     ]}
                     ctaButton={{
-                        href: '/get-involved',
+                        href: '/events',
                         text: 'Get Involved',
                     }}
                     showLearnMore={true}
@@ -40,7 +39,7 @@ const About = () => {
             </div>
 
             {/* Text Left - Images Right */}
-            <div className="flex flex-col gap-6 lg:gap-12">
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:items-center lg:gap-16">
                 <TextSection
                     paragraphs={[
                         'We believe leadership goes beyond holding a position. It means taking responsibility, serving others, and turning ideas into action. Our community encourages young people to take initiative, build meaningful relationships, and become active contributors to society. From leadership development and civic participation to entrepreneurship and community service, we support young people as they discover their potential and use it to create positive change. ',
@@ -50,15 +49,15 @@ const About = () => {
                 <ImageSection
                     images={[
                         {
-                            src: '/images/blocks/yali-impact.jpeg',
-                            alt: 'Team collaboration',
+                            src: '/images/blocks/yali-masterclass.jpeg',
+                            alt: 'YALI Network Lagos members at a masterclass',
                         },
                         {
-                            src: '/images/blocks/yali-work.jpeg',
-                            alt: 'Team workspace',
+                            src: '/images/blocks/yali-capacity.jpeg',
+                            alt: 'Members at a capacity-building session',
                         },
                     ]}
-                    className="hidden lg:flex xl:translate-x-10"
+                    className="hidden lg:flex"
                 />
             </div>
         </section>
@@ -108,6 +107,8 @@ export function TextSection({
     ctaButton,
     showLearnMore = false,
 }: TextSectionProps) {
+    const router = useRouter();
+
     return (
         <section className="flex-1 space-y-3 text-[clamp(15px,2.4vw,18px)] text-black sm:space-y-5">
             {title && <h2 className="text-[clamp(24px,4vw,36px)]">{title}</h2>}
@@ -118,34 +119,27 @@ export function TextSection({
             </div>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
                 {ctaButton && (
-                    <Link href={ctaButton.href}>
-                        <Button
-                            onClick={() => {}}
-                            size="sm"
-                            type="primary"
-                            text={{ label: ctaButton.text, size: 15 }}
-                        />
-                    </Link>
+                    <Button
+                        onClick={() => router.push(ctaButton.href)}
+                        size="sm"
+                        type="primary"
+                        text={{ label: ctaButton.text, size: 15 }}
+                    />
                 )}
                 {showLearnMore && (
-                    <a
-                        href="https://yali.state.gov/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <Button
-                            onClick={() => {}}
-                            size="sm"
-                            type="primary"
-                            semantic="warning"
-                            icon={{
-                                enable: true,
-                                child: <ArrowRight size={14} />,
-                            }}
-                            text={{ label: 'Learn more', size: 15 }}
-                            reverse="row"
-                        />
-                    </a>
+                    <Button
+                        url="https://yali.state.gov/"
+                        onClick={() => {}}
+                        size="sm"
+                        type="primary"
+                        semantic="warning"
+                        icon={{
+                            enable: true,
+                            child: <ArrowRight size={14} />,
+                        }}
+                        text={{ label: 'Learn more', size: 15 }}
+                        reverse="row"
+                    />
                 )}
             </div>
         </section>
