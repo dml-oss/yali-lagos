@@ -25,7 +25,7 @@ const  GetInvolved = (data: IGetInvolved) => {
             <div className="mx-auto w-full max-w-[1200px]">
                 <div className="mb-14 grid items-end gap-10 lg:grid-cols-[minmax(380px,0.9fr)_minmax(0,1.35fr)] lg:gap-20">
                     <div>
-                        <span className="mb-7 inline-flex rounded-md bg-[#e8e3dc] px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.12em]">
+                        <span className="mb-7 inline-flex rounded-lg bg-[#e8e3dc] px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.12em]">
                             Get involved
                         </span>
                         <h1
