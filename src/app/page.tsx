@@ -33,7 +33,7 @@ const HomePage = ({}) => {
 
             <Testimonials />
 
-            <Partners />
+            {/* <Partners /> */}
 
             <FeaturedEvents />
 
