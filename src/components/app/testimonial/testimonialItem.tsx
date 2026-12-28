@@ -22,13 +22,12 @@ const TestimonialCard = (data: ITestimonial) => {
             onFocus={onActivate}
             onBlur={onDeactivate}
             className={`
-                group flex min-h-[598px] min-w-0 overflow-hidden rounded-2xl
+                group flex min-h-[598px] min-w-0 overflow-hidden rounded-lg
                 transition-[flex-grow,background-color,padding]
                 duration-[850ms]
                 ease-[cubic-bezier(0.22,1,0.36,1)]
                 max-md:min-h-0
                 max-md:w-full
-                max-md:rounded-2xl
                 max-md:bg-[#171717]
                 max-md:p-3
             `}
@@ -43,7 +42,7 @@ const TestimonialCard = (data: ITestimonial) => {
             <div
                 className="
                     relative min-w-0 shrink-0 overflow-hidden
-                    rounded-xl bg-[#b9ccd0]
+                    rounded-lg bg-[#b9ccd0]
                     max-md:w-[34%]
                     max-md:min-h-[220px]
                     sm:max-md:w-[38%]
