@@ -26,7 +26,7 @@ const StoryCard = (data: IStories) => {
 
     return (
         <article
-            className={`group rounded-sm bg-stone-100 px-3 pt-3 pb-9 ${
+            className={`group rounded-lg bg-stone-100 px-3 pt-3 pb-9 ${
                 isFeatured ? 'md:col-span-2' : ''
             }`}
         >
@@ -35,7 +35,7 @@ const StoryCard = (data: IStories) => {
                 className="block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] hover:cursor-pointer"
             >
                 <div
-                    className={`overflow-hidden rounded-sm bg-[#e8e3dc] ${
+                    className={`overflow-hidden rounded-lg bg-[#e8e3dc] ${
                         isFeatured
                             ? 'aspect-[1.8] md:aspect-[2.1]'
                             : 'aspect-[1.72]'
