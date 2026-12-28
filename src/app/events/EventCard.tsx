@@ -30,7 +30,7 @@ const EventCard = ({ data }: IEventData) => {
     return (
         <Link
             href={slug ? `/events/${slug}` : '#event'}
-            className="group grid min-h-[164px] grid-cols-[92px_1fr] gap-6 rounded-xl border border-[#e4e0df] bg-white hover:bg-blue-200 transition-colors p-6 transition-transform hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] max-sm:grid-cols-[76px_1fr] max-sm:gap-4 max-sm:p-4"
+            className="group grid min-h-[164px] grid-cols-[92px_1fr] gap-6 rounded-lg border border-[#e4e0df] bg-white hover:bg-blue-200 transition-colors p-6 transition-transform hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] max-sm:grid-cols-[76px_1fr] max-sm:gap-4 max-sm:p-4"
         >
             <time className="flex h-[92px] flex-col items-center justify-center rounded-lg bg-[#15150d] text-white max-sm:h-[76px]">
                 <span className=" text-[13px] tracking-[0.15em] text-[#fff21f]">
@@ -45,7 +45,7 @@ const EventCard = ({ data }: IEventData) => {
             <div className="flex min-w-0 flex-col justify-center gap-2">
                 <div className="flex flex-wrap items-center gap-3">
                     <span
-                        className={`rounded-md px-3 py-1.5 text-[13px] font-semibold tracking-[0.08em] ${accent}`}
+                        className={`rounded-lg px-3 py-1.5 text-[13px] font-semibold tracking-[0.08em] ${accent}`}
                     >
                         {type}
                     </span>
@@ -73,7 +73,7 @@ const EventCard = ({ data }: IEventData) => {
                         {topics.slice(0, 3).map((topic) => (
                             <li
                                 key={topic}
-                                className="rounded-md bg-stone-100 px-2.5 py-1 text-[13px] text-[#55514d]"
+                                className="rounded-lg bg-stone-100 px-2.5 py-1 text-[13px] text-[#55514d]"
                             >
                                 {topic}
                             </li>
