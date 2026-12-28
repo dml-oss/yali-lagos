@@ -26,7 +26,7 @@ const StoryItem: FC<IStoryItem> = ({
     return (
         <div className="min-h-screen bg-white text-[#171817]">
             <section
-                className="relative overflow-hidden bg-bg-white px-3 py-3 sm:px-6 sm:py-6"
+                className="relative overflow-hidden bg-blue-100/30 px-3 py-10 sm:px-6 sm:py-20"
                 aria-labelledby="article-title"
             >
                 <div
@@ -45,13 +45,13 @@ const StoryItem: FC<IStoryItem> = ({
                     </div>
 
                     {/* Story information */}
-                    <div className="order-2 flex flex-col justify-between rounded-lg bg-[#fff21f] p-5 sm:p-8 lg:order-1 lg:p-10">
+                    <div className="order-2 flex flex-col justify-between rounded-lg bg-[#d3effa] p-5 sm:p-8 lg:order-1 lg:p-10">
                         {tags.length > 0 && (
-                            <div className="mb-10 flex flex-wrap gap-3 sm:mb-6 sm:gap-2">
+                            <div className="mb-[120px] flex flex-wrap gap-3 sm:mb-6 sm:gap-2">
                                 {tags.map((tag) => (
                                     <span
                                         key={tag}
-                                        className="rounded-sm bg-[#f6d600] px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider sm:text-xs"
+                                        className="rounded-sm bg-[#a6def4] px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider sm:text-xs"
                                     >
                                         {tag}
                                     </span>
