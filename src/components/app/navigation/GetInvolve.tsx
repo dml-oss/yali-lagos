@@ -20,7 +20,7 @@ const GetInvolvedSection = (data: IGetInvolvedSection) => {
             aria-labelledby="get-involved-title"
         >
             <div className="mx-auto grid w-full max-w-[1720px] grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.7fr)_minmax(370px,1.12fr)] lg:gap-[23px]">
-                <div className="flex min-h-[360px] flex-col justify-between rounded-xl bg-[#16AADE]/30 px-[clamp(24px,3.4vw,70px)] py-[clamp(32px,3.3vw,68px)]">
+                <div className="flex min-h-[360px] flex-col justify-between rounded-lg bg-[#16AADE]/30 px-[clamp(24px,3.4vw,70px)] py-[clamp(32px,3.3vw,68px)]">
                     <h1
                         id="get-involved-title"
                         className="m-0 text-[clamp(38px,6vw,82px)] font-normal leading-[1.07] tracking-[-0.065em] text-[#171817]"
@@ -50,7 +50,7 @@ const GetInvolvedSection = (data: IGetInvolvedSection) => {
 
                 <div
                     id="ways-to-help"
-                    className="flex min-h-[360px] flex-col justify-between rounded-xl bg-[#f2eeee] px-[clamp(24px,2.2vw,45px)] py-8 max-lg:py-8"
+                    className="flex min-h-[360px] flex-col justify-between rounded-lg bg-[#f2eeee] px-[clamp(24px,2.2vw,45px)] py-8 max-lg:py-8"
                 >
                     <p className="m-0 max-w-[500px] text-[clamp(18px,3vw,28px)] leading-[1.43] tracking-[-0.025em] text-[#555452]">
                         There are lots of ways to get involved with YALI Network
