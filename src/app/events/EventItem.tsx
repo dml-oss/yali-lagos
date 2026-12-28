@@ -16,7 +16,7 @@ import Link from 'next/link';
 import { ReactNode } from 'react';
 import EventTile from './EventTile';
 import PersonAvatar from './PersonAvatar';
-import { eventPalette, themeFor } from './eventTheme';
+import { eventPalette, eventThemes } from './eventTheme';
 
 interface IEventData {
     data: IEvent;
@@ -55,6 +55,7 @@ const SectionHeading = ({ id, title }: { id: string; title: string }) => (
 );
 
 const paletteAt = (index: number) => eventPalette[index % eventPalette.length];
+const brand = eventThemes.ONLINE;
 
 const EventItem = ({ data }: IEventData) => {
     const {
@@ -64,7 +65,6 @@ const EventItem = ({ data }: IEventData) => {
         desc,
         alt,
         slug,
-        type,
         status,
         day,
         month,
@@ -94,7 +94,6 @@ const EventItem = ({ data }: IEventData) => {
         faqs = [],
     } = data;
 
-    const theme = themeFor(type);
     const isPast = status === 'past';
     const isOnline = format === 'Online';
     const when = dateLabel ?? `${day} ${month}`;
@@ -122,7 +121,7 @@ const EventItem = ({ data }: IEventData) => {
     return (
         <div className="min-h-screen bg-white text-[#171817]">
             <section
-                className="relative overflow-hidden bg-bg-white px-3 py-3 sm:px-6 sm:py-6"
+                className="relative overflow-hidden bg-blue-100/30 px-3 py-10 sm:px-6 sm:py-20"
                 aria-labelledby="article-title"
             >
                 <div
@@ -132,7 +131,7 @@ const EventItem = ({ data }: IEventData) => {
 
                 <div className="relative z-10 mx-auto grid w-full max-w-[1500px] grid-cols-1 gap-3 sm:gap-4 lg:min-h-[460px] lg:grid-cols-[1fr_1.16fr]">
                     {/* Image: First on mobile */}
-                    <div className="relative order-1 h-[260px] overflow-hidden rounded-lg bg-[#dce0e8] sm:h-[380px] lg:order-2 lg:h-auto lg:min-h-[460px]">
+                    <div className="relative order-1 h-[260px] overflow-hidden rounded-lg bg-blue-200 sm:h-[380px] lg:order-2 lg:h-auto lg:min-h-[460px]">
                         <img src={image} alt={alt || title} className="size-full object-cover" />
                     </div>
 
@@ -166,7 +165,7 @@ const EventItem = ({ data }: IEventData) => {
             <div className="mx-auto grid max-w-[1200px] gap-12 px-5 py-10 sm:px-8 sm:py-14 lg:grid-cols-[1fr_360px] lg:gap-16">
                 <div className="min-w-0">
                     {/* Organiser */}
-                    <div className={`flex flex-wrap items-center justify-between gap-4 rounded-2xl p-4 sm:p-5 ${theme.soft}`}>
+                    <div className={`flex flex-wrap items-center justify-between gap-4 rounded-lg p-4 sm:p-5 ${brand.soft}`}>
                         <div className="flex items-center gap-3">
                             <span className="flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white p-1.5">
                                 <img src="/blocks/yali-favicon.svg" alt="YALI Network Lagos" className="size-full object-contain" />
@@ -183,7 +182,7 @@ const EventItem = ({ data }: IEventData) => {
                     {/* When and where */}
                     <div className="mt-10 grid gap-6 sm:grid-cols-2">
                         <div className="flex gap-4">
-                            <span className={`flex size-12 shrink-0 items-center justify-center rounded-xl ${theme.solid}`}>
+                            <span className={`flex size-12 shrink-0 items-center justify-center rounded-lg ${brand.solid}`}>
                                 <CalendarDaysIcon size={22} aria-hidden="true" />
                             </span>
                             <div>
@@ -193,7 +192,7 @@ const EventItem = ({ data }: IEventData) => {
                             </div>
                         </div>
                         <div className="flex gap-4">
-                            <span className={`flex size-12 shrink-0 items-center justify-center rounded-xl ${theme.solid}`}>
+                            <span className={`flex size-12 shrink-0 items-center justify-center rounded-lg ${brand.solid}`}>
                                 {isOnline ? (
                                     <VideoIcon size={22} aria-hidden="true" />
                                 ) : (
@@ -242,7 +241,7 @@ const EventItem = ({ data }: IEventData) => {
                                 {results.map((result, index) => (
                                     <li
                                         key={result.name}
-                                        className={`flex min-h-[190px] flex-col justify-between rounded-2xl p-6 ${
+                                        className={`flex min-h-[190px] flex-col justify-between rounded-lg p-6 ${
                                             ['bg-[#fff21f] text-[#171817]', 'bg-[#16ABDF] text-white', 'bg-[#f85c27] text-white'][
                                                 index % 3
                                             ]
@@ -263,7 +262,7 @@ const EventItem = ({ data }: IEventData) => {
                                 ))}
                             </ol>
                             {finalists.length > 0 && (
-                                <div className="mt-6 rounded-2xl bg-[#ece8ff] p-5">
+                                <div className="mt-6 rounded-lg bg-[#ece8ff] p-5">
                                     <p className="m-0 mb-3 text-[15px] font-semibold">
                                         Top {finalists.length}: scholarships to Youniverse Business School
                                     </p>
@@ -286,7 +285,7 @@ const EventItem = ({ data }: IEventData) => {
                                 {expect.map((item, index) => {
                                     const colour = paletteAt(index);
                                     return (
-                                        <li key={item.title} className={`rounded-2xl p-5 sm:p-6 ${colour.soft}`}>
+                                        <li key={item.title} className={`rounded-lg p-5 sm:p-6 ${colour.soft}`}>
                                             <span
                                                 className={`flex size-10 items-center justify-center rounded-full text-[15px] font-semibold ${colour.solid}`}
                                             >
@@ -318,7 +317,7 @@ const EventItem = ({ data }: IEventData) => {
                                             >
                                                 {String(index + 1).padStart(2, '0')}
                                             </span>
-                                            <div className={`flex-1 rounded-2xl p-5 ${colour.soft}`}>
+                                            <div className={`flex-1 rounded-lg p-5 ${colour.soft}`}>
                                                 {session.time && (
                                                     <p className="m-0 mb-1 text-[14px] font-semibold text-[#d6481a]">
                                                         {session.time}
@@ -353,7 +352,7 @@ const EventItem = ({ data }: IEventData) => {
                                 {speakers.map((person, index) => (
                                     <li
                                         key={person.name}
-                                        className={`flex items-center gap-4 rounded-2xl p-5 ${paletteAt(index + 2).soft}`}
+                                        className={`flex items-center gap-4 rounded-lg p-5 ${paletteAt(index + 2).soft}`}
                                     >
                                         <PersonAvatar person={person} index={index} />
                                         <span>
@@ -412,7 +411,7 @@ const EventItem = ({ data }: IEventData) => {
                                 {partners.map((partner) => (
                                     <li
                                         key={partner}
-                                        className="flex min-h-[92px] items-center justify-center rounded-2xl border border-[#e4e0df] p-4 text-center text-[15px] font-semibold leading-snug"
+                                        className="flex min-h-[92px] items-center justify-center rounded-lg border border-[#e4e0df] p-4 text-center text-[15px] font-semibold leading-snug"
                                     >
                                         {partner}
                                     </li>
@@ -424,13 +423,13 @@ const EventItem = ({ data }: IEventData) => {
                     {faqs.length > 0 && (
                         <section aria-labelledby="event-faqs-title" className={sectionClass}>
                             <SectionHeading id="event-faqs-title" title="Frequently asked questions" />
-                            <div className={`divide-y divide-black/10 rounded-2xl ${theme.soft}`}>
+                            <div className={`divide-y divide-black/10 rounded-lg ${brand.soft}`}>
                                 {faqs.map((faq) => (
                                     <details key={faq.question} className="group p-5 sm:p-6">
                                         <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg leading-tight tracking-[-0.02em] [&::-webkit-details-marker]:hidden">
                                             {faq.question}
                                             <span
-                                                className={`flex size-8 shrink-0 items-center justify-center rounded-full ${theme.solid}`}
+                                                className={`flex size-8 shrink-0 items-center justify-center rounded-full ${brand.solid}`}
                                             >
                                                 <PlusIcon
                                                     size={18}
@@ -451,7 +450,7 @@ const EventItem = ({ data }: IEventData) => {
 
                 {/* Ticket card */}
                 <aside aria-label="Event details" className="hidden lg:block">
-                    <div className="sticky top-28 overflow-hidden rounded-2xl border border-[#e4e0df] bg-white shadow-[0_18px_50px_rgba(0,0,0,0.08)]">
+                    <div className="sticky top-28 overflow-hidden rounded-lg border border-[#e4e0df] bg-white shadow-[0_18px_50px_rgba(0,0,0,0.08)]">
                         <div className="p-6">
                             <p className="m-0 text-[26px] leading-tight tracking-[-0.04em]">{ticketTitle}</p>
                             <p className="mt-2 text-[15px] text-[#686562]">
@@ -460,7 +459,7 @@ const EventItem = ({ data }: IEventData) => {
                             </p>
                             <ActionLink
                                 action={primaryAction}
-                                className={`mt-6 flex min-h-[52px] w-full items-center justify-center gap-2 rounded-sm text-[16px] font-semibold transition-transform hover:-translate-y-0.5 ${theme.solid}`}
+                                className={`mt-6 flex min-h-[52px] w-full items-center justify-center gap-2 rounded-sm text-[16px] font-semibold transition-transform hover:-translate-y-0.5 ${brand.solid}`}
                             >
                                 {primaryAction?.label}
                                 {primaryAction?.external ? (
