@@ -30,7 +30,7 @@ export function NavDropdownLink({
             target={item.external ? '_blank' : undefined}
             rel={item.external ? 'noopener noreferrer' : undefined}
             className={cx(
-                'group flex w-full flex-row items-center gap-3 rounded-md p-2 leading-none no-underline outline-hidden transition-colors select-none',
+                'group flex w-full flex-row items-center gap-3 rounded-lg p-2 leading-none no-underline outline-hidden transition-colors select-none',
                 isLight
                     ? 'bg-white text-[#171817] hover:bg-[#2aaae0] focus:bg-[#2aaae0]'
                     : 'bg-[#0D252B] text-white hover:bg-[#2aaae0] focus:bg-[#2aaae0]',
@@ -42,7 +42,7 @@ export function NavDropdownLink({
                 <img
                     src={item.image}
                     alt={item.title}
-                    className="h-8 w-auto shrink-0 rounded-md object-cover"
+                    className="h-8 w-auto shrink-0 rounded-lg object-cover"
                 />
             ) : Icon ? (
                 <NavDropdownIcon
