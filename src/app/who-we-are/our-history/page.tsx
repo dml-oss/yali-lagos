@@ -12,7 +12,7 @@ const OurHistoryPage = () => {
         <section className="bg-white min-h-screen">
             <div className="mx-auto w-full max-w-8xl px-4 py-4 text-[#171817] sm:px-6 lg:px-8">
                 <div
-                    className="relative flex min-h-[260px] overflow-hidden rounded-sm bg-[#19A9DE] bg-[radial-gradient(#F95C26_1px,transparent_1px)] bg-[size:18px_18px] sm:min-h-[320px] sm:rounded-xl sm:bg-[size:22px_22px] md:min-h-[380px] lg:min-h-[440px]"
+                    className="relative flex min-h-[260px] overflow-hidden rounded-lg bg-[#19A9DE] bg-[radial-gradient(#F95C26_1px,transparent_1px)] bg-[size:18px_18px] sm:min-h-[320px] sm:bg-[size:22px_22px] md:min-h-[380px] lg:min-h-[440px]"
                     aria-labelledby="who-we-are-title"
                 >
                     <h1
