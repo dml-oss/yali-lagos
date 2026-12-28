@@ -17,7 +17,7 @@ const YALINetworkSection = (data: IGetInvolvedSection) => {
         >
             <div className="mx-auto grid w-full max-w-[1720px] grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.7fr)_minmax(370px,1.12fr)] lg:gap-[23px]">
                 {/* Video background card */}
-                <div className="relative isolate flex min-h-[420px] flex-col justify-between overflow-hidden rounded-md bg-[#16AADE] px-6 py-8 sm:min-h-[453px] sm:px-[clamp(34px,3.4vw,70px)] sm:py-[clamp(42px,3.3vw,68px)] lg:min-h-[453px]">
+                <div className="relative isolate flex min-h-[420px] flex-col justify-between overflow-hidden rounded-lg bg-[#16AADE] px-6 py-8 sm:min-h-[453px] sm:px-[clamp(34px,3.4vw,70px)] sm:py-[clamp(42px,3.3vw,68px)] lg:min-h-[453px]">
                     {/* Background video */}
                     <video
                         className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
@@ -39,7 +39,7 @@ const YALINetworkSection = (data: IGetInvolvedSection) => {
 
                 <div
                     id="ways-to-help"
-                    className="flex min-h-[340px] flex-col justify-between gap-8 rounded-md bg-[#f2eeee] px-6 py-8 sm:min-h-[453px] sm:px-[clamp(30px,2.2vw,45px)] sm:py-12"
+                    className="flex min-h-[340px] flex-col justify-between gap-8 rounded-lg bg-[#f2eeee] px-6 py-8 sm:min-h-[453px] sm:px-[clamp(30px,2.2vw,45px)] sm:py-12"
                 >
                     {/* Heading and description */}
                     <div className="flex flex-col gap-3">
