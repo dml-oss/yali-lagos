@@ -315,7 +315,7 @@ const Navbar = (data: INavBar) => {
             <div
                 id="mobile-navigation"
                 className={cx(
-                    'fixed inset-0 z-[100] flex h-[100dvh] max-h-[100dvh] flex-col overflow-y-auto bg-[#0D252B] px-6 pt-20 pb-6 transition-all duration-300 ease-in-out lg:hidden',
+                    'fixed inset-0 z-[100] flex h-[100dvh] max-h-[100dvh] flex-col overflow-y-auto bg-[#0D252B] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden px-6 pt-20 pb-6 transition-all duration-300 ease-in-out lg:hidden',
                     isMenuOpen
                         ? 'visible opacity-100'
                         : 'pointer-events-none invisible -translate-y-4 opacity-0',
