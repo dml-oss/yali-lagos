@@ -37,7 +37,7 @@ const Partners = () => {
                     {Images.map((img, index) => (
                         <div
                             key={index}
-                            className="relative w-full aspect-[4/3] rounded-md overflow-hidden shadow-md"
+                            className="relative w-full aspect-[4/3] rounded-lg overflow-hidden shadow-md"
                         >
                             <Image
                                 src={img.src}
