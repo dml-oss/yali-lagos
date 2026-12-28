@@ -56,10 +56,10 @@ const GetStartedModal = (props: IGetStartedModal) => {
                                 href=""
                                 key={type.title + index}
                                 onClick={(e) => setActive(type.title)}
-                                className={`md:min-h-[268px]  md:min-w-[334px] min-w-full rounded-2xl md:p-2 ${active === type.title ? 'md:border border-pacb-500' : 'md:border border-pag-200'}`}
+                                className={`md:min-h-[268px]  md:min-w-[334px] min-w-full rounded-lg md:p-2 ${active === type.title ? 'md:border border-pacb-500' : 'md:border border-pag-200'}`}
                             >
                                 <div
-                                    className={`min-h-[205px] bg-center bg-cover bg-no-repeat rounded-2xl md:block hidden`}
+                                    className={`min-h-[205px] bg-center bg-cover bg-no-repeat rounded-lg md:block hidden`}
                                     style={{
                                         backgroundImage: `url(${type.img})`,
                                     }}
