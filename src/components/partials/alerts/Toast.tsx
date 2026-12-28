@@ -18,7 +18,7 @@ const Toast = (props: IToast) => {
     }, [])
 
     const cc = () => {
-        let result = `fixed z-[5000] w-[300px] min-h-[68px] py-[0.55rem] px-[0.95rem] rounded-[8px] shadow-toast top-0 mr-[2rem] ml-[2rem] leading-[20px]`
+        let result = `fixed z-[5000] w-[300px] min-h-[68px] py-[0.55rem] px-[0.95rem] rounded-lg shadow-toast top-0 mr-[2rem] ml-[2rem] leading-[20px]`
 
         result = result + ` ${cp()}`
 
