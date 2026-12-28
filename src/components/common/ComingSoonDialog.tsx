@@ -1,7 +1,6 @@
 'use client';
 
 import { SOCIAL_LINKS } from '@/_data/seed';
-import { XIcon } from 'lucide-react';
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import Stamp from './Stamp';
@@ -96,17 +95,7 @@ const ComingSoonDialog = ({ open, onClose }: IComingSoonDialog) => {
                 />
 
                 <div className="px-6 pb-6 pt-5 sm:px-9 sm:pb-8 sm:pt-6">
-                    <div className="flex items-center justify-between gap-4">
-                        <p className="m-0 text-[14px] text-[#686562]">YALI Network Lagos newsletter</p>
-                        <button
-                            type="button"
-                            onClick={onClose}
-                            aria-label="Close"
-                            className="-mr-2 flex size-10 items-center justify-center rounded-sm text-[#171817] transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2aaae0]"
-                        >
-                            <XIcon size={20} strokeWidth={1.6} aria-hidden="true" />
-                        </button>
-                    </div>
+                    <p className="m-0 text-[14px] text-[#686562]">YALI Network Lagos newsletter</p>
 
                     <div className="mt-8 flex items-end justify-between gap-4 sm:mt-10">
                         <h2
