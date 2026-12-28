@@ -37,7 +37,7 @@ export const NavigationItems: NavItem[] = [
             {
                 title: 'Network Committees',
                 description: 'How members work together to deliver impact.',
-                href: '/who-we-are/commities',
+                href: '/who-we-are/committees',
                 external: true,
                 image: '/blocks/football-team-pitch.jpeg',
                 iconVariant: 'neutral',
