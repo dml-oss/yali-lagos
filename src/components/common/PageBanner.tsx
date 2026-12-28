@@ -41,7 +41,7 @@ const PageBanner: FC<IPageBanner> = (data) => {
                             aria-hidden="true"
                         />
                         <div className="relative z-10 mx-auto flex w-full max-w-[1720px] flex-col justify-center px-5 py-16 sm:px-8 sm:py-20 lg:px-[15.5vw] lg:py-24">
-                            <span className="mb-6 inline-flex w-fit gap-2 rounded-md bg-[#fff21f] px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.1em] text-[#171817]">
+                            <span className="mb-6 inline-flex w-fit gap-2 rounded-lg bg-[#fff21f] px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.1em] text-[#171817]">
                                 {icon}
                                 {tag}
                             </span>
