@@ -1,6 +1,8 @@
 'use client';
 
 import History from '@/components/app/about/HistoryUI';
+import { Team } from '@/components/app/about/TeamUI';
+import { pastCoordinators } from '@/_data/seed';
 import GetInvolved from '@/components/app/home/GetInvolveUI';
 import { ArrowDownLeft } from 'lucide-react';
 import React from 'react';
@@ -36,6 +38,12 @@ const OurHistoryPage = () => {
             </div>
 
             <History/>
+
+            <Team
+                title="Past Executive Coordinators"
+                members={pastCoordinators}
+                className="pt-0"
+            />
 
 
 
