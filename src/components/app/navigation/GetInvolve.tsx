@@ -25,14 +25,9 @@ const GetInvolvedSection = (data: IGetInvolvedSection) => {
                         id="get-involved-title"
                         className="m-0 text-[clamp(38px,6vw,82px)] font-normal leading-[1.07] tracking-[-0.065em] text-[#171817]"
                     >
-                        Get involved with
+                        Find your place
                         <br />
-                        YALI Network
-                        <span className="font-serif italic tracking-[-0.1em]">
-                            {' '}
-                            Lagos
-                        </span>
-                        .
+                        in the network.
                     </h1>
 
                     <a
