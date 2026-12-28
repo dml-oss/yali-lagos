@@ -7,7 +7,7 @@ export function Team() {
             aria-label="Our team"
         >
             <div
-                className="relative flex min-h-[60px] overflow-hidden rounded-sm bg-[radial-gradient(#F95C26_1px,transparent_1px)] bg-[size:18px_18px] sm:rounded-xl sm:bg-[size:22px_22px] lg:min-h-[100px]"
+                className="relative flex min-h-[60px] overflow-hidden rounded-lg bg-[radial-gradient(#F95C26_1px,transparent_1px)] bg-[size:18px_18px] sm:bg-[size:22px_22px] lg:min-h-[100px]"
                 aria-labelledby="who-we-are-title"
             />
 
@@ -18,7 +18,7 @@ export function Team() {
                 {profiles.map((profile) => (
                     <article
                         key={profile.name}
-                        className="group relative aspect-[0.72] min-h-[460px]  overflow-hidden rounded-[10px] bg-[#dedbd5] shadow-[0_8px_24px_rgba(0,0,0,0.08)] sm:min-h-[520px] lg:aspect-auto lg:min-h-[min(72vh,550px)]"
+                        className="group relative aspect-[0.72] min-h-[460px]  overflow-hidden rounded-lg bg-[#dedbd5] shadow-[0_8px_24px_rgba(0,0,0,0.08)] sm:min-h-[520px] lg:aspect-auto lg:min-h-[min(72vh,550px)]"
                     >
                         <img
                             src={profile.image}
