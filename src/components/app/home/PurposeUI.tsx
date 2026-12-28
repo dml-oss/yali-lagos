@@ -12,13 +12,13 @@ const PurposeSection = (data: IPurposeSection) => {
 
     return (
         <section
-            className="bg-stone-100 px-5 py-12 text-[#171817] sm:px-8 sm:py-16 lg:px-[7.1vw] lg:py-56"
+            className="bg-stone-100 px-5 py-10 text-[#171817] sm:px-8 sm:py-16 lg:px-[7.1vw] lg:py-56"
             aria-labelledby="purpose-title"
         >
             <div className="mx-auto max-w-[1300px] bg-stone-100">
-                <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-20">
+                <div className="grid items-start gap-5 sm:gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-20">
                     <div>
-                        <span className="mb-6 inline-flex items-center gap-2 rounded-md bg-stone-200/70 px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.12em]">
+                        <span className="mb-4 inline-flex items-center gap-2 rounded-lg bg-stone-200/70 sm:mb-6 px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.12em]">
                             <Target size={15} className="text-blue-400" />
                             Our purpose
                         </span>
@@ -43,7 +43,7 @@ const PurposeSection = (data: IPurposeSection) => {
                         </p>
                         <a
                             href={discoverHref}
-                            className="mt-6 inline-flex items-center gap-3 rounded-sm bg-[#15150d] px-5 py-3 text-[16px] font-medium text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
+                            className="mt-5 inline-flex items-center gap-3 rounded-sm bg-[#2aaae0] sm:mt-6 px-5 py-3 text-[16px] font-medium text-white transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#2198ca] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
                         >
                             Discover more{' '}
                             <ArrowRight
@@ -54,7 +54,7 @@ const PurposeSection = (data: IPurposeSection) => {
                         </a>
                     </div>
                 </div>
-                <div className="mt-16 grid gap-5 lg:grid-cols-3 max-lg:mt-20">
+                <div className="mt-10 grid gap-3 sm:mt-16 sm:gap-5 lg:grid-cols-3">
                     {purposeCards.map((card) => (
                         <PurposeCard key={card.number} {...card} />
                     ))}
