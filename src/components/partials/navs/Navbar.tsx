@@ -2,9 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Linkedin, X } from 'lucide-react';
+import { X } from 'lucide-react';
 
 import type { NavItem } from '@/utils/interfaces.util';
 
@@ -18,11 +17,12 @@ import {
 
 import { NavDropdownLink } from '@/components/app/navigation/NavDropdownLink';
 import { MobileNavList } from '@/components/app/navigation/MobileNavList';
+import { NavEventList } from '@/components/app/navigation/NavEventList';
 import { cx } from '@/lib/utils';
 import Logo from '@/components/ui/Logo';
 import Button from '../buttons/Button';
 import { siteConfig } from '@/_data/site-config';
-import { NavigationItems, upcomingEvents } from '@/_data/seed';
+import { NavigationItems, SOCIAL_LINKS } from '@/_data/seed';
 
 interface INavBar {
     className?: string;
@@ -99,6 +99,7 @@ const Navbar = (data: INavBar) => {
             'hover:bg-white hover:text-[#2aaae0]',
             'focus:bg-white focus:text-[#2aaae0]',
             'data-[state=open]:bg-white data-[state=open]:text-[#2aaae0]',
+            'data-[state=open]:hover:bg-white data-[state=open]:hover:text-[#2aaae0] data-[state=open]:focus:bg-white data-[state=open]:focus:text-[#2aaae0]',
             isDropdownActive
                 ? 'bg-white text-[#2aaae0]'
                 : 'bg-white text-[#171817]',
@@ -115,62 +116,8 @@ const Navbar = (data: INavBar) => {
 
                     <NavigationMenuContent className="left-0 top-full mt-1.5 rounded-lg border border-[#e4e0df] bg-white p-0 text-[#171817] shadow-lg">
                         {isEventsMenu ? (
-                            <div className="w-[430px] p-4">
-                                <p className="mb-3 px-2 text-xs font-semibold tracking-wider text-stone-500 uppercase">
-                                    Upcoming Events
-                                </p>
-
-                                <ul className="space-y-1">
-                                    {upcomingEvents.map((event) => (
-                                        <Link
-                                            key={event.slug}
-                                            href={`/events/${event.slug}`}
-                                            className="group flex items-center gap-3 rounded-lg p-3 transition-colors hover:bg-stone-100"
-                                        >
-                                            {/* Event information */}
-                                            <div className="min-w-0 flex-1">
-                                                <p className="truncate text-sm font-semibold text-[#171817]">
-                                                    {event.title}
-                                                </p>
-
-                                                <p className="mt-1 flex items-baseline text-xs text-stone-500">
-                                                    <span className="me-2">
-                                                        <time className="flex h-[16px] flex-col items-center justify-center rounded-lg bg-[#15150d] text-white">
-                                                            {event.day}
-                                                        </time>
-                                                    </span>
-                                                    <span>
-                                                        {event.month}
-                                                    </span>
-                                                </p>
-                                            </div>
-
-                                            {/* Event image */}
-                                            <div className="relative size-16 shrink-0 overflow-hidden rounded-md bg-stone-200">
-                                                <Image
-                                                    src={
-                                                        event.image ??
-                                                        '/images/blocks/yali-impact.jpeg'
-                                                    }
-                                                    alt={event.title}
-                                                    fill
-                                                    sizes="64px"
-                                                    className="object-cover transition-transform duration-300 group-hover:scale-110"
-                                                />
-                                            </div>
-                                        </Link>
-                                    ))}
-                                </ul>
-
-                                <div className="mt-3 border-t border-stone-200 pt-3">
-                                    <Link
-                                        href={siteConfig.baseLinks.events}
-                                        className="flex items-center justify-between rounded-md px-2 py-2 text-sm font-semibold text-[#171817] transition-colors hover:bg-stone-100 hover:text-[#2aaae0]"
-                                    >
-                                        View all events
-                                        <span>→</span>
-                                    </Link>
-                                </div>
+                            <div className="w-[460px] p-3">
+                                <NavEventList />
                             </div>
                         ) : (
                             <div className="w-[430px] p-4">
@@ -319,13 +266,13 @@ const Navbar = (data: INavBar) => {
                         aria-label={
                             isMenuOpen ? 'Close main menu' : 'Open main menu'
                         }
-                        className="relative flex size-9 shrink-0 items-center justify-center rounded-md text-black lg:hidden"
+                        className="relative flex size-9 shrink-0 items-center justify-center rounded-lg text-black lg:hidden"
                         onClick={() => setIsMenuOpen((prev) => !prev)}
                     >
                         {isMenuOpen ? (
                             <X className="size-6 text-white" />
                         ) : (
-                            <div className="flex size-9 items-center justify-center rounded-md bg-white">
+                            <div className="flex size-9 items-center justify-center rounded-lg bg-white">
                                 <svg
                                     xmlns="http://www.w3.org/2000/svg"
                                     width="24"
@@ -399,29 +346,25 @@ const Navbar = (data: INavBar) => {
                         Empowering you to lead change.
                     </p>
 
-                    <div className="flex items-center gap-4">
+                    <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
                         <p className="text-sm font-normal text-white">
                             Follow us:
                         </p>
 
-                        <div className="flex gap-3">
-                            <Link
-                                href="https://x.com/yalinetworklag"
-                                aria-label="Follow on X"
-                                className="flex size-9 items-center justify-center rounded-sm bg-white/10 text-white transition-colors hover:bg-white/20"
-                                onClick={closeMobileMenu}
-                            >
-                                <X className="size-5" />
-                            </Link>
-
-                            <Link
-                                href="https://www.linkedin.com/company/yali-network-lagos"
-                                aria-label="Follow on LinkedIn"
-                                className="flex size-9 items-center justify-center rounded-sm bg-white/10 text-white transition-colors hover:bg-white/20"
-                                onClick={closeMobileMenu}
-                            >
-                                <Linkedin className="size-5" />
-                            </Link>
+                        <div className="flex flex-wrap gap-2">
+                            {SOCIAL_LINKS.map((item) => (
+                                <a
+                                    key={item.label}
+                                    href={item.href}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    aria-label={`Follow on ${item.label}`}
+                                    className="flex size-9 items-center justify-center rounded-sm bg-white/10 text-white transition-colors hover:bg-white/20 [&_svg]:size-4"
+                                    onClick={closeMobileMenu}
+                                >
+                                    {item.icon}
+                                </a>
+                            ))}
                         </div>
                     </div>
                 </div>
