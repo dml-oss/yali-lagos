@@ -128,7 +128,8 @@ const ComingSoonDialog = ({ open, onClose }: IComingSoonDialog) => {
                         id="coming-soon-desc"
                         className="mt-6 max-w-[38ch] text-[16px] leading-[1.55] text-[#5d5a57]"
                     >
-                        Our newsletter launches soon. Until then, follow us for updates.
+                        Our newsletter launches soon. Follow us on all social media platforms for updates and
+                        opportunities.
                     </p>
 
                     <div className="mt-8 flex flex-wrap items-center justify-between gap-x-3 gap-y-3 border-t border-[#ece9e6] pt-5">
