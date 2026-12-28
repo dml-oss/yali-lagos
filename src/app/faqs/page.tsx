@@ -1,8 +1,7 @@
 'use client';
 
-import { faqs } from '@/_data/seed';
 import Faqs from '@/app/faqs/Faqs';
-import GetInvolvedSection from '@/components/app/navigation/GetInvolve';
+import GetInvolvedSection from '@/components/app/home/GetInvolveUI';
 
 import { ArrowDownLeft } from 'lucide-react';
 
@@ -37,8 +36,8 @@ const FaqPage = () => {
 
                 <div id="who-we-are" className="bg-white px-4 py-10 md:py-20">
                     <Faqs />
-                    <GetInvolvedSection />
                 </div>
+                <GetInvolvedSection />
             </div>
         </>
     );
