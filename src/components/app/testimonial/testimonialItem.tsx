@@ -22,12 +22,13 @@ const TestimonialCard = (data: ITestimonial) => {
             onFocus={onActivate}
             onBlur={onDeactivate}
             className={`
-                group flex min-h-[598px] min-w-0 overflow-hidden rounded-lg
+                group flex min-w-0 overflow-hidden rounded-lg
                 transition-[flex-grow,background-color,padding]
                 duration-[850ms]
                 ease-[cubic-bezier(0.22,1,0.36,1)]
-                max-md:min-h-0
+                md:h-[480px]
                 max-md:w-full
+                max-md:flex-col
                 max-md:bg-[#171717]
                 max-md:p-3
             `}
@@ -35,7 +36,7 @@ const TestimonialCard = (data: ITestimonial) => {
                 flexGrow: isActive ? 2.2 : 0.52,
                 flexBasis: 0,
                 backgroundColor: isActive ? '#171717' : 'transparent',
-                padding: isActive ? '1rem' : 0,
+                padding: isActive ? '1rem' : '1rem 0',
             }}
         >
             {/* Image */}
@@ -43,13 +44,10 @@ const TestimonialCard = (data: ITestimonial) => {
                 className="
                     relative min-w-0 shrink-0 overflow-hidden
                     rounded-lg bg-[#b9ccd0]
-                    max-md:w-[34%]
-                    max-md:min-h-[220px]
-                    sm:max-md:w-[38%]
+                    md:flex-[0_0_clamp(150px,17vw,235px)]
+                    max-md:aspect-square
+                    max-md:w-full
                 "
-                style={{
-                    flex: '0 0 clamp(150px, 17vw, 235px)',
-                }}
             >
                 <img
                     src={testimonial.image}
@@ -62,6 +60,7 @@ const TestimonialCard = (data: ITestimonial) => {
                         absolute bottom-4 left-3
                         text-xl font-semibold
                         tracking-[-0.05em]
+                        [text-shadow:0_1px_12px_rgba(0,0,0,0.45)]
                         sm:bottom-6 sm:left-6 sm:text-[27px]
                         max-md:text-base
                     "
@@ -79,11 +78,12 @@ const TestimonialCard = (data: ITestimonial) => {
                     duration-[850ms]
                     ease-[cubic-bezier(0.22,1,0.36,1)]
                     max-md:flex-1
+                    max-md:basis-auto!
                     max-md:justify-between
                     max-md:overflow-visible
-                    max-md:py-3
-                    max-md:pl-3
-                    max-md:pr-1
+                    max-md:pt-4
+                    max-md:pb-1
+                    max-md:px-1!
                     max-md:opacity-100
                 "
                 style={{
@@ -98,8 +98,8 @@ const TestimonialCard = (data: ITestimonial) => {
                 <blockquote
                     className="
                         m-0 min-w-[300px]
-                        text-[clamp(25px,2.05vw,37px)]
-                        leading-[1.18]
+                        text-[clamp(20px,1.6vw,28px)]
+                        leading-[1.2]
                         tracking-[-0.045em]
                         max-md:min-w-0
                         max-md:text-[clamp(13px,3.5vw,17px)]
