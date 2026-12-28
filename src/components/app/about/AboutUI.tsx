@@ -13,12 +13,12 @@ const About = () => {
                 <ImageSection
                     images={[
                         {
-                            src: '/images/blocks/yali-impact.jpeg',
-                            alt: 'Team collaboration',
+                            src: '/blocks/makoko-canoe-campaign.jpeg',
+                            alt: 'Members in a canoe in Makoko holding Education is my Right signs',
                         },
                         {
-                            src: '/images/blocks/yali-work.jpeg',
-                            alt: 'Team workspace',
+                            src: '/blocks/makoko-classroom-books.jpeg',
+                            alt: 'Pupils holding up new books in a Makoko classroom',
                         },
                     ]}
                 />
@@ -49,12 +49,12 @@ const About = () => {
                 <ImageSection
                     images={[
                         {
-                            src: '/images/blocks/yali-masterclass.jpeg',
-                            alt: 'YALI Network Lagos members at a masterclass',
+                            src: '/blocks/health-outreach-talk.jpeg',
+                            alt: 'A volunteer speaking to residents at a community health outreach',
                         },
                         {
-                            src: '/images/blocks/yali-capacity.jpeg',
-                            alt: 'Members at a capacity-building session',
+                            src: '/blocks/tree-planting-digging.jpeg',
+                            alt: 'A member digging a hole during a tree planting project',
                         },
                     ]}
                     className="hidden lg:flex"
@@ -117,7 +117,7 @@ export function TextSection({
                     <p key={index} className="leading-relaxed">{paragraph}</p>
                 ))}
             </div>
-            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+            <div className="mt-6 flex flex-wrap items-center gap-3 sm:gap-4">
                 {ctaButton && (
                     <Button
                         onClick={() => router.push(ctaButton.href)}
