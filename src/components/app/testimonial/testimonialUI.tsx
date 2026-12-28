@@ -56,10 +56,10 @@ const Testimonials = () => {
                 flex items-center
                 bg-white px-4 py-8 md:bg-stone-100
                 text-white
-                sm:px-10 md:min-h-screen md:py-12
+                sm:px-10 md:py-16
                 lg:px-[6vw]
             "
-            aria-label="Voices from our leadership team"
+            aria-label="Voices from our members"
         >
             <div className="mx-auto w-full max-w-[1500px]">
 
@@ -94,7 +94,7 @@ const Testimonials = () => {
                         {testimonials.map((testimonial) => (
                             <div
                                 key={testimonial.name}
-                                className="w-full min-w-0 flex-none"
+                                className="flex w-full min-w-0 flex-none"
                             >
                                 <TestimonialCard
                                     testimonial={testimonial}
