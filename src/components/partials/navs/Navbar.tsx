@@ -18,6 +18,7 @@ import {
 import { NavDropdownLink } from '@/components/app/navigation/NavDropdownLink';
 import { MobileNavList } from '@/components/app/navigation/MobileNavList';
 import { NavEventList } from '@/components/app/navigation/NavEventList';
+import { NavFeatureMenu } from '@/components/app/navigation/NavFeatureMenu';
 import { cx } from '@/lib/utils';
 import Logo from '@/components/ui/Logo';
 import Button from '../buttons/Button';
@@ -154,17 +155,8 @@ const Navbar = (data: INavBar) => {
                     </NavigationMenuTrigger>
 
                     <NavigationMenuContent className="left-0 top-full mt-1.5 rounded-lg border border-[#e4e0df] bg-white p-0 text-[#171817] shadow-lg">
-                        <div className="w-[430px] p-4">
-                            <ul className="space-y-1">
-                                {link.dropdownItems.map((item) => (
-                                    <li key={item.title}>
-                                        <NavDropdownLink
-                                            item={item}
-                                            theme="light"
-                                        />
-                                    </li>
-                                ))}
-                            </ul>
+                        <div className="w-[640px] p-3">
+                            <NavFeatureMenu items={link.dropdownItems} />
                         </div>
                     </NavigationMenuContent>
                 </NavigationMenuItem>
