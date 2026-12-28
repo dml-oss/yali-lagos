@@ -19,8 +19,13 @@ function getCanonicalSiteUrl(): string {
     }
   }
 
-  const vercel = process.env.VERCEL_URL;
-  if (typeof vercel === "string") {
+  // VERCEL_URL is the per-deployment host, which sits behind Vercel
+  // Authentication, so crawlers cannot fetch og:image from it.
+  for (const vercel of [
+    process.env.VERCEL_PROJECT_PRODUCTION_URL,
+    process.env.VERCEL_URL,
+  ]) {
+    if (typeof vercel !== "string") continue;
     const host = vercel.replace(/^https?:\/\//, "").trim();
     if (host && host !== "undefined") {
       try {
