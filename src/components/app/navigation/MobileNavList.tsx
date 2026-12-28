@@ -7,6 +7,7 @@ import { cx } from '@/lib/utils';
 import { NavDropdownLink } from './NavDropdownLink';
 import { NavDropdownItem, NavItem } from '@/utils/interfaces.util';
 import { NavEventList } from './NavEventList';
+import { NavFeatureMenu } from './NavFeatureMenu';
 
 function MobileNavRow({
     item,
@@ -62,16 +63,13 @@ function MobileAccordionPanel({
         );
     }
 
-    const items = getMobileDropdownItems(link);
     return (
-        <div className="mt-6 space-y-1 w-full max-w-[380px]">
-            {items.map((item) => (
-                <MobileNavRow
-                    key={item.title}
-                    item={item}
-                    onNavigate={onNavigate}
-                />
-            ))}
+        <div className="mt-5 w-full max-w-[420px]">
+            <NavFeatureMenu
+                items={getMobileDropdownItems(link)}
+                theme="dark"
+                onNavigate={onNavigate}
+            />
         </div>
     );
 }
