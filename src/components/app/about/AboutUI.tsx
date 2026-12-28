@@ -77,7 +77,7 @@ export function ImageSection({ images, className }: ImageSectionProps) {
             {images.map((image, index) => (
                 <div
                     key={index}
-                    className="relative aspect-[2/1.5] overflow-hidden rounded-sm sm:aspect-[4/3]"
+                    className="relative aspect-[2/1.5] overflow-hidden rounded-lg sm:aspect-[4/3]"
                 >
                     <Image
                         src={image.src}
