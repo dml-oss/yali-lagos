@@ -12,7 +12,7 @@ const FeaturedStories = () => {
                 <div className="mx-auto max-w-[1300px]">
                     {/* <header className="mb-10 flex items-end justify-between gap-8 max-sm:flex-col max-sm:items-start">
                         <div>
-                            <span className="mb-6 inline-flex w-fit items-center gap-2 rounded-md bg-[#e8e3dc] px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.12em]">
+                            <span className="mb-6 inline-flex w-fit items-center gap-2 rounded-lg bg-[#e8e3dc] px-3 py-1.5 text-[12px] font-semibold uppercase tracking-[0.12em]">
                                 <Newspaper
                                     className="size-3.5"
                                     aria-hidden="true"
@@ -41,7 +41,7 @@ const FeaturedStories = () => {
 
                     <header className="mb-10 flex flex-col items-start gap-4 max-sm:mb-8 md:flex-row md:items-end md:justify-between md:gap-8">
                         <div>
-                            <span className="mb-6 inline-flex items-center gap-2 rounded-md bg-[#e8e3dc] px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.12em]">
+                            <span className="mb-6 inline-flex items-center gap-2 rounded-lg bg-[#e8e3dc] px-3 py-1.5 text-[13px] font-semibold uppercase tracking-[0.12em]">
                                 <Newspaper size={15} />
                                 Stories
                             </span>
