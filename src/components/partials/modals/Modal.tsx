@@ -58,7 +58,7 @@ const Modal = (props: ICustomModal) => {
 
     const cmc = () => {
 
-        let result: string = `modal max-w-full max-h-full absolute rounded-[20px] z-20 bg-white ${mw.w}`;
+        let result: string = `modal max-w-full max-h-full absolute rounded-lg z-20 bg-white ${mw.w}`;
 
         return result;
 
@@ -66,7 +66,7 @@ const Modal = (props: ICustomModal) => {
 
     const clc = () => {
 
-        let result: string = `l-halve w-[35%] min-h-[100%] rounded-tl-[20px] rounded-bl-[20px] px-[2rem] py-[1.3rem]`;
+        let result: string = `l-halve w-[35%] min-h-[100%] rounded-tl-lg rounded-bl-lg px-[2rem] py-[1.3rem]`;
 
         return result;
 
@@ -74,7 +74,7 @@ const Modal = (props: ICustomModal) => {
 
     const crc = () => {
 
-        let result: string = `r-halve min-h-[100%] rounded-tr-[20px] rounded-br-[20px] px-[2rem] py-[1.5rem]`;
+        let result: string = `r-halve min-h-[100%] rounded-tr-lg rounded-br-lg px-[2rem] py-[1.5rem]`;
 
         if (flattened) {
             result = result + ` w-[100%]`
