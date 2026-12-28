@@ -670,7 +670,7 @@ export interface IStory {
 export interface ITeamMember {
     name: string;
     role: string;
-    image: string;
+    image?: string;
     alt: string;
     position?: string;
 }
