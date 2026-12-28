@@ -37,7 +37,7 @@ const HeroSection = (data: IHeroSection) => {
             />
 
             {/* Hero content */}
-            <div className="relative z-10 flex w-full flex-col justify-end px-5 pb-10 pt-16 sm:px-8 sm:pb-14 sm:pt-20 lg:px-[7.9vw] lg:pb-[9.5vh]">
+            <div className="relative z-10 flex w-full flex-col justify-center sm:justify-end px-5 pb-10 pt-6 sm:px-8 sm:pb-14 sm:pt-20 lg:px-[7.9vw] lg:pb-[9.5vh]">
                 <div className="mb-8 inline-flex size-[56px] items-center justify-center bg-[#8ADEFE] text-[#171817] transition-transform hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fff21f] sm:size-[68px]">
                     <ArrowDownRight
                         aria-hidden="true"
