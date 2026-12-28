@@ -13,7 +13,7 @@ const FeaturedEvent = ({ event }: { event: IEvent }) => {
     const isYellow = event.type === 'FACE2FACE';
 
     return (
-        <article className="mb-14 grid overflow-hidden rounded-3xl lg:grid-cols-[1.15fr_1fr]">
+        <article className="mb-14 grid overflow-hidden rounded-lg lg:grid-cols-[1.15fr_1fr]">
             <div className="relative h-[260px] sm:h-[360px] lg:h-auto lg:min-h-[420px]">
                 <img
                     src={event.image ?? '/images/blocks/yali-impact.jpeg'}
@@ -106,7 +106,7 @@ const UpcomingEventList = ({ events }: IUpcomingEventList) => {
                         )}
                     </>
                 ) : (
-                    <div className="rounded-3xl bg-stone-100 px-6 py-14 text-center">
+                    <div className="rounded-lg bg-stone-100 px-6 py-14 text-center">
                         <p className="m-0 text-xl tracking-[-0.02em]">Nothing scheduled yet.</p>
                     </div>
                 )}
