@@ -34,7 +34,7 @@ const CardUI = (props: ICardUI) => {
     }, [])
 
     const cc = () => {
-        let result = `card w-full rounded-[0.6rem]`
+        let result = `card w-full rounded-lg`
 
         if (flat) {
             result = result
