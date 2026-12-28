@@ -37,7 +37,7 @@ const PastEventList = ({ events }: IPastEventList) => {
                         ))}
                     </ul>
                 ) : (
-                    <p className="mt-14 rounded-3xl bg-white/5 px-6 py-12 text-center text-lg text-white/70">
+                    <p className="mt-14 rounded-lg bg-white/5 px-6 py-12 text-center text-lg text-white/70">
                         No past events in this category.
                     </p>
                 )}
