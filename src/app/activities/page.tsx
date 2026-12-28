@@ -1,9 +1,22 @@
 'use client';
 
 import Image from 'next/image';
-import { SparklesIcon } from 'lucide-react';
+import {
+    BookOpen,
+    Briefcase,
+    GraduationCap,
+    Handshake,
+    HeartPulse,
+    Landmark,
+    Laptop,
+    LucideIcon,
+    School,
+    SparklesIcon,
+    Users,
+} from 'lucide-react';
 import GetInvolvedSection from '@/components/app/home/GetInvolveUI';
 import PageBanner from '@/components/common/PageBanner';
+import Stamp from '@/components/common/Stamp';
 
 const activityAreas = [
     {
@@ -44,6 +57,15 @@ const activityAreas = [
     },
 ];
 
+const areaStyles: { stamp: string; icons: LucideIcon[] }[] = [
+    { stamp: '#d4eefa', icons: [GraduationCap, Users, BookOpen] },
+    { stamp: '#2aaae0', icons: [School, Laptop, HeartPulse] },
+    { stamp: '#0D252B', icons: [Briefcase, Landmark, Handshake] },
+];
+
+const siteStripe =
+    'bg-[repeating-linear-gradient(90deg,#19A9DE_0_28px,#2695bd_28px_68px,#fff21f_28px_48px,#15150d_68px_78px,#f85c27_78px_98px,#2695bd_98px_118px,#e8e3dc_118px_138px)]';
+
 const page = () => {
     return (
         <div className="bg-white">
@@ -56,49 +78,94 @@ const page = () => {
             />
 
             <section
-                className="mx-auto flex max-w-5xl flex-col gap-16 px-4 py-16 text-[#171817] sm:px-6 lg:gap-24 lg:py-24"
+                className="bg-stone-100 px-3 py-10 sm:px-6 sm:py-16 lg:py-24"
                 aria-label="Activity areas"
             >
-                {activityAreas.map((area, index) => (
-                    <article
-                        key={area.title}
-                        className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:items-center lg:gap-16"
-                    >
-                        <div
-                            className={`relative aspect-[4/3] overflow-hidden rounded-sm ${index % 2 === 1 ? 'lg:order-2' : ''}`}
-                        >
-                            <Image
-                                src={area.image}
-                                alt={area.alt}
-                                fill
-                                className="object-cover"
-                            />
-                        </div>
+                <div className="mx-auto flex max-w-[1200px] flex-col gap-5 sm:gap-8">
+                    {activityAreas.map((area, index) => {
+                        const style = areaStyles[index % areaStyles.length];
+                        const flipped = index % 2 === 1;
 
-                        <div className="space-y-4">
-                            <h2 className="text-[clamp(24px,4vw,36px)] leading-tight">
-                                {area.title}
-                            </h2>
-                            <p className="text-[clamp(15px,2.4vw,18px)] leading-relaxed text-[#555452]">
-                                {area.description}
-                            </p>
-                            <ul className="space-y-3 border-t border-stone-200 pt-4">
-                                {area.programmes.map((programme) => (
-                                    <li
-                                        key={programme}
-                                        className="flex gap-3 text-[clamp(15px,2.4vw,17px)] leading-relaxed"
+                        return (
+                            <article
+                                key={area.title}
+                                className="overflow-hidden rounded-lg bg-white text-[#171817]"
+                            >
+                                <div className="px-5 pb-4 pt-5 sm:px-10 sm:pb-6 sm:pt-6">
+                                    <div className="flex items-center justify-end gap-4 text-[14px] text-[#686562]">
+                                        <p className="m-0 tabular-nums" aria-hidden="true">
+                                            {String(index + 1).padStart(2, '0')} /{' '}
+                                            {String(activityAreas.length).padStart(2, '0')}
+                                        </p>
+                                    </div>
+
+                                    <div
+                                        className={`mt-8 grid items-end gap-10 sm:mt-10 lg:gap-16 ${
+                                            flipped
+                                                ? 'lg:grid-cols-[auto_minmax(0,1fr)]'
+                                                : 'lg:grid-cols-[minmax(0,1fr)_auto]'
+                                        }`}
                                     >
-                                        <span
-                                            className="mt-[0.6em] size-2 shrink-0 rounded-full bg-[#16ABDF]"
-                                            aria-hidden="true"
-                                        />
-                                        {programme}
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                    </article>
-                ))}
+                                        <div className={flipped ? 'lg:order-last' : ''}>
+                                            <h2 className="m-0 max-w-[12ch] text-[clamp(40px,6vw,76px)] font-normal leading-[0.92] tracking-[-0.065em]">
+                                                {area.title}
+                                            </h2>
+                                            <p className="mb-0 mt-6 max-w-[38ch] text-[17px] leading-[1.55] text-[#5d5a57] sm:text-[18px]">
+                                                {area.description}
+                                            </p>
+                                        </div>
+
+                                        <Stamp
+                                            color={style.stamp}
+                                            className={`h-[220px] w-[290px] sm:h-[300px] sm:w-[400px] lg:mb-2 ${
+                                                flipped ? '-rotate-[3deg]' : 'rotate-[3deg]'
+                                            }`}
+                                        >
+                                            <span
+                                                className="block h-full w-full p-2"
+                                                style={{ background: style.stamp }}
+                                            >
+                                                <span className="relative block h-full w-full overflow-hidden">
+                                                    <Image
+                                                        src={area.image}
+                                                        alt={area.alt}
+                                                        fill
+                                                        sizes="(min-width: 640px) 380px, 270px"
+                                                        className="object-cover"
+                                                    />
+                                                </span>
+                                            </span>
+                                        </Stamp>
+                                    </div>
+
+                                    <ul className="mb-0 mt-10 grid list-none grid-cols-1 border-t border-[#ece9e6] p-0 sm:mt-14 md:grid-cols-3 md:divide-x md:divide-[#ece9e6]">
+                                        {area.programmes.map((programme, programmeIndex) => {
+                                            const Icon = style.icons[programmeIndex] ?? SparklesIcon;
+
+                                            return (
+                                                <li
+                                                    key={programme}
+                                                    className="flex gap-4 border-b border-[#ece9e6] py-5 last:border-b-0 md:border-b-0 md:px-6 md:first:pl-0 md:last:pr-0"
+                                                >
+                                                    <Icon
+                                                        className="mt-0.5 size-5 shrink-0 text-[#2695bd]"
+                                                        strokeWidth={1.6}
+                                                        aria-hidden="true"
+                                                    />
+                                                    <span className="text-[15px] leading-relaxed text-[#3f3d3b]">
+                                                        {programme}
+                                                    </span>
+                                                </li>
+                                            );
+                                        })}
+                                    </ul>
+                                </div>
+
+                                <div className={`h-3 ${siteStripe}`} aria-hidden="true" />
+                            </article>
+                        );
+                    })}
+                </div>
             </section>
 
             <GetInvolvedSection />
