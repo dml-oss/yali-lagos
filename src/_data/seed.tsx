@@ -1023,7 +1023,7 @@ export const faqs = [
     },
     {
         question: 'How do I join YALI Network Lagos?',
-        answer: 'First, sign up for the YALI Network for free at yali.state.gov/network. Then email yalinetworklagos@gmail.com or send a WhatsApp message to 0902 977 4385, and we will share the Lagos registration process. New members join as part of an intending member cohort before being inaugurated into the network.',
+        answer: 'First, sign up for the YALI Network for free at yali.state.gov/network. Then email yalinetworklagos@gmail.com and we will share the Lagos registration process. New members join as part of an intending member cohort before being inaugurated into the network.',
     },
     {
         question: 'Does it cost anything to join the YALI Network?',
