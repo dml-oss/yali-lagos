@@ -6,7 +6,7 @@ const PurposeCard = (data: IPurposeCard) => {
     
     return (
         <article
-            className={`flex min-h-[320px] flex-col justify-between rounded-xl p-6 max-sm:min-h-[280px] max-sm:p-5 sm:min-h-[360px] sm:p-8 lg:min-h-[408px] lg:p-10 ${className}`}
+            className={`flex min-h-[320px] flex-col justify-between rounded-lg p-6 max-sm:min-h-0 max-sm:gap-10 max-sm:p-5 sm:min-h-[360px] sm:p-8 lg:min-h-[408px] lg:p-10 ${className}`}
         >
             <span
                 className={`text-[clamp(48px,10vw,78px)] font-light italic leading-none tracking-[-0.08em] ${dark ? 'text-white/90' : 'text-[#171817]'}`}
@@ -15,7 +15,7 @@ const PurposeCard = (data: IPurposeCard) => {
             </span>
             <div className="flex flex-col gap-3">
                 <p
-                    className={`m-0 text-[13px] font-semibold uppercase tracking-[0.12em] sm:text-[16px] ${dark ? 'text-[#fff21f]' : 'text-[#4f4d45]'}`}
+                    className={`m-0 text-[13px] font-semibold uppercase tracking-[0.12em] sm:text-[16px] ${dark ? 'text-[#2aaae0]' : 'text-[#4f4d45]'}`}
                 >
                     {label}
                 </p>
