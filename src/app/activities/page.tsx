@@ -23,8 +23,8 @@ const activityAreas = [
         title: 'Leadership and Human Development',
         description:
             'We help young people grow the skills and confidence to lead themselves and others.',
-        image: '/images/blocks/yali-masterclass.jpeg',
-        alt: 'Members holding certificates after a masterclass',
+        image: '/blocks/financial-literacy-students.jpeg',
+        alt: 'Students holding savings boxes after a financial literacy session',
         programmes: [
             'Skills Lab: practical sessions on AI, financial management, storytelling and leadership. Six editions ran in 2026.',
             'Face2Face and virtual monthly meetings with guest facilitators.',
@@ -35,8 +35,8 @@ const activityAreas = [
         title: 'Community and Social Impact',
         description:
             'Members in each IBILE division lead projects that respond to real needs in their communities.',
-        image: '/images/blocks/ynl-img4.jpeg',
-        alt: 'Members with students outside a school in Lagos',
+        image: '/blocks/blood-pressure-check.jpeg',
+        alt: 'A member checking a resident’s blood pressure at a health outreach',
         programmes: [
             'Adopt a School: educational, mentorship, health and digital learning support for underserved schools.',
             'Digital Bridge: digital literacy and responsible AI training for 200+ students in Ajegunle.',
@@ -47,8 +47,8 @@ const activityAreas = [
         title: 'Civic Collaboration and Action',
         description:
             'We connect young people with partners and opportunities to turn ideas into action.',
-        image: '/images/blocks/ynl-img2.jpeg',
-        alt: 'A Business Clinic winner receiving an award',
+        image: '/blocks/football-team-medals.jpeg',
+        alt: 'Members in U.S. flag jerseys showing their medals after a football match',
         programmes: [
             'Business Clinic and Mini Accelerator: mentorship, training and a pitch competition for young entrepreneurs.',
             'Good governance, transparency and safe elections campaigns with young people and communities.',
