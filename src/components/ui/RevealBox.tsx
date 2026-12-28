@@ -26,7 +26,7 @@ const RevealBox = (props: IRevealBox) => {
 
     return (
         <>
-            <div className="reveal-box w-full px-[1.5rem] py-[1rem] min-h-[56px] bg-pag-950 rounded-[0.625rem] border border-pag-800">
+            <div className="reveal-box w-full px-[1.5rem] py-[1rem] min-h-[56px] bg-pag-950 rounded-lg border border-pag-800">
 
                 <div className="flex items-center">
                     <h3 className="">
