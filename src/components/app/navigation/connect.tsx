@@ -19,7 +19,7 @@ export default function ConnectWithUs() {
                     {images.map((img, index) => (
                         <div
                             key={index}
-                            className="relative w-full h-64 rounded-md overflow-hidden shadow-md"
+                            className="relative w-full h-64 rounded-lg overflow-hidden shadow-md"
                         >
                             <Image
                                 src={img.src}
