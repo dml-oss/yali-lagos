@@ -1,13 +1,12 @@
 'use client';
 
 import Link from 'next/link';
-import Image from 'next/image';
-import { ChevronDown, Check } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 
 import { cx } from '@/lib/utils';
 import { NavDropdownLink } from './NavDropdownLink';
 import { NavDropdownItem, NavItem } from '@/utils/interfaces.util';
-import { upcomingEvents } from '@/_data/seed';
+import { NavEventList } from './NavEventList';
 
 function MobileNavRow({
     item,
@@ -33,50 +32,12 @@ function MobileAccordionPanel({
     onNavigate: () => void;
 }) {
     if ('sections' in link && link.sections) {
-        // Check if this is the Events section - render upcomingEvents grid
         const isEventsSection = link.label === 'Events';
 
         if (isEventsSection) {
             return (
-                <div className="mt-6 space-y-6 w-full max-w-[380px]">
-                    <p className="mb-3 px-2 text-xs font-semibold tracking-wider text-stone-500 uppercase">
-                        Upcoming Events
-                    </p>
-                    <ul className="space-y-1">
-                        {upcomingEvents.map((event) => (
-                            <li key={event.slug} className="flex items-center gap-3 rounded-lg p-3 transition-colors hover:bg-stone-100">
-                                <div className="min-w-0 flex-1">
-                                    <p className="truncate text-sm font-semibold text-white">
-                                        {event.title}
-                                    </p>
-                                    <div className="flex items-baseline text-xs text-white/80">
-                                        <span className="me-2">
-                                            <time className="flex h-[16px] flex-col items-center justify-center rounded-lg bg-[#15150d] text-white">
-                                                {event.day}
-                                            </time>
-                                        </span>
-                                        <span>
-                                            {event.month}
-                                        </span>
-                                    </div>
-                                </div>
-
-                                {/* Event image */}
-                                <div className="relative size-16 shrink-0 overflow-hidden rounded-md bg-stone-200">
-                                    <Image
-                                        src={
-                                            event.image ??
-                                            '/images/blocks/yali-impact.jpeg'
-                                        }
-                                        alt={event.title}
-                                        fill
-                                        sizes="64px"
-                                        className="object-cover transition-transform duration-300 group-hover:scale-110"
-                                    />
-                                </div>
-                            </li>
-                        ))}
-                    </ul>
+                <div className="mt-5 w-full max-w-[420px]">
+                    <NavEventList theme="dark" onNavigate={onNavigate} />
                 </div>
             );
         }
@@ -85,7 +46,7 @@ function MobileAccordionPanel({
             <div className="mt-6 space-y-6 w-full max-w-[380px]">
                 {link.sections.map((section) => (
                     <div key={section.label} className="space-y-1">
-                        <p className="text-muted-foreground mb-3 text-xs font-medium tracking-wider uppercase">
+                        <p className="mb-3 text-xs font-medium tracking-wider text-white/50 uppercase">
                             {section.label}
                         </p>
                         {section.items.map((item) => (
@@ -149,12 +110,12 @@ export function MobileNavList({
                             <button
                                 type="button"
                                 onClick={() => onToggleDropdown(link.label)}
-                                className="text-foreground flex w-full items-center justify-between text-2xl font-normal tracking-tight"
+                                className="flex w-full items-center justify-between text-2xl font-normal tracking-tight text-white"
                             >
                                 {link.label}
                                 <ChevronDown
                                     className={cx(
-                                        'text-muted-foreground size-5 shrink-0 transition-transform duration-200',
+                                        'size-5 shrink-0 text-white/60 transition-transform duration-200',
                                         isOpen && 'rotate-180',
                                     )}
                                 />
@@ -182,9 +143,8 @@ export function MobileNavList({
                             key={link.label}
                             href={link.href}
                             className={cx(
-                                'text-foreground hover:text-foreground/80 py-5 text-2xl font-normal tracking-tight transition-colors first:pt-0 last:pb-0',
-                                pathname === link.href &&
-                                    'text-muted-foreground',
+                                'py-5 text-2xl font-normal tracking-tight text-white transition-colors hover:text-[#2aaae0] first:pt-0 last:pb-0',
+                                pathname === link.href && 'text-[#2aaae0]',
                             )}
                             onClick={onNavigate}
                         >
