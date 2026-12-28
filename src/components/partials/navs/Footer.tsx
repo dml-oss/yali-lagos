@@ -3,16 +3,22 @@
 import { COMMUNITY, COMPANY_LINKS, SOCIAL_LINKS } from '@/_data/seed';
 import Image from 'next/image';
 import Link from 'next/link';
-import { FormEvent, useState } from 'react';
+import ComingSoonDialog from '@/components/common/ComingSoonDialog';
+import { FormEvent, useCallback, useState } from 'react';
 
 
 
 const Footer = () => {
     const [email, setEmail] = useState('');
     const [agreed, setAgreed] = useState(false);
+    const [showComingSoon, setShowComingSoon] = useState(false);
+    const closeComingSoon = useCallback(() => setShowComingSoon(false), []);
 
     const handleSubscribe = (event: FormEvent<HTMLFormElement>) => {
         event.preventDefault();
+        setShowComingSoon(true);
+        setEmail('');
+        setAgreed(false);
     };
 
     return (
@@ -26,7 +32,7 @@ const Footer = () => {
                 className="pointer-events-none absolute -bottom-32 left-[-60px] hidden h-[280px] w-[280px] rounded-full border border-white/5 lg:block"
             />
 
-            <div className="relative mx-auto w-full max-w-[1200px] rounded-[16px] bg-white px-6 py-10 sm:rounded-[20px] sm:px-10 sm:pb-[60px] sm:pt-[72px] lg:px-20">
+            <div className="relative mx-auto w-full max-w-[1200px] rounded-lg bg-white px-6 py-10 sm:px-10 sm:pb-[60px] sm:pt-[72px] lg:px-20">
                 {/* Top: Logo | Links | Newsletter */}
                 <div className="flex flex-col gap-10 lg:flex-row lg:items-start">
                     <Link
@@ -93,6 +99,7 @@ const Footer = () => {
                             </p>
 
                             <form
+                                id="footer-newsletter"
                                 className="flex w-full items-center gap-2"
                                 onSubmit={handleSubscribe}
                             >
@@ -108,12 +115,13 @@ const Footer = () => {
                                     type="email"
                                     name="email"
                                     autoComplete="email"
+                                    required
                                     value={email}
                                     onChange={(event) =>
                                         setEmail(event.target.value)
                                     }
                                     placeholder="Your email"
-                                    className="h-11 min-w-0 flex-1 rounded-[10px] border-0 bg-[#F6F7F8] px-4 text-[14px] text-[#111111] outline-none placeholder:text-[#B0B7C3] focus:ring-2 focus:ring-[#0D242A]/20"
+                                    className="h-11 min-w-0 flex-1 rounded-lg border-0 bg-[#F6F7F8] px-4 text-[14px] text-[#111111] outline-none placeholder:text-[#B0B7C3] focus:ring-2 focus:ring-[#0D242A]/20"
                                 />
 
                                 <button
@@ -137,15 +145,33 @@ const Footer = () => {
                             </form>
 
                             <div className="mt-3 flex items-start gap-2">
-                                <input
-                                    id="footer-agreement"
-                                    type="checkbox"
-                                    checked={agreed}
-                                    onChange={(event) =>
-                                        setAgreed(event.target.checked)
-                                    }
-                                    className="mt-[3px] h-4 w-4 shrink-0 cursor-pointer appearance-none rounded-[3px] border border-[#D5D8DE] bg-white transition-colors checked:border-[#0D242A] checked:bg-[#0D242A] checked:bg-[url('data:image/svg+xml,%3Csvg_viewBox=%220_0_16_16%22_fill=%22none%22_xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cpath_d=%22M3_8L6.5_11.5L13_4.5%22_stroke=%22white%22_stroke-width=%222%22_stroke-linecap=%22round%22_stroke-linejoin=%22round%22/%3E%3C/svg%3E')] checked:bg-center checked:bg-no-repeat checked:bg-[length:12px_12px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2aaae0]"
-                                />
+                                <span className="relative mt-[3px] flex h-4 w-4 shrink-0">
+                                    <input
+                                        id="footer-agreement"
+                                        type="checkbox"
+                                        form="footer-newsletter"
+                                        required
+                                        checked={agreed}
+                                        onChange={(event) =>
+                                            setAgreed(event.target.checked)
+                                        }
+                                        className="peer h-4 w-4 cursor-pointer appearance-none rounded-[3px] border border-[#D5D8DE] bg-white transition-colors checked:border-[#0D242A] checked:bg-[#0D242A] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2aaae0]"
+                                    />
+                                    <svg
+                                        viewBox="0 0 16 16"
+                                        fill="none"
+                                        aria-hidden="true"
+                                        className="pointer-events-none absolute inset-0 m-auto hidden h-3 w-3 peer-checked:block"
+                                    >
+                                        <path
+                                            d="M3 8L6.5 11.5L13 4.5"
+                                            stroke="white"
+                                            strokeWidth="2"
+                                            strokeLinecap="round"
+                                            strokeLinejoin="round"
+                                        />
+                                    </svg>
+                                </span>
 
                                 <label
                                     htmlFor="footer-agreement"
@@ -184,7 +210,7 @@ const Footer = () => {
 
                     <Link
                         href="mailto:yalinetworklagos@gmail.com?subject=Membership"
-                        className="inline-flex h-11 w-full shrink-0 items-center justify-center rounded-[4px] bg-[#2aaae0] px-[22px] text-[14px] font-medium text-white transition-opacity hover:opacity-90 sm:w-fit"
+                        className="inline-flex h-11 w-full shrink-0 items-center justify-center rounded-sm bg-[#2aaae0] px-[22px] text-[14px] font-medium text-white transition-opacity hover:opacity-90 sm:w-fit"
                     >
                         Become a member
                     </Link>
@@ -214,6 +240,8 @@ const Footer = () => {
                     </div>
                 </div>
             </div>
+
+            <ComingSoonDialog open={showComingSoon} onClose={closeComingSoon} />
         </footer>
     );
 };
