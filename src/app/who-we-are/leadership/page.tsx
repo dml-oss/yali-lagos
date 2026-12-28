@@ -1,6 +1,7 @@
 'use client';
 
 import { Team } from '@/components/app/about/TeamUI';
+import { profiles2027 } from '@/_data/seed';
 import GetInvolved from '@/components/app/home/GetInvolveUI';
 import { ArrowDownLeft } from 'lucide-react';
 
@@ -31,7 +32,12 @@ const LeadershipPage = () => {
                     </div>
                 </div>
 
-                <Team />
+                <Team
+                    title="Meet the 2027 Executive Team"
+                    members={profiles2027}
+                />
+
+                <Team className="pt-0" />
 
                 <GetInvolved />
             </div>
