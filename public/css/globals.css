@@ -188,21 +188,15 @@
 }
 
 :root {
+  color-scheme: light;
   --background: #ffffff;
   --foreground: #171717;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #ffffff;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: #01091E;
-  color: var(--foreground) !important;
-  /* font-family: Arial, Helvetica, sans-serif; */
+  background: #ffffff;
+  color: var(--foreground);
 }
 
 @layer utilities {

@@ -25,7 +25,7 @@ export const metadata: Metadata = siteMetadata;
 export default function RootLayout({children }: Readonly<{ children: React.ReactNode   }>) {
    
     return (
-        <html lang="en" suppressHydrationWarning>
+        <html lang="en" suppressHydrationWarning style={{ colorScheme: 'light' }}>
             <head>
                 <meta charSet="UTF-8" />
                 <meta name="viewport"
@@ -33,9 +33,9 @@ export default function RootLayout({children }: Readonly<{ children: React.React
                 <meta httpEquiv="X-UA-Compatible" content="ie=edge" />
                 <meta httpEquiv="Content-Language" content="en" />
                 <meta name="msapplication-TileImage" content="images/fav/ms-icon-144x144.png" />
-                <meta name="theme-color" content="#0D242A" />
-                <meta name="msapplication-TileColor" content="#" />
-                <meta name="theme-color" content="#fff" />
+                <meta name="color-scheme" content="light" />
+                <meta name="theme-color" content="#ffffff" />
+                <meta name="msapplication-TileColor" content="#ffffff" />
                 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
                 <meta name="apple-mobile-web-app-capable" content="yes" />
                 <meta name="mobile-web-app-capable" content="yes" />
