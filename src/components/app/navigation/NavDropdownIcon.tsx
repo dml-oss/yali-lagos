@@ -60,7 +60,7 @@ export function NavDropdownIcon({
     return (
         <div
             className={cx(
-                'flex shrink-0 items-center justify-center rounded-md',
+                'flex shrink-0 items-center justify-center rounded-lg',
                 boxSize,
                 styles.box,
                 className,
