@@ -48,11 +48,12 @@ const HeroSection = (data: IHeroSection) => {
 
                 <h1
                     id="hero-title"
-                    className="m-0 max-w-[1200px] text-[clamp(40px,8vw,112px)] font-normal leading-[0.98] tracking-[-0.075em]"
+                    className="m-0 max-w-[1200px] text-[clamp(42px,8vw,112px)] font-normal leading-[1.02] tracking-[-0.06em] text-balance sm:text-wrap sm:leading-[0.98] sm:tracking-[-0.075em]"
                 >
                     YALI Network Lagos is a
-                    <br />
-                    <span className="mt-3 inline-block italic">
+                    <br className="max-sm:hidden" />
+                    <span className="sm:hidden"> </span>
+                    <span className="italic sm:mt-3 sm:inline-block">
                         community
                     </span>{' '}
                     driving change.
@@ -63,27 +64,27 @@ const HeroSection = (data: IHeroSection) => {
                     of African leaders and changemakers in the city of Lagos.
                 </p>
 
-                <div className="mt-8 flex flex-wrap items-center gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-4 lg:mt-12">
+                <div className="mt-8 flex flex-nowrap items-stretch gap-2 sm:mt-10 sm:gap-4 lg:mt-12">
                     <a
                         href={cityHref}
-                        className="inline-flex items-center gap-3 rounded-sm bg-[#16ABDF] px-5 py-3 text-[16px] font-semibold text-[#171817] transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fff21f] sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
+                        className="inline-flex min-h-12 flex-auto items-center justify-center gap-2 whitespace-nowrap sm:flex-none rounded-sm bg-[#16ABDF] px-3.5 text-[14px] font-semibold text-white transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fff21f] min-[400px]:px-4 min-[400px]:text-[15px] sm:min-h-[60px] sm:gap-5 sm:px-6 sm:text-[19px]"
                     >
                         Join upcoming events
                         <ArrowRight
                             aria-hidden="true"
-                            className="size-5 shrink-0 sm:size-6"
+                            className="size-4 shrink-0 max-[379px]:hidden sm:size-6"
                             strokeWidth={1.7}
                         />
                     </a>
 
                     <a
                         href={whoWeAreHref}
-                        className="inline-flex items-center gap-3 rounded-sm border border-white/45 px-5 py-3 text-[16px] font-medium text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:gap-5 sm:px-6 sm:py-4 sm:text-[19px]"
+                        className="inline-flex min-h-12 flex-auto items-center justify-center gap-2 whitespace-nowrap sm:flex-none rounded-sm border border-white/45 px-3.5 text-[14px] font-medium text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white min-[400px]:px-4 min-[400px]:text-[15px] sm:min-h-[60px] sm:gap-5 sm:px-6 sm:text-[19px]"
                     >
                         Who we are
                         <ArrowRight
                             aria-hidden="true"
-                            className="size-5"
+                            className="size-4 shrink-0 max-[379px]:hidden sm:size-5"
                             strokeWidth={1.7}
                         />
                     </a>
