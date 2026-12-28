@@ -11,7 +11,7 @@ const SuccessCard: FC<ISuccessCard> = ({ image, desc, title, tag }) => {
     return (
         <>
             <div
-                className="flex min-h-[335px] w-full flex-col justify-between rounded-[1.314rem] bg-gray-300 bg-cover bg-center bg-no-repeat px-5 pb-8 pt-7 sm:px-7 sm:pb-12 sm:pt-8 lg:px-8 lg:pb-20 lg:pt-9"
+                className="flex min-h-[335px] w-full flex-col justify-between rounded-lg bg-gray-300 bg-cover bg-center bg-no-repeat px-5 pb-8 pt-7 sm:px-7 sm:pb-12 sm:pt-8 lg:px-8 lg:pb-20 lg:pt-9"
                 style={{ backgroundImage: `url(${image})` }}>
 
                     <div className='space-y-[1rem] mb-7'>
