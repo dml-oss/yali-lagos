@@ -15,7 +15,7 @@ const ServiceCard: FC<IServiceCard> = ({ title, description, image, isRelative, 
     return (
         <>
             <Tilt3D className="h-full" glare maxTilt={10}>
-                <div className="relative overflow-hidden rounded-[21.03px] border border-white/40 bg-white/[0.02] transition-transform duration-300 min-h-[420px] sm:min-h-[500px] lg:min-h-[556px]">
+                <div className="relative overflow-hidden rounded-lg border border-white/40 bg-white/[0.02] transition-transform duration-300 min-h-[420px] sm:min-h-[500px] lg:min-h-[556px]">
 
                     <div className="mx-auto w-full xl:max-w-[400px] space-y-[1rem] px-5 pt-6 sm:w-9/12">
                         <TitleText
