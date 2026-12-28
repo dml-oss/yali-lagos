@@ -7,7 +7,7 @@ import Button from '@/components/partials/buttons/Button';
 
 const About = () => {
     return (
-        <section className="mx-auto mt-8 flex max-w-5xl flex-col-reverse gap-12 px-4 text-black sm:px-6 lg:mt-16 lg:flex-col lg:gap-24">
+        <section className="mx-auto mb-16 mt-8 flex max-w-5xl flex-col-reverse gap-12 px-4 text-black sm:mb-20 sm:px-6 lg:mb-32 lg:mt-16 lg:flex-col lg:gap-24">
             {/* Images Left - Text Right */}
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:items-center lg:gap-16">
                 <ImageSection
@@ -132,13 +132,13 @@ export function TextSection({
                         onClick={() => {}}
                         size="sm"
                         type="primary"
-                        semantic="warning"
+                        semantic="normal"
+                        className="bg-[#0D252B]! hover:bg-[#16404a]!"
                         icon={{
                             enable: true,
                             child: <ArrowRight size={14} />,
                         }}
                         text={{ label: 'Learn more', size: 15 }}
-                        reverse="row"
                     />
                 )}
             </div>
