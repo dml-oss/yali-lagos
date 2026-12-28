@@ -27,7 +27,7 @@ const EventTile = ({ data, tone = 'light' }: IEventTile) => {
             href={`/events/${slug}`}
             className="group flex h-full flex-col transition-transform duration-300 ease-out hover:-translate-y-1.5 hover:-rotate-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#16ABDF]"
         >
-            <div className="relative aspect-[16/10] overflow-hidden rounded-t-2xl bg-[#dce0e8]">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-t-lg bg-blue-200">
                 <img
                     src={image ?? '/images/blocks/yali-impact.jpeg'}
                     alt={alt || title}
@@ -41,7 +41,7 @@ const EventTile = ({ data, tone = 'light' }: IEventTile) => {
                 </span>
             </div>
 
-            <div className={`relative flex flex-1 flex-col rounded-b-2xl px-5 pb-5 pt-7 ${theme.solid}`}>
+            <div className={`relative flex flex-1 flex-col rounded-b-lg px-5 pb-5 pt-7 ${theme.solid}`}>
                 <span className={`absolute -left-3 -top-3 size-6 rounded-full ${notch}`} aria-hidden="true" />
                 <span className={`absolute -right-3 -top-3 size-6 rounded-full ${notch}`} aria-hidden="true" />
                 <span
