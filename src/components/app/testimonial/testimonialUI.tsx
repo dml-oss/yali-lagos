@@ -53,10 +53,10 @@ const Testimonials = () => {
         <section
             ref={sectionRef}
             className="
-                flex min-h-screen items-center
-                bg-stone-100 px-4 py-12
+                flex items-center
+                bg-white px-4 py-8 md:bg-stone-100
                 text-white
-                sm:px-10
+                sm:px-10 md:min-h-screen md:py-12
                 lg:px-[6vw]
             "
             aria-label="Voices from our leadership team"
