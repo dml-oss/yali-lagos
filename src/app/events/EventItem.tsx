@@ -425,7 +425,7 @@ const EventItem = ({ data }: IEventData) => {
                             <SectionHeading id="event-faqs-title" title="Frequently asked questions" />
                             <div className={`divide-y divide-black/10 rounded-lg ${brand.soft}`}>
                                 {faqs.map((faq) => (
-                                    <details key={faq.question} className="group p-5 sm:p-6">
+                                    <details key={faq.question} name="event-faqs" className="group p-5 sm:p-6">
                                         <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg leading-tight tracking-[-0.02em] [&::-webkit-details-marker]:hidden">
                                             {faq.question}
                                             <span
