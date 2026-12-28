@@ -1,8 +1,7 @@
 import { faqs } from '@/_data/seed';
 import TitleText from '@/components/animations/TitleText';
 import Wrapper from '@/components/ui/Wrapper';
-import React from 'react';
-import FaqItem from './FaqItem';
+import { PlusIcon } from 'lucide-react';
 
 const Faqs = () => {
     return (
@@ -16,7 +15,7 @@ const Faqs = () => {
                                 <div className="space-y-6">
                                    
                                     <div className="space-y-4">
-                                        <h2 className="text-[1.5rem] sm:text-[2rem] lg:text-[2.25rem] font-inter font-medium text-black leading-tight">
+                                        <h2 className="m-0 text-[clamp(28px,3.4vw,40px)] font-normal leading-[1.05] tracking-[-0.05em] text-[#171817]">
                                             Common questions, straight answers
                                         </h2>
                                         <p className="text-[1rem] sm:text-[1.125rem] font-inter text-black/70 leading-relaxed max-w-md">
@@ -35,13 +34,23 @@ const Faqs = () => {
                             </div>
 
                             {/* Right Column - FAQ Items */}
-                            <div className="flex flex-col space-y-0">
-                                {faqs.map((item, index) => (
-                                    <FaqItem
-                                        key={index + item.question}
-                                        question={item.question}
-                                        answer={item.answer}
-                                    />
+                            <div className="divide-y divide-black/10 rounded-lg bg-[#e3f5fc]">
+                                {faqs.map((item) => (
+                                    <details key={item.question} className="group p-5 sm:p-6">
+                                        <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg leading-tight tracking-[-0.02em] text-[#171817] [&::-webkit-details-marker]:hidden">
+                                            {item.question}
+                                            <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#16ABDF] text-white">
+                                                <PlusIcon
+                                                    size={18}
+                                                    aria-hidden="true"
+                                                    className="transition-transform group-open:rotate-45"
+                                                />
+                                            </span>
+                                        </summary>
+                                        <p className="mt-3 text-[15px] leading-[1.7] text-[#55514d] sm:text-base">
+                                            {item.answer}
+                                        </p>
+                                    </details>
                                 ))}
                             </div>
                         </div>
