@@ -36,7 +36,7 @@ const Faqs = () => {
                             {/* Right Column - FAQ Items */}
                             <div className="divide-y divide-black/10 rounded-lg bg-[#e3f5fc]">
                                 {faqs.map((item) => (
-                                    <details key={item.question} className="group p-5 sm:p-6">
+                                    <details key={item.question} name="faqs" className="group p-5 sm:p-6">
                                         <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg leading-tight tracking-[-0.02em] text-[#171817] [&::-webkit-details-marker]:hidden">
                                             {item.question}
                                             <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#16ABDF] text-white">
