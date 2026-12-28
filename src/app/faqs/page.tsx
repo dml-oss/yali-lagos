@@ -23,11 +23,11 @@ const FaqPage = () => {
 
                         <div
                             aria-label="Learn more about who we are"
-                            className="absolute bottom-7 right-7 inline-flex size-[78px] items-center justify-center rounded-sm bg-[#ffef3b] transition-transform duration-300 hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:bottom-10 sm:right-10 lg:bottom-11 lg:right-7"
+                            className="absolute bottom-5 right-5 inline-flex size-[64px] items-center justify-center rounded-sm bg-[#8ADEFE] transition-transform duration-300 hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171817] sm:bottom-8 sm:right-8 lg:bottom-10 lg:right-7"
                         >
                             <ArrowDownLeft
                                 aria-hidden="true"
-                                className="size-12"
+                                className="size-10 sm:size-12"
                                 strokeWidth={1.6}
                             />
                         </div>
