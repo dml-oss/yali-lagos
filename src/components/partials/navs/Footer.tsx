@@ -221,7 +221,16 @@ const Footer = () => {
                 {/* Copyright + Social */}
                 <div className="mt-6 flex flex-col gap-5 sm:mt-8 sm:flex-row sm:items-center sm:justify-between">
                     <p className="text-[11px] leading-relaxed text-[#7A8A96] sm:text-[12px]">
-                        © {new Date().getFullYear()} YALI Network Lagos - All Rights Reserved
+                        © {new Date().getFullYear()} YALI Network Lagos - All Rights Reserved.{' '}
+                        Crafted by{' '}
+                        <a
+                            href="https://github.com/pacepard"
+                            target="_blank"
+                            rel="noreferrer"
+                            className="text-[#111111] underline underline-offset-2 transition-opacity hover:opacity-70"
+                        >
+                            Pacepard
+                        </a>
                     </p>
 
                     <div className="flex items-center gap-[22px] text-[#111111]">
